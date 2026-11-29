@@ -188,7 +188,8 @@
     "composerId": "beethoven",
     "title": "ピアノ・ソナタ第14番「月光」",
     "compositionYear": 1801,
-    "featured": true
+    "featured": true,
+    "guide": "第1楽章の静かな三連符と、第3楽章の激しい運動の対比に注目。"
   },
   {
     "id": "beethoven-4",
@@ -196,56 +197,64 @@
     "title": "交響曲第3番「英雄」",
     "compositionYear": 1804,
     "compositionPeriod": "1803–1804",
-    "featured": true
+    "featured": true,
+    "guide": "第1楽章の大胆な展開と、第2楽章の葬送行進曲が大きな物語を形作る。"
   },
   {
     "id": "beethoven-5",
     "composerId": "beethoven",
     "title": "交響曲第6番「田園」",
     "compositionYear": 1808,
-    "featured": true
+    "featured": true,
+    "guide": "小川や鳥の声、嵐、嵐の後の感謝を描く音楽。楽器による自然描写を聴いてみよう。"
   },
   {
     "id": "beethoven-6",
     "composerId": "beethoven",
     "title": "ピアノ協奏曲第5番「皇帝」",
     "compositionYear": 1809,
-    "featured": true
+    "featured": true,
+    "guide": "冒頭からピアノが華やかな音型を奏でる。独奏とオーケストラの応答が魅力。"
   },
   {
     "id": "beethoven-7",
     "composerId": "beethoven",
     "title": "交響曲第7番",
     "compositionYear": 1812,
-    "featured": true
+    "featured": true,
+    "guide": "繰り返されるリズムが全曲を推進する。第2楽章の重なる旋律にも注目。"
   },
   {
     "id": "beethoven-8",
     "composerId": "beethoven",
     "title": "ピアノ・ソナタ第32番",
     "compositionYear": 1822,
-    "featured": false
+    "featured": false,
+    "guide": "第2楽章の変奏が次第に細かなリズムへ変化し、静かな響きへ向かう。"
   },
   {
     "id": "mozart-3",
     "composerId": "mozart",
     "title": "交響曲第40番",
     "compositionYear": 1788,
-    "featured": true
+    "featured": true,
+    "guide": "第1楽章の切迫した短調の旋律と、優雅さの中にある緊張感を聴く。"
   },
   {
     "id": "mozart-4",
     "composerId": "mozart",
     "title": "交響曲第41番「ジュピター」",
     "compositionYear": 1788,
-    "featured": false
+    "featured": false,
+    "guide": "終楽章で複数の主題が重なり合う対位法の鮮やかさが聴きどころ。"
   },
   {
     "id": "mozart-5",
     "composerId": "mozart",
     "title": "歌劇「魔笛」",
     "compositionYear": 1791,
-    "featured": true
+    "featured": true,
+    "guide": "夜の女王の技巧的な歌唱と、パパゲーノの親しみやすい歌の対比。"
   },
   {
     "id": "bach-2",
@@ -1725,112 +1734,128 @@
     "composerId": "rachmaninoff",
     "title": "ピアノ協奏曲第1番",
     "compositionYear": 1891,
-    "featured": false
+    "featured": false,
+    "guide": "若々しいピアノの技巧と抒情的な旋律。後年の改訂版では構成も洗練されている。"
   },
   {
     "id": "rachmaninoff-6",
     "composerId": "rachmaninoff",
     "title": "前奏曲 嬰ハ短調「鐘」",
     "compositionYear": 1892,
-    "featured": false
+    "featured": false,
+    "guide": "鐘を思わせる重い和音と、急速に高まる中間部の対比。"
   },
   {
     "id": "rachmaninoff-7",
     "composerId": "rachmaninoff",
     "title": "歌劇「アレコ」",
     "compositionYear": 1892,
-    "featured": false
+    "featured": false,
+    "guide": "プーシキンの物語をもとにした一幕のオペラ。アレコのカヴァティーナに注目。"
   },
   {
     "id": "rachmaninoff-8",
     "composerId": "rachmaninoff",
     "title": "幻想曲「岩」",
     "compositionYear": 1893,
-    "featured": false
+    "featured": false,
+    "guide": "管弦楽の暗い色彩と、次第に高まる劇的な緊張感を聴く。"
   },
   {
     "id": "rachmaninoff-9",
     "composerId": "rachmaninoff",
     "title": "悲しみの三重奏曲第2番",
     "compositionYear": 1893,
-    "featured": false
+    "featured": false,
+    "guide": "ピアノ、ヴァイオリン、チェロが悲歌のような旋律を受け渡す。"
   },
   {
     "id": "rachmaninoff-10",
     "composerId": "rachmaninoff",
     "title": "交響曲第1番",
     "compositionYear": 1895,
-    "featured": false
+    "featured": false,
+    "guide": "短い動機が楽章を越えて現れ、暗い緊張感と力強い管弦楽の響きを作る。"
   },
   {
     "id": "rachmaninoff-11",
     "composerId": "rachmaninoff",
     "title": "楽興の時 Op.16",
     "compositionYear": 1896,
-    "featured": false
+    "featured": false,
+    "guide": "静かな抒情性と急速な音型が交替する六つのピアノ小品。"
   },
   {
     "id": "rachmaninoff-12",
     "composerId": "rachmaninoff",
     "title": "チェロ・ソナタ",
     "compositionYear": 1901,
-    "featured": false
+    "featured": false,
+    "guide": "チェロの歌う旋律と、独立した存在感を持つピアノの対話。"
   },
   {
     "id": "rachmaninoff-13",
     "composerId": "rachmaninoff",
     "title": "組曲第2番（2台ピアノ）",
     "compositionYear": 1901,
-    "featured": false
+    "featured": false,
+    "guide": "二台のピアノが重厚な響きを作る。ワルツやタランテラのリズムも魅力。"
   },
   {
     "id": "rachmaninoff-14",
     "composerId": "rachmaninoff",
     "title": "10の前奏曲 Op.23",
     "compositionYear": 1903,
-    "featured": false
+    "featured": false,
+    "guide": "十曲それぞれの異なる性格に注目。第5番の行進曲風のリズムが印象的。"
   },
   {
     "id": "rachmaninoff-15",
     "composerId": "rachmaninoff",
     "title": "歌劇「けちな騎士」",
     "compositionYear": 1906,
-    "featured": false
+    "featured": false,
+    "guide": "財宝への執着を描くオペラ。低声と管弦楽の重い響きが劇を支える。"
   },
   {
     "id": "rachmaninoff-16",
     "composerId": "rachmaninoff",
     "title": "歌劇「フランチェスカ・ダ・リミニ」",
     "compositionYear": 1906,
-    "featured": false
+    "featured": false,
+    "guide": "ダンテの物語に基づくオペラ。嵐のような管弦楽と愛の場面の対比。"
   },
   {
     "id": "rachmaninoff-17",
     "composerId": "rachmaninoff",
     "title": "ピアノ・ソナタ第1番",
     "compositionYear": 1908,
-    "featured": false
+    "featured": false,
+    "guide": "大規模なピアノ書法と繰り返し現れる動機による劇的な展開。"
   },
   {
     "id": "rachmaninoff-18",
     "composerId": "rachmaninoff",
     "title": "交響詩「死の島」",
     "compositionYear": 1909,
-    "featured": false
+    "featured": false,
+    "guide": "五拍子の揺れが舟の動きを思わせる。暗い音色と怒りの日の旋律に注目。"
   },
   {
     "id": "rachmaninoff-19",
     "composerId": "rachmaninoff",
     "title": "13の前奏曲 Op.32",
     "compositionYear": 1910,
-    "featured": false
+    "featured": false,
+    "guide": "十三曲の前奏曲。繊細な響きから重厚な和音まで多彩なピアノ表現を楽しめる。"
   },
   {
     "id": "rachmaninoff-20",
     "composerId": "rachmaninoff",
     "title": "絵画的練習曲 Op.33",
     "compositionYear": 1911,
-    "featured": false
+    "featured": false,
+    "guide": "絵画を思わせる音の情景と、曲ごとに異なるピアノの技巧。"
   },
   {
     "id": "rachmaninoff-21",
@@ -1844,63 +1869,72 @@
     "composerId": "rachmaninoff",
     "title": "ピアノ・ソナタ第2番",
     "compositionYear": 1913,
-    "featured": false
+    "featured": false,
+    "guide": "密集した和音と急速な音型、長く歌う旋律が交錯する。"
   },
   {
     "id": "rachmaninoff-23",
     "composerId": "rachmaninoff",
     "title": "合唱交響曲「鐘」",
     "compositionYear": 1913,
-    "featured": false
+    "featured": false,
+    "guide": "ポーの詩に基づく合唱作品。四つの楽章で異なる鐘の響きと人生の情景を描く。"
   },
   {
     "id": "rachmaninoff-24",
     "composerId": "rachmaninoff",
     "title": "徹夜祷",
     "compositionYear": 1915,
-    "featured": false
+    "featured": false,
+    "guide": "無伴奏合唱の深い響き。低声部と正教会の聖歌に由来する旋律に注目。"
   },
   {
     "id": "rachmaninoff-25",
     "composerId": "rachmaninoff",
     "title": "絵画的練習曲 Op.39",
     "compositionYear": 1917,
-    "featured": false
+    "featured": false,
+    "guide": "鋭いリズムと暗い色彩を持つ練習曲集。技巧と情景描写が結びつく。"
   },
   {
     "id": "rachmaninoff-26",
     "composerId": "rachmaninoff",
     "title": "ピアノ協奏曲第4番",
     "compositionYear": 1926,
-    "featured": false
+    "featured": false,
+    "guide": "独奏と管弦楽の鋭い応答、従来の協奏曲とは異なる凝縮された展開。"
   },
   {
     "id": "rachmaninoff-27",
     "composerId": "rachmaninoff",
     "title": "3つのロシアの歌",
     "compositionYear": 1926,
-    "featured": false
+    "featured": false,
+    "guide": "ロシア民謡の旋律を合唱と管弦楽の豊かな響きで聴く。"
   },
   {
     "id": "rachmaninoff-28",
     "composerId": "rachmaninoff",
     "title": "コレルリの主題による変奏曲",
     "compositionYear": 1931,
-    "featured": false
+    "featured": false,
+    "guide": "ラ・フォリアの主題が多彩なリズムや和声へ変化していく。"
   },
   {
     "id": "rachmaninoff-29",
     "composerId": "rachmaninoff",
     "title": "交響曲第3番",
     "compositionYear": 1936,
-    "featured": false
+    "featured": false,
+    "guide": "冒頭の動機が全曲を結びつける。郷愁を感じさせる旋律と鋭いリズムの対比。"
   },
   {
     "id": "rachmaninoff-30",
     "composerId": "rachmaninoff",
     "title": "交響的舞曲",
     "compositionYear": 1940,
-    "featured": false
+    "featured": false,
+    "guide": "晩年の管弦楽作品。第1楽章のサクソフォンと終楽章の聖歌の引用に注目。"
   },
   {
     "id": "gershwin-3",
