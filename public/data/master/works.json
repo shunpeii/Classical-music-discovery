@@ -2207,70 +2207,80 @@
     "composerId": "chopin",
     "title": "練習曲 Op.10",
     "compositionYear": 1832,
-    "featured": false
+    "featured": false,
+    "guide": "分散和音や半音階など、各曲の技術課題が音楽的な表現に結びつく。"
   },
   {
     "id": "chopin-11",
     "composerId": "chopin",
     "title": "練習曲 Op.25",
     "compositionYear": 1836,
-    "featured": false
+    "featured": false,
+    "guide": "エオリアン・ハープを思わせる分散和音や、終曲の波のような音型に注目。"
   },
   {
     "id": "chopin-12",
     "composerId": "chopin",
     "title": "ワルツ第1番「華麗なる大円舞曲」",
     "compositionYear": 1830,
-    "featured": false
+    "featured": false,
+    "guide": "華やかな三拍子と軽快な旋律が舞踏会の雰囲気を生む。"
   },
   {
     "id": "chopin-13",
     "composerId": "chopin",
     "title": "スケルツォ第1番",
     "compositionYear": 1831,
-    "featured": false
+    "featured": false,
+    "guide": "激しい冒頭と、ポーランドのクリスマス歌に基づく静かな中間部の対比。"
   },
   {
     "id": "chopin-14",
     "composerId": "chopin",
     "title": "スケルツォ第2番",
     "compositionYear": 1837,
-    "featured": false
+    "featured": false,
+    "guide": "問いかけるような弱音と力強い応答から、広がりのある旋律へ展開する。"
   },
   {
     "id": "chopin-15",
     "composerId": "chopin",
     "title": "スケルツォ第3番",
     "compositionYear": 1839,
-    "featured": false
+    "featured": false,
+    "guide": "鋭いオクターブとコラール風の旋律、下降する音のきらめきの対比。"
   },
   {
     "id": "chopin-16",
     "composerId": "chopin",
     "title": "スケルツォ第4番",
     "compositionYear": 1843,
-    "featured": false
+    "featured": false,
+    "guide": "長調の軽やかな動きと、抒情的な中間部の対比。"
   },
   {
     "id": "chopin-17",
     "composerId": "chopin",
     "title": "舟歌",
     "compositionYear": 1846,
-    "featured": false
+    "featured": false,
+    "guide": "揺れる伴奏の上で二重唱のような旋律が歌い、終盤で豊かに盛り上がる。"
   },
   {
     "id": "chopin-18",
     "composerId": "chopin",
     "title": "幻想ポロネーズ",
     "compositionYear": 1846,
-    "featured": false
+    "featured": false,
+    "guide": "自由な幻想曲風の展開の中からポロネーズのリズムが浮かび上がる。"
   },
   {
     "id": "chopin-19",
     "composerId": "chopin",
     "title": "幻想曲 ヘ短調",
     "compositionYear": 1841,
-    "featured": false
+    "featured": false,
+    "guide": "行進曲風の冒頭から、劇的な展開と静かなコラールへ移る。"
   },
   {
     "id": "bach-7",
@@ -3370,168 +3380,192 @@
     "composerId": "debussy",
     "title": "ベルガマスク組曲",
     "compositionYear": 1905,
-    "featured": false
+    "featured": false,
+    "guide": "古い舞曲の様式と繊細な和声。第3曲『月の光』の柔らかな響きに注目。"
   },
   {
     "id": "debussy-7",
     "composerId": "debussy",
     "title": "版画",
     "compositionYear": 1903,
-    "featured": false
+    "featured": false,
+    "guide": "塔、グラナダの夕べ、雨の庭という三つの異なる音の情景。"
   },
   {
     "id": "debussy-8",
     "composerId": "debussy",
     "title": "映像 第1集",
     "compositionYear": 1905,
-    "featured": false
+    "featured": false,
+    "guide": "水面の反射を思わせる音型や、ラモーへの敬意を示す静かな舞曲。"
   },
   {
     "id": "debussy-9",
     "composerId": "debussy",
     "title": "映像 第2集",
     "compositionYear": 1907,
-    "featured": false
+    "featured": false,
+    "guide": "鐘や月光、金色の魚を思わせる多彩なピアノの音色。"
   },
   {
     "id": "debussy-10",
     "composerId": "debussy",
     "title": "子供の領分",
     "compositionYear": 1908,
-    "featured": false
+    "featured": false,
+    "guide": "子どもの世界を描く六曲。最後のケークウォークの弾むリズムも魅力。"
   },
   {
     "id": "debussy-11",
     "composerId": "debussy",
     "title": "前奏曲集 第2巻",
     "compositionYear": 1913,
-    "featured": false
+    "featured": false,
+    "guide": "霧や花火など、輪郭の曖昧な響きから鮮烈な音色まで楽しめる。"
   },
   {
     "id": "debussy-12",
     "composerId": "debussy",
     "title": "練習曲集",
     "compositionYear": 1915,
-    "featured": false
+    "featured": false,
+    "guide": "音程や指使いなどの技術的課題を、独創的な音の表現へ変える。"
   },
   {
     "id": "debussy-13",
     "composerId": "debussy",
     "title": "弦楽四重奏曲",
     "compositionYear": 1893,
-    "featured": false
+    "featured": false,
+    "guide": "冒頭の主題が各楽章に姿を変えて現れる。第2楽章のピッツィカートにも注目。"
   },
   {
     "id": "debussy-14",
     "composerId": "debussy",
     "title": "夜想曲（管弦楽）",
     "compositionYear": 1899,
-    "featured": false
+    "featured": false,
+    "guide": "雲、祭り、シレーヌの三曲。管弦楽と女声合唱による音色の変化。"
   },
   {
     "id": "debussy-15",
     "composerId": "debussy",
     "title": "遊戯",
     "compositionYear": 1913,
-    "featured": false
+    "featured": false,
+    "guide": "短い動機と変化するテンポが連続し、繊細な管弦楽の動きを作る。"
   },
   {
     "id": "debussy-16",
     "composerId": "debussy",
     "title": "チェロ・ソナタ",
     "compositionYear": 1915,
-    "featured": false
+    "featured": false,
+    "guide": "チェロの語りかけるような旋律と、ピッツィカートを交えた軽妙な動き。"
   },
   {
     "id": "debussy-17",
     "composerId": "debussy",
     "title": "ヴァイオリン・ソナタ",
     "compositionYear": 1917,
-    "featured": false
+    "featured": false,
+    "guide": "自由な旋律とリズム、ヴァイオリンとピアノの機敏な応答。"
   },
   {
     "id": "ravel-6",
     "composerId": "ravel",
     "title": "亡き王女のためのパヴァーヌ",
     "compositionYear": 1899,
-    "featured": false
+    "featured": false,
+    "guide": "ゆったりした舞曲のリズムと気品ある旋律。管弦楽版ではホルンの音色にも注目。"
   },
   {
     "id": "ravel-7",
     "composerId": "ravel",
     "title": "水の戯れ",
     "compositionYear": 1901,
-    "featured": false
+    "featured": false,
+    "guide": "水のきらめきを思わせる分散和音と高音域の繊細な響き。"
   },
   {
     "id": "ravel-8",
     "composerId": "ravel",
     "title": "弦楽四重奏曲",
     "compositionYear": 1903,
-    "featured": false
+    "featured": false,
+    "guide": "第2楽章のピッツィカートと、楽章を越えて現れる主題に注目。"
   },
   {
     "id": "ravel-9",
     "composerId": "ravel",
     "title": "鏡",
     "compositionYear": 1905,
-    "featured": false
+    "featured": false,
+    "guide": "夜の蛾、悲しい鳥、海原の小舟などを描く五曲の多彩な音色。"
   },
   {
     "id": "ravel-10",
     "composerId": "ravel",
     "title": "ソナチネ",
     "compositionYear": 1905,
-    "featured": false
+    "featured": false,
+    "guide": "簡潔な三楽章に凝縮された構成。古風なメヌエットと軽快な終楽章。"
   },
   {
     "id": "ravel-11",
     "composerId": "ravel",
     "title": "スペイン狂詩曲",
     "compositionYear": 1908,
-    "featured": false
+    "featured": false,
+    "guide": "スペイン風の舞曲と、夜の静けさを思わせる管弦楽の色彩。"
   },
   {
     "id": "ravel-12",
     "composerId": "ravel",
     "title": "優雅で感傷的なワルツ",
     "compositionYear": 1911,
-    "featured": false
+    "featured": false,
+    "guide": "八つのワルツに現れる意外な和声と、終曲での過去の旋律の回想。"
   },
   {
     "id": "ravel-13",
     "composerId": "ravel",
     "title": "クープランの墓",
     "compositionYear": 1917,
-    "featured": false
+    "featured": false,
+    "guide": "バロックの舞曲形式と現代的な和声。各曲は戦争で亡くなった友人らに捧げられた。"
   },
   {
     "id": "ravel-14",
     "composerId": "ravel",
     "title": "ラ・ヴァルス",
     "compositionYear": 1920,
-    "featured": false
+    "featured": false,
+    "guide": "霧のような冒頭からワルツが現れ、次第に激しい渦へ変化する。"
   },
   {
     "id": "ravel-15",
     "composerId": "ravel",
     "title": "左手のためのピアノ協奏曲",
     "compositionYear": 1930,
-    "featured": false
+    "featured": false,
+    "guide": "左手だけで生まれる厚い響きと、低音から立ち上がる管弦楽の緊張感。"
   },
   {
     "id": "ravel-16",
     "composerId": "ravel",
     "title": "歌劇「子供と魔法」",
     "compositionYear": 1925,
-    "featured": false
+    "featured": false,
+    "guide": "家具や動物が歌う幻想的なオペラ。場面ごとに変わる音楽様式が魅力。"
   },
   {
     "id": "ravel-17",
     "composerId": "ravel",
     "title": "ツィガーヌ",
     "compositionYear": 1924,
-    "featured": false
+    "featured": false,
+    "guide": "無伴奏ヴァイオリンの長い導入と、後半の舞曲風の技巧的な展開。"
   },
   {
     "id": "stravinsky-5",
