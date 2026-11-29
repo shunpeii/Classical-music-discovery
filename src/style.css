@@ -27,3 +27,5 @@ nav{box-shadow:0 -3px 20px #241a3510;padding-inline:8px}nav button{border-radius
 .eraHero{background:linear-gradient(130deg,#30243e,#70568a)}.context h3{font-size:16px}.context p{font-size:14px}.people button{text-align:left}.people small{color:var(--muted);margin-top:4px}
 @media(hover:hover){button:hover{filter:brightness(.97)}.composer-grid button:hover .composer-photo{box-shadow:0 3px 12px #39234a30}}
 @media(max-width:360px){.composer-grid,.people{gap:14px 8px}.eras button{font-size:11px}.eras small{font-size:9px}}
+
+.prep-card{padding:14px;margin:10px 0;border:1px solid var(--border);border-radius:12px;background:#faf8fc}.prep-card p{font-size:13px}.prep-card a{display:block;font-size:13px;margin-top:10px;font-weight:600}.tabs button{overflow-wrap:anywhere}
