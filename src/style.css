@@ -6,3 +6,24 @@
 .home-shortcuts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 4px}.home-shortcuts button{display:flex;justify-content:space-between;align-items:center;background:var(--soft);color:var(--accent);font-size:13px;font-weight:650;border:0;min-height:46px}.composer-grid button{text-align:left}.composer-grid .composer-count{display:block;color:#696275;font-size:11px;margin-top:4px}.composer-grid .composer-photo,.composer-grid .portrait{border-radius:12px}.eras button{min-height:48px}.home-upcoming{margin-top:24px}.home-upcoming .history-link{margin:0}.upcoming-row{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--border);border-radius:0;padding:12px 0}.upcoming-row>span:nth-child(2){flex:1;min-width:0}.upcoming-row strong{display:block;font-size:13px;line-height:1.5}.upcoming-row small{display:block;color:#696275;margin-top:4px}.upcoming-row .date-tile{padding:12px 8px;border-radius:10px;text-align:center;font-size:14px}nav button{min-height:48px}.welcome input{min-height:46px}
 
 .hero-action{background:#ffffff20;color:white;border:1px solid #ffffff55;font-size:12px;padding:9px 12px}.work-hero .hero-action{align-self:flex-start;margin-top:12px}.program-list{padding-left:20px;font-size:14px;line-height:1.8}.search-results button{display:block;width:100%;text-align:left;margin:5px 0;font-size:13px}.filters input,.filters select,.filters button{min-height:44px}.concert-list article{gap:10px}.favorite{min-width:44px;min-height:44px}.detail-body .metadata p{margin:8px 0}.tabs button{min-height:48px}.work-row{min-height:54px}.work-thumb{flex-shrink:0}.concert-info .heading{line-height:1.5}
+
+/* Editorial polish, shared across all screens */
+:root{--accent:#6740a8;--soft:#f3eef9;--border:#e9e5ef;--muted:#716a7c;--radius:14px}
+header{padding:14px 20px}header span{letter-spacing:.09em}.logo{font-size:32px}
+main{padding-bottom:calc(100px + env(safe-area-inset-bottom));display:flow-root}
+h1{letter-spacing:-.035em}h2{letter-spacing:-.025em;font-size:19px}
+.welcome{margin:12px 0 0;border-radius:var(--radius);padding:26px 18px 20px;text-align:left;background:radial-gradient(ellipse at 100% 0%,#9575bd 0%,transparent 65%),linear-gradient(125deg,#302344,#60418b);box-shadow:none}
+.welcome h1{font-size:clamp(22px,6vw,30px);line-height:1.4}.welcome p{margin:8px 0 18px;color:#f1eaf9}.welcome input{box-shadow:none;border:0;max-width:none;font-size:16px}
+.home-shortcuts button{border:1px solid #e8dff3;background:#faf7fd}
+.eras{gap:5px;padding:4px;background:#f6f4f8;border-radius:12px}.eras button{background:transparent;border-radius:9px}.eras .active{background:white;box-shadow:0 1px 4px #35234b18;color:var(--accent)}
+.composer-grid,.people{gap:18px 12px}.composer-grid strong,.people strong{font-size:13px;line-height:1.45}.composer-grid button,.people button{align-self:start}.composer-grid .composer-photo,.people .composer-photo{aspect-ratio:4/5;border-radius:10px;background:#e8e1ed;color:#67517d}
+.composer-count{font-variant-numeric:tabular-nums}.home-upcoming{border-top:1px solid var(--border)}
+.composer-hero,.work-hero,.concert-hero{background:linear-gradient(135deg,#282333,#604775);padding-top:54px}.composer-hero .composer-photo{border-radius:12px}.composer-hero h1{overflow-wrap:anywhere}.composer-hero>div:last-child{min-width:0}
+.detail-body{border-radius:20px 20px 0 0;padding-top:20px}.tabs{gap:4px}.tabs button{font-size:12px}.tabs .active{background:var(--soft);border-radius:8px 8px 0 0}
+.work-thumb{width:42px;height:42px;background:var(--soft);color:var(--accent);font-size:20px}.work-row strong{font-weight:550;line-height:1.5;min-width:0;overflow-wrap:anywhere}
+.concert-list article{align-items:center;padding:15px 0}.date-tile{font-variant-numeric:tabular-nums;color:var(--accent);border-radius:12px}.concert-info strong{color:var(--muted);font-weight:500}.ticket-button{background:var(--accent);border-radius:12px}.listen-button{border-radius:12px}
+nav{box-shadow:0 -3px 20px #241a3510;padding-inline:8px}nav button{border-radius:10px}nav .active{background:var(--soft)}nav span{font-size:22px}
+.page-intro{padding-top:20px}.page-intro small{color:var(--accent);letter-spacing:.1em;font-weight:650}.page-intro h1{margin:8px 0 18px}.empty-state{background:#faf8fc;border:1px solid var(--border);border-radius:14px;padding:24px 18px;text-align:center;margin-top:20px}.empty-state p{font-size:14px}.empty-state button{color:var(--accent);font-weight:600}
+.eraHero{background:linear-gradient(130deg,#30243e,#70568a)}.context h3{font-size:16px}.context p{font-size:14px}.people button{text-align:left}.people small{color:var(--muted);margin-top:4px}
+@media(hover:hover){button:hover{filter:brightness(.97)}.composer-grid button:hover .composer-photo{box-shadow:0 3px 12px #39234a30}}
+@media(max-width:360px){.composer-grid,.people{gap:14px 8px}.eras button{font-size:11px}.eras small{font-size:9px}}
