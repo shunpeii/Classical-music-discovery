@@ -6,5 +6,5 @@
 - Centralize shared components and URL resolution; avoid unrelated changes.
 - Verify data references and image assets; do not label unverified concerts as verified.
 
-- UI/UX changes must stay on a dedicated feature branch until the user explicitly approves merging into main.
-- Verify the feature branch using manual Pages deployment and npm run check before requesting approval.
+- Direct commits to main are authorized by the user; separate branches are optional.
+- Run npm run check before deployment and report actual verification status.
