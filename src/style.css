@@ -29,3 +29,5 @@ nav{box-shadow:0 -3px 20px #241a3510;padding-inline:8px}nav button{border-radius
 @media(max-width:360px){.composer-grid,.people{gap:14px 8px}.eras button{font-size:11px}.eras small{font-size:9px}}
 
 .prep-card{padding:14px;margin:10px 0;border:1px solid var(--border);border-radius:12px;background:#faf8fc}.prep-card p{font-size:13px}.prep-card a{display:block;font-size:13px;margin-top:10px;font-weight:600}.tabs button{overflow-wrap:anywhere}
+
+.work-article{margin:24px 0 28px}.work-article h2{font-size:22px}.work-article h3{font-size:16px;margin:24px 0 8px;color:var(--accent)}.work-article p{font-size:15px;line-height:1.9;white-space:pre-line}.work-article ol,.work-article ul{padding-left:22px}.work-article li{margin:12px 0}.work-article li p{margin:6px 0}.work-article small{color:var(--muted)}
