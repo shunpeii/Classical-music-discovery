@@ -5,7 +5,19 @@
     "eraId": "baroque",
     "birth": 1685,
     "death": 1750,
-    "portrait": "images/composers/bach.png"
+    "portrait": "images/composers/bach.png",
+    "biography": "対位法と宗教音楽を中心に、鍵盤曲や協奏曲にも幅広い作品を残した。",
+    "listeningStyle": "複数の旋律が独立しながら重なる響き。",
+    "related": [
+      {
+        "id": "handel",
+        "label": "同時代の作曲家"
+      },
+      {
+        "id": "cpebach",
+        "label": "息子"
+      }
+    ]
   },
   {
     "id": "vivaldi",
@@ -29,7 +41,19 @@
     "eraId": "classical",
     "birth": 1756,
     "death": 1791,
-    "portrait": "images/composers/mozart.jpg"
+    "portrait": "images/composers/mozart.jpg",
+    "biography": "幼少期から各地を演奏旅行し、ウィーンでオペラや協奏曲を数多く作曲した。",
+    "listeningStyle": "歌うような旋律と明快な形式。",
+    "related": [
+      {
+        "id": "haydn",
+        "label": "交流のあった作曲家"
+      },
+      {
+        "id": "beethoven",
+        "label": "次世代のウィーンの作曲家"
+      }
+    ]
   },
   {
     "id": "beethoven",
@@ -37,7 +61,19 @@
     "eraId": "classical",
     "birth": 1770,
     "death": 1827,
-    "portrait": "images/composers/beethoven.jpg"
+    "portrait": "images/composers/beethoven.jpg",
+    "biography": "ウィーンで活動し、聴力の低下に直面しながら交響曲や弦楽四重奏曲の表現を広げた。",
+    "listeningStyle": "短い動機が大きな構造へ発展する過程。",
+    "related": [
+      {
+        "id": "haydn",
+        "label": "師"
+      },
+      {
+        "id": "mozart",
+        "label": "先行世代の作曲家"
+      }
+    ]
   },
   {
     "id": "haydn",
@@ -45,7 +81,19 @@
     "eraId": "classical",
     "birth": 1732,
     "death": 1809,
-    "portrait": "images/composers/haydn.jpg"
+    "portrait": "images/composers/haydn.jpg",
+    "biography": "エステルハージ家に長く仕え、交響曲と弦楽四重奏曲の発展に大きく寄与した。",
+    "listeningStyle": "形式の中に仕込まれた意外性とユーモア。",
+    "related": [
+      {
+        "id": "mozart",
+        "label": "交流のあった作曲家"
+      },
+      {
+        "id": "beethoven",
+        "label": "弟子"
+      }
+    ]
   },
   {
     "id": "chopin",
@@ -53,7 +101,15 @@
     "eraId": "romantic",
     "birth": 1810,
     "death": 1849,
-    "portrait": "images/composers/chopin.jpg"
+    "portrait": "images/composers/chopin.jpg",
+    "biography": "ポーランド出身で、パリを拠点にピアノ作品を中心に活動した。",
+    "listeningStyle": "繊細な装飾音と歌うような旋律。",
+    "related": [
+      {
+        "id": "liszt",
+        "label": "同時代のピアニスト・作曲家"
+      }
+    ]
   },
   {
     "id": "tchaikovsky",
@@ -61,7 +117,9 @@
     "eraId": "romantic",
     "birth": 1840,
     "death": 1893,
-    "portrait": "images/composers/tchaikovsky.jpg"
+    "portrait": "images/composers/tchaikovsky.jpg",
+    "biography": "ロシアの作曲家。交響曲、協奏曲、バレエ音楽などを手がけた。",
+    "listeningStyle": "豊かな旋律と劇的な展開。"
   },
   {
     "id": "brahms",
@@ -69,7 +127,15 @@
     "eraId": "romantic",
     "birth": 1833,
     "death": 1897,
-    "portrait": "images/composers/brahms.jpg"
+    "portrait": "images/composers/brahms.jpg",
+    "biography": "ドイツ出身でウィーンを拠点に活動し、古典的な形式とロマン派の表現を結びつけた。",
+    "listeningStyle": "動機の変形と複雑なリズム。",
+    "related": [
+      {
+        "id": "schumann",
+        "label": "支援を受けた作曲家"
+      }
+    ]
   },
   {
     "id": "debussy",
@@ -77,7 +143,15 @@
     "eraId": "modern",
     "birth": 1862,
     "death": 1918,
-    "portrait": "images/composers/debussy.jpg"
+    "portrait": "images/composers/debussy.jpg",
+    "biography": "フランスで活動し、従来の調性や和声の扱いを広げた。",
+    "listeningStyle": "音色の移り変わりと和音の余韻。",
+    "related": [
+      {
+        "id": "ravel",
+        "label": "同時代のフランスの作曲家"
+      }
+    ]
   },
   {
     "id": "ravel",
@@ -85,7 +159,15 @@
     "eraId": "modern",
     "birth": 1875,
     "death": 1937,
-    "portrait": "images/composers/ravel.jpg"
+    "portrait": "images/composers/ravel.jpg",
+    "biography": "精緻な管弦楽法と多様な舞曲のリズムで知られるフランスの作曲家。",
+    "listeningStyle": "楽器の組み合わせと細部の変化。",
+    "related": [
+      {
+        "id": "debussy",
+        "label": "同時代のフランスの作曲家"
+      }
+    ]
   },
   {
     "id": "stravinsky",
@@ -101,7 +183,9 @@
     "eraId": "romantic",
     "birth": 1797,
     "death": 1828,
-    "portrait": "images/composers/schubert.png"
+    "portrait": "images/composers/schubert.png",
+    "biography": "ウィーンで活動し、歌曲をはじめ室内楽や交響曲を残した。",
+    "listeningStyle": "旋律の歌心と長調・短調の移ろい。"
   },
   {
     "id": "schumann",
@@ -387,7 +471,19 @@
     "eraId": "modern",
     "birth": 1873,
     "death": 1943,
-    "portrait": "images/composers/rachmaninoff.jpg"
+    "portrait": "images/composers/rachmaninoff.jpg",
+    "biography": "ロシア出身の作曲家・ピアニスト。革命後に国外へ移住し、演奏活動を続けながら作曲した。",
+    "listeningStyle": "長い旋律、鐘を思わせる響き、豊かな和声。",
+    "related": [
+      {
+        "id": "tchaikovsky",
+        "label": "先行世代のロシアの作曲家"
+      },
+      {
+        "id": "chopin",
+        "label": "ピアノ音楽から探索"
+      }
+    ]
   },
   {
     "id": "sibelius",
@@ -451,7 +547,19 @@
     "eraId": "modern",
     "birth": 1898,
     "death": 1937,
-    "portrait": "images/composers/gershwin.jpg"
+    "portrait": "images/composers/gershwin.jpg",
+    "biography": "アメリカの劇場音楽や歌曲から出発し、ジャズの語法を演奏会用作品にも取り入れた。",
+    "listeningStyle": "シンコペーションとブルースの響き。",
+    "related": [
+      {
+        "id": "copland",
+        "label": "同時代のアメリカの作曲家"
+      },
+      {
+        "id": "ravel",
+        "label": "ジャズの響きから探索"
+      }
+    ]
   },
   {
     "id": "copland",
