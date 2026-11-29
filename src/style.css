@@ -34,3 +34,6 @@ nav{box-shadow:0 -3px 20px #241a3510;padding-inline:8px}nav button{border-radius
 
 /* Prelude editorial history navigation */
 .history-preview{margin:24px 0}.history-preview .history-link{margin:0}.era-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.era-gallery button{overflow:hidden;text-align:left;padding:0 0 12px;background:#faf7fd;border:1px solid var(--border);border-radius:12px}.era-gallery img{display:block;width:100%;height:100px;object-fit:cover;background:#30243e}.era-gallery strong,.era-gallery small{display:block;margin:8px 10px 0}.era-gallery small{color:var(--muted);margin-top:3px}.context p{white-space:pre-line;line-height:1.9}.context .timeline p{padding:8px 0;margin:0;border-bottom:1px solid var(--border)}.context h2{margin-top:28px}.logo{font-family:Georgia,serif;letter-spacing:-.04em}@media(min-width:600px){.era-gallery{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* Editorial hero: original vector artwork, live text and search remain accessible. */
+.welcome{background-image:linear-gradient(90deg,rgba(28,20,40,.93),rgba(28,20,40,.55) 65%,rgba(28,20,40,.12)),url('../public/images/prelude-hero.svg');background-size:cover;background-position:center;color:#fff}.welcome h1,.welcome p{color:#fff}.welcome input{color:#292331;background:#fff}.era-gallery img{height:clamp(100px,18vw,180px)}
