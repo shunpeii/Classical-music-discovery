@@ -15,7 +15,7 @@ export function App(){
  const {spotify,price,cards,workRows}=catalog({composers,saved,go,toggle});
  return <><header><button className="logo link" onClick={()=>go('home')}>prelude.</button><span>関東 / CLASSICAL MUSIC</span></header><main>{data.sample&&<div className="sample">DEMO · 公演情報は架空のサンプルです</div>}
  {page==='home'?<HomePage eras={eras} composers={composers} concerts={concerts} works={works} era={era} setEra={setEra} go={go} query={query} setQuery={setQuery}/>:
- page==='history'?<HistoryPage eras={eras} era={era} setEra={setEra} selected={selected} composers={composers} go={go}/>:
+ page==='history'?<HistoryPage eras={eras} era={era} setEra={setEra} selected={selected} composers={composers} works={works} go={go}/>:
  page==='composer'&&composer?<ComposerPage composers={composers} key={id} composer={composer} setEra={setEra} go={go} workRows={workRows} works={works} id={id} cards={cards} concerts={concerts}/>:
  page==='work'&&work?<WorkPage work={work} composer={composers.find(c=>c.id===work.composerId)} go={go} spotify={spotify} cards={cards} concerts={concerts} id={id}/>:
  page==='concert'&&concert?<ConcertPage spotify={spotify} concert={concert} go={go} price={price} toggle={toggle} id={id} saved={saved} workRows={workRows} works={works}/>:
