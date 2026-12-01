@@ -1,4 +1,189 @@
 {
   "version": 1,
-  "tasks": []
+  "tasks": [
+    {
+      "id": "QA-001",
+      "definition": "tasks/definitions/QA-001.md",
+      "status": "pending",
+      "dependencies": [],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "QA-002",
+      "definition": "tasks/definitions/QA-002.md",
+      "status": "pending",
+      "dependencies": [
+        "QA-001"
+      ],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "DATA-001",
+      "definition": "tasks/definitions/DATA-001.md",
+      "status": "pending",
+      "dependencies": [],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "UI-001",
+      "definition": "tasks/definitions/UI-001.md",
+      "status": "pending",
+      "dependencies": [],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "DATA-002",
+      "definition": "tasks/definitions/DATA-002.md",
+      "status": "pending",
+      "dependencies": [],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "UI-002",
+      "definition": "tasks/definitions/UI-002.md",
+      "status": "pending",
+      "dependencies": [],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "DATA-003",
+      "definition": "tasks/definitions/DATA-003.md",
+      "status": "pending",
+      "dependencies": [],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "QA-003",
+      "definition": "tasks/definitions/QA-003.md",
+      "status": "pending",
+      "dependencies": [],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "HIST-001",
+      "definition": "tasks/definitions/HIST-001.md",
+      "status": "pending",
+      "dependencies": [],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "UI-003",
+      "definition": "tasks/definitions/UI-003.md",
+      "status": "pending",
+      "dependencies": [],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "DATA-004",
+      "definition": "tasks/definitions/DATA-004.md",
+      "status": "pending",
+      "dependencies": [],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "UI-004",
+      "definition": "tasks/definitions/UI-004.md",
+      "status": "pending",
+      "dependencies": [],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "DATA-005",
+      "definition": "tasks/definitions/DATA-005.md",
+      "status": "pending",
+      "dependencies": [],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "UI-005",
+      "definition": "tasks/definitions/UI-005.md",
+      "status": "pending",
+      "dependencies": [],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "SCR-001",
+      "definition": "tasks/definitions/SCR-001.md",
+      "status": "pending",
+      "dependencies": [],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "SCR-002",
+      "definition": "tasks/definitions/SCR-002.md",
+      "status": "pending",
+      "dependencies": [
+        "SCR-001"
+      ],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "UI-006",
+      "definition": "tasks/definitions/UI-006.md",
+      "status": "pending",
+      "dependencies": [],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "HIST-002",
+      "definition": "tasks/definitions/HIST-002.md",
+      "status": "pending",
+      "dependencies": [],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "QA-004",
+      "definition": "tasks/definitions/QA-004.md",
+      "status": "pending",
+      "dependencies": [],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    },
+    {
+      "id": "QA-005",
+      "definition": "tasks/definitions/QA-005.md",
+      "status": "pending",
+      "dependencies": [],
+      "attempts": 0,
+      "commit": null,
+      "lastError": null
+    }
+  ]
 }
