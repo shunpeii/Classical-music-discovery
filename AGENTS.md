@@ -9,8 +9,7 @@
 - Direct commits to main are authorized by the user; separate branches are optional.
 - Never bypass the Pages workflow check. Do not stop solely because local npm or push-triggered CI logs are unavailable; implement a bounded change and record limitations. Fix known failures before deployment.
 
-## Queue-based execution
+## Manual development
 
 - Long-term goals: ROADMAP.md.
-- Follow tasks/README.md and tasks/queue.json. Execute at most one implementation task per scheduled run. Do not invent tasks or expand scope. Empty queue means stop.
-- Planning is separate from execution. Preserve copyright and robots.txt; no unapproved external SaaS or paid services.
+- Implement changes only when requested by the user. Preserve copyright and robots.txt; no unapproved external SaaS or paid services.
