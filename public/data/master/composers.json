@@ -1,5 +1,20 @@
 [
   {
+    "id": "machaut",
+    "name": "ギヨーム・ド・マショー",
+    "eraId": "medieval",
+    "birth": 1300,
+    "death": 1377,
+    "birthApproximate": true
+  },
+  {
+    "id": "dufay",
+    "name": "ギヨーム・デュファイ",
+    "eraId": "renaissance",
+    "birth": 1397,
+    "death": 1474
+  },
+  {
     "id": "bach",
     "name": "バッハ",
     "eraId": "baroque",

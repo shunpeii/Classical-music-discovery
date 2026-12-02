@@ -14,11 +14,7 @@
     "sourceEventId": 4824,
     "area": "神奈川",
     "workIds": [],
-    "composerIds": [
-      "beethoven",
-      "mendelssohn",
-      "schubert"
-    ],
+    "composerIds": ["beethoven", "mendelssohn", "schubert"],
     "sourceId": "yokohama",
     "id": "concert-fb9ccc04",
     "price": null,
@@ -57,12 +53,8 @@
     ],
     "sourceEventId": 4653,
     "area": "神奈川",
-    "workIds": [
-      "liszt-3"
-    ],
-    "composerIds": [
-      "liszt"
-    ],
+    "workIds": ["liszt-3"],
+    "composerIds": ["liszt"],
     "sourceId": "yokohama",
     "id": "concert-771c09c6",
     "price": null,
@@ -81,13 +73,8 @@
       "ベートーヴェン：交響曲 第9番 ニ短調 op.125「合唱付」"
     ],
     "area": "東京",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven",
-      "takemitsu"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven", "takemitsu"],
     "sourceId": "tokyosymphony",
     "id": "concert-2e6ac2f7",
     "price": null,
@@ -106,13 +93,8 @@
       "ベートーヴェン／交響曲 第4番 変ロ長調 作品60",
       "ベートーヴェン／交響曲 第7番 イ長調 作品92"
     ],
-    "workIds": [
-      "beethoven-12",
-      "beethoven-7"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-12", "beethoven-7"],
+    "composerIds": ["beethoven"],
     "sourceId": "nhk",
     "id": "concert-b101c59",
     "price": null,
@@ -133,10 +115,7 @@
     "sourceEventId": 4715,
     "area": "神奈川",
     "workIds": [],
-    "composerIds": [
-      "bach",
-      "vivaldi"
-    ],
+    "composerIds": ["bach", "vivaldi"],
     "sourceId": "yokohama",
     "id": "concert-329fb5c3",
     "price": null,
@@ -155,13 +134,8 @@
       "ベートーヴェン：交響曲 第9番 ニ短調 op.125「合唱付」"
     ],
     "area": "神奈川",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven",
-      "takemitsu"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven", "takemitsu"],
     "sourceId": "tokyosymphony",
     "id": "concert-d9261f86",
     "price": null,
@@ -173,10 +147,7 @@
     "time": "15:00",
     "venue": "すみだトリフォニーホール 大ホール",
     "sourceUrl": "https://www.njp.or.jp/concerts/261205",
-    "program": [
-      "第1部　オーケストラが紡ぐ、アメリカン・ポップス",
-      "第2部　宮澤エマを迎えて"
-    ],
+    "program": ["第1部　オーケストラが紡ぐ、アメリカン・ポップス", "第2部　宮澤エマを迎えて"],
     "area": "東京",
     "workIds": [],
     "composerIds": [],
@@ -200,10 +171,7 @@
     "sourceEventId": 4716,
     "area": "神奈川",
     "workIds": [],
-    "composerIds": [
-      "bach",
-      "vivaldi"
-    ],
+    "composerIds": ["bach", "vivaldi"],
     "sourceId": "yokohama",
     "id": "concert-e9727968",
     "price": null,
@@ -222,13 +190,8 @@
       "ベートーヴェン／交響曲 第4番 変ロ長調 作品60",
       "ベートーヴェン／交響曲 第7番 イ長調 作品92"
     ],
-    "workIds": [
-      "beethoven-12",
-      "beethoven-7"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-12", "beethoven-7"],
+    "composerIds": ["beethoven"],
     "sourceId": "nhk",
     "id": "concert-e1172ded",
     "price": null,
@@ -250,16 +213,8 @@
       "エルガー：行進曲「威風堂々」第1番"
     ],
     "area": "東京",
-    "workIds": [
-      "elgar-7",
-      "mendelssohn-4"
-    ],
-    "composerIds": [
-      "dvorak",
-      "elgar",
-      "mendelssohn",
-      "mozart"
-    ],
+    "workIds": ["elgar-7", "mendelssohn-4"],
+    "composerIds": ["dvorak", "elgar", "mendelssohn", "mozart"],
     "sourceId": "tokyosymphony",
     "id": "concert-ff547461",
     "price": null,
@@ -279,13 +234,8 @@
     ],
     "sourceEventId": 4656,
     "area": "神奈川",
-    "workIds": [
-      "saintsaens-3"
-    ],
-    "composerIds": [
-      "liszt",
-      "saintsaens"
-    ],
+    "workIds": ["saintsaens-3"],
+    "composerIds": ["liszt", "saintsaens"],
     "sourceId": "yokohama",
     "id": "concert-a3a5376f",
     "price": null,
@@ -313,9 +263,7 @@
     "venue": "横浜みなとみらいホール",
     "venueCode": 20,
     "sourceUrl": "https://kohigarashi.com",
-    "program": [
-      "グルーバー／きよしこの夜"
-    ],
+    "program": ["グルーバー／きよしこの夜"],
     "sourceEventId": 4657,
     "area": "神奈川",
     "workIds": [],
@@ -342,14 +290,8 @@
       "ブロツキー：映画『ニューオーリンズの美女』より「Be My Love」"
     ],
     "area": "東京",
-    "workIds": [
-      "dvorak-4",
-      "tchaikovsky-19"
-    ],
-    "composerIds": [
-      "dvorak",
-      "tchaikovsky"
-    ],
+    "workIds": ["dvorak-4", "tchaikovsky-19"],
+    "composerIds": ["dvorak", "tchaikovsky"],
     "sourceId": "njp",
     "id": "concert-e3ddc145",
     "price": null,
@@ -368,14 +310,8 @@
       "スルンカ／煙─チェロとオーケストラのための（2025／2026）［NHK交響楽団100年記念委嘱作品／チェコ・フィルハーモニー管弦楽団 国際共同委嘱／世界初演］",
       "メンデルスゾーン／交響曲 第3番 イ短調  作品56「スコットランド」"
     ],
-    "workIds": [
-      "mendelssohn-3",
-      "mozart-5"
-    ],
-    "composerIds": [
-      "mendelssohn",
-      "mozart"
-    ],
+    "workIds": ["mendelssohn-3", "mozart-5"],
+    "composerIds": ["mendelssohn", "mozart"],
     "sourceId": "nhk",
     "id": "concert-d9255b0f",
     "price": null,
@@ -394,14 +330,8 @@
       "スルンカ／煙─チェロとオーケストラのための（2025／2026）［NHK交響楽団100年記念委嘱作品／チェコ・フィルハーモニー管弦楽団 国際共同委嘱／世界初演］",
       "メンデルスゾーン／交響曲 第3番 イ短調  作品56「スコットランド」"
     ],
-    "workIds": [
-      "mendelssohn-3",
-      "mozart-5"
-    ],
-    "composerIds": [
-      "mendelssohn",
-      "mozart"
-    ],
+    "workIds": ["mendelssohn-3", "mozart-5"],
+    "composerIds": ["mendelssohn", "mozart"],
     "sourceId": "nhk",
     "id": "concert-8c87326a",
     "price": null,
@@ -424,14 +354,8 @@
       "☆オルガン＆チェロ"
     ],
     "area": "東京",
-    "workIds": [
-      "bach-33",
-      "bach-34"
-    ],
-    "composerIds": [
-      "bach",
-      "brahms"
-    ],
+    "workIds": ["bach-33", "bach-34"],
+    "composerIds": ["bach", "brahms"],
     "sourceId": "triphony",
     "id": "concert-c226984b",
     "price": null,
@@ -443,18 +367,10 @@
     "time": "14:00",
     "venue": "横浜美術館",
     "sourceUrl": "https://www.kanaphil.or.jp/concert/4679/",
-    "program": [
-      "チャイコフスキー／『くるみ割り人形』より",
-      "きみはともだち",
-      "リメンバーミー"
-    ],
+    "program": ["チャイコフスキー／『くるみ割り人形』より", "きみはともだち", "リメンバーミー"],
     "area": "神奈川",
-    "workIds": [
-      "tchaikovsky-8"
-    ],
-    "composerIds": [
-      "tchaikovsky"
-    ],
+    "workIds": ["tchaikovsky-8"],
+    "composerIds": ["tchaikovsky"],
     "sourceId": "kanaphil",
     "id": "concert-426b101a",
     "price": null,
@@ -489,15 +405,8 @@
     ],
     "sourceEventId": 4700,
     "area": "神奈川",
-    "workIds": [
-      "bach-1",
-      "bach-2",
-      "vivaldi-2"
-    ],
-    "composerIds": [
-      "bach",
-      "vivaldi"
-    ],
+    "workIds": ["bach-1", "bach-2", "vivaldi-2"],
+    "composerIds": ["bach", "vivaldi"],
     "sourceId": "yokohama",
     "id": "concert-81a353ec",
     "price": null,
@@ -523,14 +432,8 @@
       "☆オルガン＆チェロ"
     ],
     "area": "東京",
-    "workIds": [
-      "bach-33",
-      "bach-34"
-    ],
-    "composerIds": [
-      "bach",
-      "brahms"
-    ],
+    "workIds": ["bach-33", "bach-34"],
+    "composerIds": ["bach", "brahms"],
     "sourceId": "triphony",
     "id": "concert-495275b3",
     "price": null,
@@ -543,17 +446,11 @@
     "venue": "横浜みなとみらいホール",
     "venueCode": 10,
     "sourceUrl": "https://heilmannclassics.com/",
-    "program": [
-      "F.メンデルスゾーン／オラトリオ「Elias」全曲 "
-    ],
+    "program": ["F.メンデルスゾーン／オラトリオ「Elias」全曲 "],
     "sourceEventId": 4595,
     "area": "神奈川",
-    "workIds": [
-      "mendelssohn-13"
-    ],
-    "composerIds": [
-      "mendelssohn"
-    ],
+    "workIds": ["mendelssohn-13"],
+    "composerIds": ["mendelssohn"],
     "sourceId": "yokohama",
     "id": "concert-92a14dcc",
     "price": null,
@@ -571,12 +468,8 @@
       "ブルックナー：交響曲 第0番 ニ短調"
     ],
     "area": "東京",
-    "workIds": [
-      "bruckner-11"
-    ],
-    "composerIds": [
-      "bruckner"
-    ],
+    "workIds": ["bruckner-11"],
+    "composerIds": ["bruckner"],
     "sourceId": "tokyosymphony",
     "id": "concert-68bd5033",
     "price": null,
@@ -596,15 +489,8 @@
     ],
     "sourceEventId": 4701,
     "area": "神奈川",
-    "workIds": [
-      "bach-1",
-      "bach-2",
-      "vivaldi-2"
-    ],
-    "composerIds": [
-      "bach",
-      "vivaldi"
-    ],
+    "workIds": ["bach-1", "bach-2", "vivaldi-2"],
+    "composerIds": ["bach", "vivaldi"],
     "sourceId": "yokohama",
     "id": "concert-55487ffd",
     "price": null,
@@ -624,12 +510,8 @@
     ],
     "sourceEventId": 4638,
     "area": "神奈川",
-    "workIds": [
-      "mozart-2"
-    ],
-    "composerIds": [
-      "mozart"
-    ],
+    "workIds": ["mozart-2"],
+    "composerIds": ["mozart"],
     "sourceId": "yokohama",
     "id": "concert-5e3cace5",
     "price": null,
@@ -649,17 +531,8 @@
       "ベートーヴェン／ピアノ協奏曲第5番変ホ長調Op.75「皇帝」"
     ],
     "area": "神奈川",
-    "workIds": [
-      "beethoven-24",
-      "beethoven-27",
-      "beethoven-6",
-      "mozart-15"
-    ],
-    "composerIds": [
-      "beethoven",
-      "chopin",
-      "mozart"
-    ],
+    "workIds": ["beethoven-24", "beethoven-27", "beethoven-6", "mozart-15"],
+    "composerIds": ["beethoven", "chopin", "mozart"],
     "sourceId": "kanaphil",
     "id": "concert-2526088b",
     "price": null,
@@ -677,13 +550,8 @@
       "チャイコフスキー：交響曲第4番 ヘ短調 op.36"
     ],
     "area": "東京",
-    "workIds": [
-      "tchaikovsky-2",
-      "tchaikovsky-5"
-    ],
-    "composerIds": [
-      "tchaikovsky"
-    ],
+    "workIds": ["tchaikovsky-2", "tchaikovsky-5"],
+    "composerIds": ["tchaikovsky"],
     "sourceId": "tmso",
     "id": "concert-bf6483b8",
     "price": null,
@@ -701,12 +569,8 @@
       "ブルックナー：交響曲 第0番 ニ短調"
     ],
     "area": "神奈川",
-    "workIds": [
-      "bruckner-11"
-    ],
-    "composerIds": [
-      "bruckner"
-    ],
+    "workIds": ["bruckner-11"],
+    "composerIds": ["bruckner"],
     "sourceId": "tokyosymphony",
     "id": "concert-8dce2de5",
     "price": null,
@@ -754,16 +618,10 @@
     "time": "14:30",
     "venue": "神奈川県立音楽堂",
     "sourceUrl": "https://www.kanaphil.or.jp/concert/4631/",
-    "program": [
-      "ヘンデル／メサイア"
-    ],
+    "program": ["ヘンデル／メサイア"],
     "area": "神奈川",
-    "workIds": [
-      "handel-1"
-    ],
-    "composerIds": [
-      "handel"
-    ],
+    "workIds": ["handel-1"],
+    "composerIds": ["handel"],
     "sourceId": "kanaphil",
     "id": "concert-9cb4d167",
     "price": null,
@@ -781,14 +639,8 @@
       "ベートーヴェン：交響曲第３番 変ホ長調 op.55 「英雄」"
     ],
     "area": "東京",
-    "workIds": [
-      "beethoven-28",
-      "beethoven-4"
-    ],
-    "composerIds": [
-      "beethoven",
-      "rstrauss"
-    ],
+    "workIds": ["beethoven-28", "beethoven-4"],
+    "composerIds": ["beethoven", "rstrauss"],
     "sourceId": "njp",
     "id": "concert-17e0bcb3",
     "price": null,
@@ -821,16 +673,10 @@
     "time": "19:00",
     "venue": "横浜みなとみらいホール",
     "sourceUrl": "https://www.njp.or.jp/concerts/261216",
-    "program": [
-      "ベートーヴェン：交響曲第9番ニ短調『合唱付き』op.125"
-    ],
+    "program": ["ベートーヴェン：交響曲第9番ニ短調『合唱付き』op.125"],
     "area": "神奈川",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "njp",
     "id": "concert-4c3d7efc",
     "price": null,
@@ -843,17 +689,11 @@
     "venue": "横浜みなとみらいホール",
     "venueCode": 10,
     "sourceUrl": "https://www.njp.or.jp/",
-    "program": [
-      "ベートーヴェン／交響曲第9番ニ短調『合唱付き』op.125"
-    ],
+    "program": ["ベートーヴェン／交響曲第9番ニ短調『合唱付き』op.125"],
     "sourceEventId": 4615,
     "area": "神奈川",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "yokohama",
     "id": "concert-b6cd6629",
     "price": null,
@@ -865,16 +705,10 @@
     "time": "19:00",
     "venue": "すみだトリフォニーホール 大ホール",
     "sourceUrl": "https://www.njp.or.jp/concerts/261217",
-    "program": [
-      "ベートーヴェン：交響曲第9番ニ短調『合唱付き』op.125"
-    ],
+    "program": ["ベートーヴェン：交響曲第9番ニ短調『合唱付き』op.125"],
     "area": "東京",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "njp",
     "id": "concert-d2543935",
     "price": null,
@@ -887,17 +721,11 @@
     "venue": "横浜みなとみらいホール",
     "venueCode": 10,
     "sourceUrl": "https://yokokyo.net",
-    "program": [
-      "ベートーヴェン／交響曲第9番 ニ短調 作品125「合唱付き」"
-    ],
+    "program": ["ベートーヴェン／交響曲第9番 ニ短調 作品125「合唱付き」"],
     "sourceEventId": 4598,
     "area": "神奈川",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "yokohama",
     "id": "concert-b3ed5ed8",
     "price": null,
@@ -915,12 +743,8 @@
       "― N響100年特別企画 ベートーヴェン交響曲全曲演奏5 ―",
       "ベートーヴェン／交響曲 第9番 ニ短調 作品125「合唱つき」"
     ],
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "nhk",
     "id": "concert-1e8ce90d",
     "price": null,
@@ -933,18 +757,11 @@
     "venue": "横浜みなとみらいホール",
     "venueCode": 10,
     "sourceUrl": "https://kanagawa-geikyo.com/concert/concert-9149/",
-    "program": [
-      "ハチャトゥリアン／剣の舞",
-      "ラヴェル（志村和音 編曲）／ボレロ"
-    ],
+    "program": ["ハチャトゥリアン／剣の舞", "ラヴェル（志村和音 編曲）／ボレロ"],
     "sourceEventId": 4660,
     "area": "神奈川",
-    "workIds": [
-      "ravel-1"
-    ],
-    "composerIds": [
-      "ravel"
-    ],
+    "workIds": ["ravel-1"],
+    "composerIds": ["ravel"],
     "sourceId": "yokohama",
     "id": "concert-8677aa43",
     "price": null,
@@ -961,12 +778,8 @@
       "ベートーヴェン：交響曲第9番ニ短調『合唱付き』op.125"
     ],
     "area": "東京",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "njp",
     "id": "concert-c3952e85",
     "price": null,
@@ -983,13 +796,8 @@
       "リスト：ダンテ交響曲 S.109*"
     ],
     "area": "東京",
-    "workIds": [
-      "haydn-12"
-    ],
-    "composerIds": [
-      "haydn",
-      "liszt"
-    ],
+    "workIds": ["haydn-12"],
+    "composerIds": ["haydn", "liszt"],
     "sourceId": "tmso",
     "id": "concert-12baf615",
     "price": null,
@@ -1007,12 +815,8 @@
       "― N響100年特別企画 ベートーヴェン交響曲全曲演奏5 ―",
       "ベートーヴェン／交響曲 第9番 ニ短調 作品125「合唱つき」"
     ],
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "nhk",
     "id": "concert-7d0b7b2e",
     "price": null,
@@ -1031,14 +835,8 @@
       "ベートーヴェン：交響曲第9番ニ短調 op.125 『合唱付き』"
     ],
     "area": "東京",
-    "workIds": [
-      "bach-27",
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "bach",
-      "beethoven"
-    ],
+    "workIds": ["bach-27", "beethoven-1"],
+    "composerIds": ["bach", "beethoven"],
     "sourceId": "njp",
     "id": "concert-5143b0b6",
     "price": null,
@@ -1059,9 +857,7 @@
     "sourceEventId": 4671,
     "area": "神奈川",
     "workIds": [],
-    "composerIds": [
-      "elgar"
-    ],
+    "composerIds": ["elgar"],
     "sourceId": "yokohama",
     "id": "concert-f30b82ad",
     "price": null,
@@ -1080,13 +876,8 @@
     ],
     "sourceEventId": 4675,
     "area": "神奈川",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "bach",
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["bach", "beethoven"],
     "sourceId": "yokohama",
     "id": "concert-4504f0c1",
     "price": null,
@@ -1104,12 +895,8 @@
       "― N響100年特別企画 ベートーヴェン交響曲全曲演奏5 ―",
       "ベートーヴェン／交響曲 第9番 ニ短調 作品125「合唱つき」"
     ],
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "nhk",
     "id": "concert-7dc505ba",
     "price": null,
@@ -1121,16 +908,10 @@
     "time": "14:00",
     "venue": "すみだトリフォニーホール 大ホール",
     "sourceUrl": "https://www.njp.or.jp/concerts/261220",
-    "program": [
-      "ベートーヴェン：交響曲第9番ニ短調『合唱付き』op.125"
-    ],
+    "program": ["ベートーヴェン：交響曲第9番ニ短調『合唱付き』op.125"],
     "area": "東京",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "njp",
     "id": "concert-29a8bef3",
     "price": null,
@@ -1143,17 +924,11 @@
     "venue": "横浜みなとみらいホール",
     "venueCode": 10,
     "sourceUrl": "https://www.kanaphil.or.jp/concert/3987/",
-    "program": [
-      "ベートーヴェン／交響曲第9番ニ短調Op.125「合唱付き」"
-    ],
+    "program": ["ベートーヴェン／交響曲第9番ニ短調Op.125「合唱付き」"],
     "sourceEventId": 4743,
     "area": "神奈川",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "yokohama",
     "id": "concert-68de5e",
     "price": null,
@@ -1165,16 +940,10 @@
     "time": "14:00",
     "venue": "東京芸術劇場",
     "sourceUrl": "https://yomikyo.or.jp/concert/2026/01/292-1.php",
-    "program": [
-      "ベートーヴェン：交響曲第9番 ニ短調 作品125「合唱付き」"
-    ],
+    "program": ["ベートーヴェン：交響曲第9番 ニ短調 作品125「合唱付き」"],
     "area": "東京",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "yomikyo",
     "id": "concert-981c0741e6a696623fd1",
     "price": null,
@@ -1192,12 +961,8 @@
       "― N響100年特別企画 ベートーヴェン交響曲全曲演奏5 ―",
       "ベートーヴェン／交響曲 第9番 ニ短調 作品125「合唱つき」"
     ],
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "nhk",
     "id": "concert-7a77e36e",
     "price": null,
@@ -1209,16 +974,10 @@
     "time": "19:00",
     "venue": "サントリーホール",
     "sourceUrl": "https://yomikyo.or.jp/concert/2026/04/post-701.php",
-    "program": [
-      "ベートーヴェン：交響曲第9番 ニ短調 作品125「合唱付き」"
-    ],
+    "program": ["ベートーヴェン：交響曲第9番 ニ短調 作品125「合唱付き」"],
     "area": "東京",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "yomikyo",
     "id": "concert-25b2cf2a907e4f09b09d",
     "price": null,
@@ -1230,16 +989,10 @@
     "time": "19:00",
     "venue": "東京オペラシティ コンサートホール",
     "sourceUrl": "https://www.njp.or.jp/concerts/261221",
-    "program": [
-      "ベートーヴェン：交響曲第9番ニ短調『合唱付き』op.125"
-    ],
+    "program": ["ベートーヴェン：交響曲第9番ニ短調『合唱付き』op.125"],
     "area": "東京",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "njp",
     "id": "concert-97db93d1e06a143b7853",
     "price": null,
@@ -1251,16 +1004,10 @@
     "time": "19:00",
     "venue": "サントリーホール",
     "sourceUrl": "https://yomikyo.or.jp/concert/2026/01/698.php",
-    "program": [
-      "ベートーヴェン：交響曲第9番 ニ短調 作品125「合唱付き」"
-    ],
+    "program": ["ベートーヴェン：交響曲第9番 ニ短調 作品125「合唱付き」"],
     "area": "東京",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "yomikyo",
     "id": "concert-578ac13b4c26a25462c7",
     "price": null,
@@ -1274,15 +1021,9 @@
     "area": "東京",
     "sourceUrl": "https://www.nhkso.or.jp/concert/20261222.html",
     "ticketUrl": "",
-    "program": [
-      "ベートーヴェン／交響曲 第9番 ニ短調 作品125「合唱つき」"
-    ],
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "program": ["ベートーヴェン／交響曲 第9番 ニ短調 作品125「合唱つき」"],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "nhk",
     "id": "concert-cb871335",
     "price": null,
@@ -1299,14 +1040,8 @@
       "ブラームス：ヴァイオリン協奏曲 ニ長調 Op.77"
     ],
     "area": "神奈川",
-    "workIds": [
-      "beethoven-5",
-      "brahms-3"
-    ],
-    "composerIds": [
-      "beethoven",
-      "brahms"
-    ],
+    "workIds": ["beethoven-5", "brahms-3"],
+    "composerIds": ["beethoven", "brahms"],
     "sourceId": "tokyosymphony",
     "id": "concert-c61eb933",
     "price": null,
@@ -1324,13 +1059,8 @@
       "バッハ／「高き天よりわれは来れり」によるカノン風変奏曲 BWV 769*",
       "ベートーヴェン／交響曲 第9番 ニ短調 作品125「合唱つき」"
     ],
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "bach",
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["bach", "beethoven"],
     "sourceId": "nhk",
     "id": "concert-b23fbec5",
     "price": null,
@@ -1358,18 +1088,8 @@
       "アダン：オー・ホーリー・ナイト ★"
     ],
     "area": "神奈川",
-    "workIds": [
-      "dvorak-15",
-      "grieg-2",
-      "mozart-11",
-      "puccini-1"
-    ],
-    "composerIds": [
-      "dvorak",
-      "grieg",
-      "mozart",
-      "puccini"
-    ],
+    "workIds": ["dvorak-15", "grieg-2", "mozart-11", "puccini-1"],
+    "composerIds": ["dvorak", "grieg", "mozart", "puccini"],
     "sourceId": "tokyosymphony",
     "id": "concert-72505abb",
     "price": null,
@@ -1389,12 +1109,8 @@
     ],
     "sourceEventId": 4661,
     "area": "神奈川",
-    "workIds": [
-      "puccini-1"
-    ],
-    "composerIds": [
-      "puccini"
-    ],
+    "workIds": ["puccini-1"],
+    "composerIds": ["puccini"],
     "sourceId": "yokohama",
     "id": "concert-ce8f89ad",
     "price": null,
@@ -1406,16 +1122,10 @@
     "time": "19:00",
     "venue": "東京芸術劇場",
     "sourceUrl": "https://yomikyo.or.jp/concert/2026/04/post-700.php",
-    "program": [
-      "ベートーヴェン：交響曲第9番 ニ短調 作品125 「合唱付き」"
-    ],
+    "program": ["ベートーヴェン：交響曲第9番 ニ短調 作品125 「合唱付き」"],
     "area": "東京",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "yomikyo",
     "id": "concert-cd598cd4525451442cc3",
     "price": null,
@@ -1427,16 +1137,10 @@
     "time": "19:00",
     "venue": "すみだトリフォニーホール",
     "sourceUrl": "https://www.tmso.or.jp/j/concert/detail/detail.php?id=4105",
-    "program": [
-      "ベートーヴェン：交響曲第9番 ニ短調 op.125《合唱付》"
-    ],
+    "program": ["ベートーヴェン：交響曲第9番 ニ短調 op.125《合唱付》"],
     "area": "東京",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "tmso",
     "id": "concert-ca07358a",
     "price": null,
@@ -1455,13 +1159,8 @@
     ],
     "sourceEventId": 4674,
     "area": "神奈川",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "bach",
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["bach", "beethoven"],
     "sourceId": "yokohama",
     "id": "concert-9491453d",
     "price": null,
@@ -1473,16 +1172,10 @@
     "time": "14:00",
     "venue": "東京芸術劇場",
     "sourceUrl": "https://yomikyo.or.jp/concert/2026/01/292.php",
-    "program": [
-      "ベートーヴェン：交響曲第9番 ニ短調 作品125「合唱付き」"
-    ],
+    "program": ["ベートーヴェン：交響曲第9番 ニ短調 作品125「合唱付き」"],
     "area": "東京",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "yomikyo",
     "id": "concert-39f6e31d4b2a2279550d",
     "price": null,
@@ -1494,16 +1187,10 @@
     "time": "14:00",
     "venue": "サントリーホール",
     "sourceUrl": "https://www.tmso.or.jp/j/concert/detail/detail.php?id=4106",
-    "program": [
-      "ベートーヴェン：交響曲第9番 ニ短調 op.125《合唱付》"
-    ],
+    "program": ["ベートーヴェン：交響曲第9番 ニ短調 op.125《合唱付》"],
     "area": "東京",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "tmso",
     "id": "concert-8abdea82",
     "price": null,
@@ -1515,16 +1202,10 @@
     "time": "14:00",
     "venue": "横浜みなとみらいホール",
     "sourceUrl": "https://yomikyo.or.jp/concert/2026/01/155-2.php",
-    "program": [
-      "ベートーヴェン：交響曲第9番 ニ短調 作品125 「合唱付き」"
-    ],
+    "program": ["ベートーヴェン：交響曲第9番 ニ短調 作品125 「合唱付き」"],
     "area": "神奈川",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "yomikyo",
     "id": "concert-d979e6480e0b59a16d63",
     "price": null,
@@ -1537,17 +1218,11 @@
     "venue": "横浜みなとみらいホール",
     "venueCode": 10,
     "sourceUrl": "https://yomikyo.or.jp/concert/2026/01/155-2.php#concert",
-    "program": [
-      "ベートーヴェン／交響曲第9番 ニ短調 作品125 「合唱付き」"
-    ],
+    "program": ["ベートーヴェン／交響曲第9番 ニ短調 作品125 「合唱付き」"],
     "sourceEventId": 4606,
     "area": "神奈川",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "yokohama",
     "id": "concert-d1fc73a",
     "price": null,
@@ -1559,16 +1234,10 @@
     "time": "14:00",
     "venue": "東京芸術劇場コンサートホール",
     "sourceUrl": "https://www.tmso.or.jp/j/concert/detail/detail.php?id=4107",
-    "program": [
-      "ベートーヴェン：交響曲第9番 ニ短調 op.125《合唱付》"
-    ],
+    "program": ["ベートーヴェン：交響曲第9番 ニ短調 op.125《合唱付》"],
     "area": "東京",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "tmso",
     "id": "concert-99decd8e",
     "price": null,
@@ -1587,13 +1256,8 @@
     ],
     "sourceEventId": 4662,
     "area": "神奈川",
-    "workIds": [
-      "beethoven-1",
-      "beethoven-2"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1", "beethoven-2"],
+    "composerIds": ["beethoven"],
     "sourceId": "yokohama",
     "id": "concert-1bcabb95",
     "price": null,
@@ -1605,16 +1269,10 @@
     "time": "18:30",
     "venue": "サントリーホール",
     "sourceUrl": "https://tokyosymphony.jp/concert/57882/",
-    "program": [
-      "ベートーヴェン：交響曲 第9番  二短調 op.125「合唱付」"
-    ],
+    "program": ["ベートーヴェン：交響曲 第9番  二短調 op.125「合唱付」"],
     "area": "東京",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "tokyosymphony",
     "id": "concert-764a54a2",
     "price": null,
@@ -1631,12 +1289,8 @@
       "L.v.Beethoven: Symphony No.9 in D minor, Op.125 “Choral”"
     ],
     "area": "東京",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "cityphil",
     "id": "concert-a0394303",
     "price": null,
@@ -1648,16 +1302,10 @@
     "time": "14:00",
     "venue": "サントリーホール",
     "sourceUrl": "https://tokyosymphony.jp/concert/57891/",
-    "program": [
-      "ベートーヴェン：交響曲 第9番  二短調 op.125「合唱付」"
-    ],
+    "program": ["ベートーヴェン：交響曲 第9番  二短調 op.125「合唱付」"],
     "area": "東京",
-    "workIds": [
-      "beethoven-1"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-1"],
+    "composerIds": ["beethoven"],
     "sourceId": "tokyosymphony",
     "id": "concert-f5a737a6",
     "price": null,
@@ -1681,15 +1329,8 @@
       "『レ・ミゼラブル』から夢やぶれて ♥、星よ ★"
     ],
     "area": "神奈川",
-    "workIds": [
-      "jstrauss-3",
-      "stravinsky-2"
-    ],
-    "composerIds": [
-      "jstrauss",
-      "ravel",
-      "stravinsky"
-    ],
+    "workIds": ["jstrauss-3", "stravinsky-2"],
+    "composerIds": ["jstrauss", "ravel", "stravinsky"],
     "sourceId": "tokyosymphony",
     "id": "concert-2f5d80bc",
     "price": null,
@@ -1727,14 +1368,8 @@
     ],
     "sourceEventId": 4783,
     "area": "神奈川",
-    "workIds": [
-      "jstrauss-1",
-      "jstrauss-5",
-      "jstrauss-6"
-    ],
-    "composerIds": [
-      "jstrauss"
-    ],
+    "workIds": ["jstrauss-1", "jstrauss-5", "jstrauss-6"],
+    "composerIds": ["jstrauss"],
     "sourceId": "yokohama",
     "id": "concert-fe60d167",
     "price": null,
@@ -1775,13 +1410,8 @@
     ],
     "sourceEventId": 4784,
     "area": "神奈川",
-    "workIds": [
-      "jstrauss-1",
-      "jstrauss-4"
-    ],
-    "composerIds": [
-      "jstrauss"
-    ],
+    "workIds": ["jstrauss-1", "jstrauss-4"],
+    "composerIds": ["jstrauss"],
     "sourceId": "yokohama",
     "id": "concert-58c41e55",
     "price": null,
@@ -1799,16 +1429,8 @@
       "チャイコフスキー：ピアノ協奏曲第1番 変ロ短調 Op. 23"
     ],
     "area": "東京",
-    "workIds": [
-      "chopin-3",
-      "rachmaninoff-1",
-      "tchaikovsky-2"
-    ],
-    "composerIds": [
-      "chopin",
-      "rachmaninoff",
-      "tchaikovsky"
-    ],
+    "workIds": ["chopin-3", "rachmaninoff-1", "tchaikovsky-2"],
+    "composerIds": ["chopin", "rachmaninoff", "tchaikovsky"],
     "sourceId": "tokyosymphony",
     "id": "concert-3dcdb419",
     "price": null,
@@ -1829,9 +1451,7 @@
     "sourceEventId": 4766,
     "area": "神奈川",
     "workIds": [],
-    "composerIds": [
-      "beethoven"
-    ],
+    "composerIds": ["beethoven"],
     "sourceId": "yokohama",
     "id": "concert-479db937",
     "price": null,
@@ -1849,14 +1469,8 @@
       "ドヴォルザーク：交響曲 第9番 ホ短調 op.95「新世界より」"
     ],
     "area": "東京",
-    "workIds": [
-      "chopin-3",
-      "dvorak-1"
-    ],
-    "composerIds": [
-      "chopin",
-      "dvorak"
-    ],
+    "workIds": ["chopin-3", "dvorak-1"],
+    "composerIds": ["chopin", "dvorak"],
     "sourceId": "tokyosymphony",
     "id": "concert-981a4039",
     "price": null,
@@ -1894,16 +1508,8 @@
       "伊福部昭／SF交響ファンタジー第1番"
     ],
     "area": "東京",
-    "workIds": [
-      "dvorak-15",
-      "jstrauss-2",
-      "puccini-3"
-    ],
-    "composerIds": [
-      "dvorak",
-      "jstrauss",
-      "puccini"
-    ],
+    "workIds": ["dvorak-15", "jstrauss-2", "puccini-3"],
+    "composerIds": ["dvorak", "jstrauss", "puccini"],
     "sourceId": "triphony",
     "id": "concert-8fab4a8",
     "price": null,
@@ -1923,15 +1529,8 @@
     ],
     "sourceEventId": 4796,
     "area": "神奈川",
-    "workIds": [
-      "jstrauss-1",
-      "ravel-2"
-    ],
-    "composerIds": [
-      "haydn",
-      "jstrauss",
-      "ravel"
-    ],
+    "workIds": ["jstrauss-1", "ravel-2"],
+    "composerIds": ["haydn", "jstrauss", "ravel"],
     "sourceId": "yokohama",
     "id": "concert-e1289e4e",
     "price": null,
@@ -1949,14 +1548,8 @@
       "ドヴォルザーク：交響曲 第9番 ホ短調 op.95「新世界より」"
     ],
     "area": "神奈川",
-    "workIds": [
-      "chopin-3",
-      "dvorak-1"
-    ],
-    "composerIds": [
-      "chopin",
-      "dvorak"
-    ],
+    "workIds": ["chopin-3", "dvorak-1"],
+    "composerIds": ["chopin", "dvorak"],
     "sourceId": "tokyosymphony",
     "id": "concert-5bdcaf9a",
     "price": null,
@@ -1976,14 +1569,8 @@
     ],
     "sourceEventId": 4785,
     "area": "神奈川",
-    "workIds": [
-      "chopin-3",
-      "dvorak-1"
-    ],
-    "composerIds": [
-      "chopin",
-      "dvorak"
-    ],
+    "workIds": ["chopin-3", "dvorak-1"],
+    "composerIds": ["chopin", "dvorak"],
     "sourceId": "yokohama",
     "id": "concert-b97328bf",
     "price": null,
@@ -2011,17 +1598,8 @@
       "J. シュトラウスII世／皇帝円舞曲 作品437",
       "レハール／喜歌劇「ほほえみの国」─「私たちの心に誰が愛を沈めたのか」◇◆"
     ],
-    "workIds": [
-      "jstrauss-2",
-      "jstrauss-4",
-      "wagner-1",
-      "wagner-2",
-      "wagner-5"
-    ],
-    "composerIds": [
-      "jstrauss",
-      "wagner"
-    ],
+    "workIds": ["jstrauss-2", "jstrauss-4", "wagner-1", "wagner-2", "wagner-5"],
+    "composerIds": ["jstrauss", "wagner"],
     "sourceId": "nhk",
     "id": "concert-ef5ac91f",
     "price": null,
@@ -2071,18 +1649,8 @@
       "エルガー：行進曲「威風堂々」第1番"
     ],
     "area": "東京",
-    "workIds": [
-      "bizet-2",
-      "elgar-7",
-      "jstrauss-1"
-    ],
-    "composerIds": [
-      "bizet",
-      "elgar",
-      "jstrauss",
-      "mozart",
-      "verdi"
-    ],
+    "workIds": ["bizet-2", "elgar-7", "jstrauss-1"],
+    "composerIds": ["bizet", "elgar", "jstrauss", "mozart", "verdi"],
     "sourceId": "cityphil",
     "id": "concert-a951d641",
     "price": null,
@@ -2102,14 +1670,8 @@
     ],
     "sourceEventId": 4786,
     "area": "神奈川",
-    "workIds": [
-      "beethoven-24",
-      "beethoven-6"
-    ],
-    "composerIds": [
-      "beethoven",
-      "dvorak"
-    ],
+    "workIds": ["beethoven-24", "beethoven-6"],
+    "composerIds": ["beethoven", "dvorak"],
     "sourceId": "yokohama",
     "id": "concert-750a5d1b",
     "price": null,
@@ -2127,14 +1689,8 @@
       "ドヴォルザーク：交響曲 第9番 ホ短調 op.95「新世界より」"
     ],
     "area": "埼玉",
-    "workIds": [
-      "chopin-3",
-      "dvorak-1"
-    ],
-    "composerIds": [
-      "chopin",
-      "dvorak"
-    ],
+    "workIds": ["chopin-3", "dvorak-1"],
+    "composerIds": ["chopin", "dvorak"],
     "sourceId": "tokyosymphony",
     "id": "concert-9f4d5e08",
     "price": null,
@@ -2163,12 +1719,8 @@
       "東京文化会館オフィシャル・ゴールドパートナー：朝日信用金庫／株式会社リブラン"
     ],
     "area": "東京",
-    "workIds": [
-      "chopin-3"
-    ],
-    "composerIds": [
-      "chopin"
-    ],
+    "workIds": ["chopin-3"],
+    "composerIds": ["chopin"],
     "sourceId": "yomikyo",
     "id": "concert-dafb8444",
     "price": null,
@@ -2196,17 +1748,8 @@
       "J. シュトラウスII世／皇帝円舞曲 作品437",
       "レハール／喜歌劇「ほほえみの国」─「私たちの心に誰が愛を沈めたのか」◇◆"
     ],
-    "workIds": [
-      "jstrauss-2",
-      "jstrauss-4",
-      "wagner-1",
-      "wagner-2",
-      "wagner-5"
-    ],
-    "composerIds": [
-      "jstrauss",
-      "wagner"
-    ],
+    "workIds": ["jstrauss-2", "jstrauss-4", "wagner-1", "wagner-2", "wagner-5"],
+    "composerIds": ["jstrauss", "wagner"],
     "sourceId": "nhk",
     "id": "concert-aca318b0",
     "price": null,
@@ -2227,13 +1770,8 @@
       "I.Stravinsky : The Firebird (original 1910 version)"
     ],
     "area": "東京",
-    "workIds": [
-      "stravinsky-2"
-    ],
-    "composerIds": [
-      "bartok",
-      "stravinsky"
-    ],
+    "workIds": ["stravinsky-2"],
+    "composerIds": ["bartok", "stravinsky"],
     "sourceId": "cityphil",
     "id": "concert-957d6280",
     "price": null,
@@ -2252,15 +1790,8 @@
       "ヨハン・シュトラウス2世：ポルカ・シュネル「観光列車」"
     ],
     "area": "東京",
-    "workIds": [
-      "jstrauss-1",
-      "jstrauss-2",
-      "jstrauss-5",
-      "jstrauss-6"
-    ],
-    "composerIds": [
-      "jstrauss"
-    ],
+    "workIds": ["jstrauss-1", "jstrauss-2", "jstrauss-5", "jstrauss-6"],
+    "composerIds": ["jstrauss"],
     "sourceId": "triphony",
     "id": "concert-75d33961",
     "price": null,
@@ -2272,19 +1803,10 @@
     "time": "14:00",
     "venue": "東京芸術劇場",
     "sourceUrl": "https://yomikyo.or.jp/concert/2026/01/293.php",
-    "program": [
-      "エルガー：チェロ協奏曲 ホ短調 作品85",
-      "ホルスト：組曲「惑星」 作品32"
-    ],
+    "program": ["エルガー：チェロ協奏曲 ホ短調 作品85", "ホルスト：組曲「惑星」 作品32"],
     "area": "東京",
-    "workIds": [
-      "elgar-2",
-      "holst-1"
-    ],
-    "composerIds": [
-      "elgar",
-      "holst"
-    ],
+    "workIds": ["elgar-2", "holst-1"],
+    "composerIds": ["elgar", "holst"],
     "sourceId": "yomikyo",
     "id": "concert-bcac75e8",
     "price": null,
@@ -2298,15 +1820,9 @@
     "area": "東京",
     "sourceUrl": "https://www.nhkso.or.jp/concert/202701A.html",
     "ticketUrl": "https://nhkso.pia.jp/",
-    "program": [
-      "マーラー／交響曲 第9番 ニ長調"
-    ],
-    "workIds": [
-      "mahler-6"
-    ],
-    "composerIds": [
-      "mahler"
-    ],
+    "program": ["マーラー／交響曲 第9番 ニ長調"],
+    "workIds": ["mahler-6"],
+    "composerIds": ["mahler"],
     "sourceId": "nhk",
     "id": "concert-9037e807",
     "price": null,
@@ -2318,19 +1834,10 @@
     "time": "14:00",
     "venue": "東京芸術劇場",
     "sourceUrl": "https://yomikyo.or.jp/concert/2026/01/293-1.php",
-    "program": [
-      "エルガー：チェロ協奏曲 ホ短調 作品85",
-      "ホルスト：組曲「惑星」 作品32"
-    ],
+    "program": ["エルガー：チェロ協奏曲 ホ短調 作品85", "ホルスト：組曲「惑星」 作品32"],
     "area": "東京",
-    "workIds": [
-      "elgar-2",
-      "holst-1"
-    ],
-    "composerIds": [
-      "elgar",
-      "holst"
-    ],
+    "workIds": ["elgar-2", "holst-1"],
+    "composerIds": ["elgar", "holst"],
     "sourceId": "yomikyo",
     "id": "concert-a8f7669b",
     "price": null,
@@ -2385,15 +1892,9 @@
     "area": "東京",
     "sourceUrl": "https://www.nhkso.or.jp/concert/202701A.html",
     "ticketUrl": "https://nhkso.pia.jp/",
-    "program": [
-      "マーラー／交響曲 第9番 ニ長調"
-    ],
-    "workIds": [
-      "mahler-6"
-    ],
-    "composerIds": [
-      "mahler"
-    ],
+    "program": ["マーラー／交響曲 第9番 ニ長調"],
+    "workIds": ["mahler-6"],
+    "composerIds": ["mahler"],
     "sourceId": "nhk",
     "id": "concert-58df543e",
     "price": null,
@@ -2413,12 +1914,8 @@
     ],
     "sourceEventId": 4845,
     "area": "神奈川",
-    "workIds": [
-      "gershwin-2"
-    ],
-    "composerIds": [
-      "gershwin"
-    ],
+    "workIds": ["gershwin-2"],
+    "composerIds": ["gershwin"],
     "sourceId": "yokohama",
     "id": "concert-f428e625",
     "price": null,
@@ -2436,12 +1933,8 @@
       "ショスタコーヴィチ：交響曲第5番ニ短調 Op.47"
     ],
     "area": "東京",
-    "workIds": [
-      "shostakovich-1"
-    ],
-    "composerIds": [
-      "shostakovich"
-    ],
+    "workIds": ["shostakovich-1"],
+    "composerIds": ["shostakovich"],
     "sourceId": "tmso",
     "id": "concert-219061f9",
     "price": null,
@@ -2459,15 +1952,8 @@
       "プロコフィエフ：交響曲第5番 変ロ長調 op.100"
     ],
     "area": "東京",
-    "workIds": [
-      "mozart-1",
-      "prokofiev-5"
-    ],
-    "composerIds": [
-      "mozart",
-      "prokofiev",
-      "takemitsu"
-    ],
+    "workIds": ["mozart-1", "prokofiev-5"],
+    "composerIds": ["mozart", "prokofiev", "takemitsu"],
     "sourceId": "tmso",
     "id": "concert-ecfe6d7710093ef60db5",
     "price": null,
@@ -2485,14 +1971,8 @@
       "シューベルト／近衛秀麿：大交響曲 ハ長調"
     ],
     "area": "東京",
-    "workIds": [
-      "bartok-13",
-      "schubert-6"
-    ],
-    "composerIds": [
-      "bartok",
-      "schubert"
-    ],
+    "workIds": ["bartok-13", "schubert-6"],
+    "composerIds": ["bartok", "schubert"],
     "sourceId": "yomikyo",
     "id": "concert-e0888e2b",
     "price": null,
@@ -2512,12 +1992,8 @@
       "ベートーヴェン／ピアノ協奏曲 第1番 ハ長調 作品15",
       "ニルセン／交響曲 第6番「シンフォニア・センプリーチェ」"
     ],
-    "workIds": [
-      "beethoven-18"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-18"],
+    "composerIds": ["beethoven"],
     "sourceId": "nhk",
     "id": "concert-1e7555cc",
     "price": null,
@@ -2536,16 +2012,8 @@
       "R.シュトラウス：「ばらの騎士」組曲"
     ],
     "area": "神奈川",
-    "workIds": [
-      "jstrauss-4",
-      "mozart-21",
-      "rstrauss-11"
-    ],
-    "composerIds": [
-      "jstrauss",
-      "mozart",
-      "rstrauss"
-    ],
+    "workIds": ["jstrauss-4", "mozart-21", "rstrauss-11"],
+    "composerIds": ["jstrauss", "mozart", "rstrauss"],
     "sourceId": "tokyosymphony",
     "id": "concert-43466e18",
     "price": null,
@@ -2564,14 +2032,8 @@
     ],
     "sourceEventId": 4759,
     "area": "神奈川",
-    "workIds": [
-      "dvorak-1",
-      "mendelssohn-1"
-    ],
-    "composerIds": [
-      "dvorak",
-      "mendelssohn"
-    ],
+    "workIds": ["dvorak-1", "mendelssohn-1"],
+    "composerIds": ["dvorak", "mendelssohn"],
     "sourceId": "yokohama",
     "id": "concert-ddef5ace",
     "price": null,
@@ -2591,16 +2053,8 @@
       "★連弾　♦2台ピアノ"
     ],
     "area": "東京",
-    "workIds": [
-      "ravel-14",
-      "stravinsky-1"
-    ],
-    "composerIds": [
-      "mendelssohn",
-      "ravel",
-      "schubert",
-      "stravinsky"
-    ],
+    "workIds": ["ravel-14", "stravinsky-1"],
+    "composerIds": ["mendelssohn", "ravel", "schubert", "stravinsky"],
     "sourceId": "geigeki",
     "id": "concert-e2a987ba",
     "price": null,
@@ -2613,9 +2067,7 @@
     "venue": "横浜みなとみらいホール",
     "venueCode": 20,
     "sourceUrl": "https://kohigarashi.com",
-    "program": [
-      "モリコーネ／ニュー・シネマ・パラダイス"
-    ],
+    "program": ["モリコーネ／ニュー・シネマ・パラダイス"],
     "sourceEventId": 4751,
     "area": "神奈川",
     "workIds": [],
@@ -2639,12 +2091,8 @@
       "ベートーヴェン／ピアノ協奏曲 第1番 ハ長調 作品15",
       "ニルセン／交響曲 第6番「シンフォニア・センプリーチェ」"
     ],
-    "workIds": [
-      "beethoven-18"
-    ],
-    "composerIds": [
-      "beethoven"
-    ],
+    "workIds": ["beethoven-18"],
+    "composerIds": ["beethoven"],
     "sourceId": "nhk",
     "id": "concert-81760178",
     "price": null,
@@ -2664,14 +2112,8 @@
     ],
     "sourceEventId": 4794,
     "area": "神奈川",
-    "workIds": [
-      "sibelius-4"
-    ],
-    "composerIds": [
-      "berlioz",
-      "saintsaens",
-      "sibelius"
-    ],
+    "workIds": ["sibelius-4"],
+    "composerIds": ["berlioz", "saintsaens", "sibelius"],
     "sourceId": "yokohama",
     "id": "concert-927604a",
     "price": null,
@@ -2692,11 +2134,7 @@
     "sourceEventId": 4787,
     "area": "神奈川",
     "workIds": [],
-    "composerIds": [
-      "beethoven",
-      "prokofiev",
-      "schubert"
-    ],
+    "composerIds": ["beethoven", "prokofiev", "schubert"],
     "sourceId": "yokohama",
     "id": "concert-42942ac2",
     "price": null,
@@ -2716,15 +2154,8 @@
     ],
     "sourceEventId": 4780,
     "area": "神奈川",
-    "workIds": [
-      "gershwin-1",
-      "ravel-14"
-    ],
-    "composerIds": [
-      "gershwin",
-      "rachmaninoff",
-      "ravel"
-    ],
+    "workIds": ["gershwin-1", "ravel-14"],
+    "composerIds": ["gershwin", "rachmaninoff", "ravel"],
     "sourceId": "yokohama",
     "id": "concert-bd08f2e1",
     "price": null,
@@ -2744,17 +2175,8 @@
       "ブラームス／大学祝典序曲 作品80",
       "ブラームス／ハイドンの主題による変奏曲 作品56a"
     ],
-    "workIds": [
-      "brahms-12",
-      "brahms-14",
-      "ravel-5",
-      "stravinsky-6"
-    ],
-    "composerIds": [
-      "brahms",
-      "ravel",
-      "stravinsky"
-    ],
+    "workIds": ["brahms-12", "brahms-14", "ravel-5", "stravinsky-6"],
+    "composerIds": ["brahms", "ravel", "stravinsky"],
     "sourceId": "nhk",
     "id": "concert-66a8595c",
     "price": null,
@@ -2772,14 +2194,8 @@
       "ベルリオーズ：幻想交響曲 作品14"
     ],
     "area": "東京",
-    "workIds": [
-      "berlioz-1",
-      "rachmaninoff-4"
-    ],
-    "composerIds": [
-      "berlioz",
-      "rachmaninoff"
-    ],
+    "workIds": ["berlioz-1", "rachmaninoff-4"],
+    "composerIds": ["berlioz", "rachmaninoff"],
     "sourceId": "yomikyo",
     "id": "concert-9746abff",
     "price": null,
@@ -2798,13 +2214,8 @@
     ],
     "sourceEventId": 4757,
     "area": "神奈川",
-    "workIds": [
-      "mozart-9"
-    ],
-    "composerIds": [
-      "mendelssohn",
-      "mozart"
-    ],
+    "workIds": ["mozart-9"],
+    "composerIds": ["mendelssohn", "mozart"],
     "sourceId": "yokohama",
     "id": "concert-2398370e",
     "price": null,
@@ -2822,14 +2233,8 @@
       "ベルリオーズ：幻想交響曲 作品14"
     ],
     "area": "神奈川",
-    "workIds": [
-      "berlioz-1",
-      "rachmaninoff-4"
-    ],
-    "composerIds": [
-      "berlioz",
-      "rachmaninoff"
-    ],
+    "workIds": ["berlioz-1", "rachmaninoff-4"],
+    "composerIds": ["berlioz", "rachmaninoff"],
     "sourceId": "yomikyo",
     "id": "concert-e098a5b7",
     "price": null,
@@ -2849,14 +2254,8 @@
     ],
     "sourceEventId": 4625,
     "area": "神奈川",
-    "workIds": [
-      "berlioz-1",
-      "rachmaninoff-4"
-    ],
-    "composerIds": [
-      "berlioz",
-      "rachmaninoff"
-    ],
+    "workIds": ["berlioz-1", "rachmaninoff-4"],
+    "composerIds": ["berlioz", "rachmaninoff"],
     "sourceId": "yokohama",
     "id": "concert-17d6c172",
     "price": null,
@@ -2877,9 +2276,7 @@
     "sourceEventId": 4756,
     "area": "神奈川",
     "workIds": [],
-    "composerIds": [
-      "bach"
-    ],
+    "composerIds": ["bach"],
     "sourceId": "yokohama",
     "id": "concert-bd487645",
     "price": null,
@@ -2903,12 +2300,8 @@
       "アンダーソン：フィドル・ファドル"
     ],
     "area": "東京",
-    "workIds": [
-      "gershwin-1"
-    ],
-    "composerIds": [
-      "gershwin"
-    ],
+    "workIds": ["gershwin-1"],
+    "composerIds": ["gershwin"],
     "sourceId": "tokyosymphony",
     "id": "concert-9be7af9dc3e40d19078b",
     "price": null,
@@ -2921,16 +2314,11 @@
     "venue": "横浜みなとみらいホール",
     "venueCode": 10,
     "sourceUrl": "https://platinumsingers.jimdofree.com/",
-    "program": [
-      "フォーレ／レクイエム（1900年版）",
-      "木下牧子／光はここに（オーケストラ版）"
-    ],
+    "program": ["フォーレ／レクイエム（1900年版）", "木下牧子／光はここに（オーケストラ版）"],
     "sourceEventId": 4826,
     "area": "神奈川",
     "workIds": [],
-    "composerIds": [
-      "faure"
-    ],
+    "composerIds": ["faure"],
     "sourceId": "yokohama",
     "id": "concert-e87136cc",
     "price": null,
@@ -2943,10 +2331,7 @@
     "venue": "横浜みなとみらいホール",
     "venueCode": 10,
     "sourceUrl": "https://www.geidai.ac.jp/container/sogakudo/162997.html",
-    "program": [
-      "江田士恩／Re: Silent Letter",
-      "デュプレ／オルガン協奏曲　ホ短調　作品31"
-    ],
+    "program": ["江田士恩／Re: Silent Letter", "デュプレ／オルガン協奏曲　ホ短調　作品31"],
     "sourceEventId": 4850,
     "area": "神奈川",
     "workIds": [],
@@ -2971,14 +2356,8 @@
       "Schoenberg：Verklarte Nacht, Op. 4"
     ],
     "area": "東京",
-    "workIds": [
-      "rstrauss-15",
-      "schoenberg-11"
-    ],
-    "composerIds": [
-      "rstrauss",
-      "schoenberg"
-    ],
+    "workIds": ["rstrauss-15", "schoenberg-11"],
+    "composerIds": ["rstrauss", "schoenberg"],
     "sourceId": "cityphil",
     "id": "concert-baa3149f",
     "price": null,
@@ -2998,12 +2377,8 @@
     ],
     "sourceEventId": 4739,
     "area": "神奈川",
-    "workIds": [
-      "bach-13"
-    ],
-    "composerIds": [
-      "bach"
-    ],
+    "workIds": ["bach-13"],
+    "composerIds": ["bach"],
     "sourceId": "yokohama",
     "id": "concert-c4618c74",
     "price": null,
@@ -3023,13 +2398,8 @@
     ],
     "sourceEventId": 4813,
     "area": "神奈川",
-    "workIds": [
-      "mendelssohn-3"
-    ],
-    "composerIds": [
-      "berlioz",
-      "mendelssohn"
-    ],
+    "workIds": ["mendelssohn-3"],
+    "composerIds": ["berlioz", "mendelssohn"],
     "sourceId": "yokohama",
     "id": "concert-e1694285",
     "price": null,
@@ -3049,16 +2419,8 @@
       "シェーンベルク／室内交響曲 第2番 作品38",
       "シューベルト／交響曲 第7番 ロ短調 D. 759「未完成」"
     ],
-    "workIds": [
-      "mahler-14",
-      "schubert-1"
-    ],
-    "composerIds": [
-      "bach",
-      "mahler",
-      "schoenberg",
-      "schubert"
-    ],
+    "workIds": ["mahler-14", "schubert-1"],
+    "composerIds": ["bach", "mahler", "schoenberg", "schubert"],
     "sourceId": "nhk",
     "id": "concert-9420164b",
     "price": null,
@@ -3075,13 +2437,8 @@
       "ブラームス／弦楽六重奏第2番　ト長調"
     ],
     "area": "東京",
-    "workIds": [
-      "brahms-24"
-    ],
-    "composerIds": [
-      "brahms",
-      "mozart"
-    ],
+    "workIds": ["brahms-24"],
+    "composerIds": ["brahms", "mozart"],
     "sourceId": "triphony",
     "id": "concert-77fe7bad",
     "price": null,
@@ -3119,13 +2476,8 @@
       "ブラームス／弦楽六重奏第2番　ト長調"
     ],
     "area": "東京",
-    "workIds": [
-      "brahms-24"
-    ],
-    "composerIds": [
-      "brahms",
-      "mozart"
-    ],
+    "workIds": ["brahms-24"],
+    "composerIds": ["brahms", "mozart"],
     "sourceId": "triphony",
     "id": "concert-f3030fe2",
     "price": null,
@@ -3145,16 +2497,8 @@
       "シェーンベルク／室内交響曲 第2番 作品38",
       "シューベルト／交響曲 第7番 ロ短調 D. 759「未完成」"
     ],
-    "workIds": [
-      "mahler-14",
-      "schubert-1"
-    ],
-    "composerIds": [
-      "bach",
-      "mahler",
-      "schoenberg",
-      "schubert"
-    ],
+    "workIds": ["mahler-14", "schubert-1"],
+    "composerIds": ["bach", "mahler", "schoenberg", "schubert"],
     "sourceId": "nhk",
     "id": "concert-c8c84f12",
     "price": null,
@@ -3173,12 +2517,8 @@
     ],
     "sourceEventId": 4770,
     "area": "神奈川",
-    "workIds": [
-      "mozart-9"
-    ],
-    "composerIds": [
-      "mozart"
-    ],
+    "workIds": ["mozart-9"],
+    "composerIds": ["mozart"],
     "sourceId": "yokohama",
     "id": "concert-2ecb8eef",
     "price": null,
@@ -3199,14 +2539,8 @@
       "W.A.Mozart : Symphony No.41 in C Major, K. 551, \"Jupiter\""
     ],
     "area": "東京",
-    "workIds": [
-      "mozart-4"
-    ],
-    "composerIds": [
-      "cpebach",
-      "haydn",
-      "mozart"
-    ],
+    "workIds": ["mozart-4"],
+    "composerIds": ["cpebach", "haydn", "mozart"],
     "sourceId": "cityphil",
     "id": "concert-2b2282d5",
     "price": null,
@@ -3226,13 +2560,8 @@
     ],
     "sourceEventId": 4825,
     "area": "神奈川",
-    "workIds": [
-      "rachmaninoff-41"
-    ],
-    "composerIds": [
-      "liszt",
-      "rachmaninoff"
-    ],
+    "workIds": ["rachmaninoff-41"],
+    "composerIds": ["liszt", "rachmaninoff"],
     "sourceId": "yokohama",
     "id": "concert-65077abe",
     "price": null,
@@ -3253,13 +2582,8 @@
       "尾高尚忠／交響詩「蘆屋乙女」作品9",
       "パヌフニク／交響曲 第2番「悲歌」"
     ],
-    "workIds": [
-      "beethoven-17"
-    ],
-    "composerIds": [
-      "beethoven",
-      "schumann"
-    ],
+    "workIds": ["beethoven-17"],
+    "composerIds": ["beethoven", "schumann"],
     "sourceId": "nhk",
     "id": "concert-23a83496",
     "price": null,
@@ -3279,14 +2603,8 @@
     ],
     "sourceEventId": 4788,
     "area": "神奈川",
-    "workIds": [
-      "jstrauss-1"
-    ],
-    "composerIds": [
-      "brahms",
-      "jstrauss",
-      "smetana"
-    ],
+    "workIds": ["jstrauss-1"],
+    "composerIds": ["brahms", "jstrauss", "smetana"],
     "sourceId": "yokohama",
     "id": "concert-d8353759",
     "price": null,
@@ -3307,13 +2625,8 @@
       "尾高尚忠／交響詩「蘆屋乙女」作品9",
       "パヌフニク／交響曲 第2番「悲歌」"
     ],
-    "workIds": [
-      "beethoven-17"
-    ],
-    "composerIds": [
-      "beethoven",
-      "schumann"
-    ],
+    "workIds": ["beethoven-17"],
+    "composerIds": ["beethoven", "schumann"],
     "sourceId": "nhk",
     "id": "concert-a545da12",
     "price": null,
@@ -3336,17 +2649,8 @@
       "★福間  ♦ノアック"
     ],
     "area": "東京",
-    "workIds": [
-      "mozart-9",
-      "satie-6",
-      "tchaikovsky-18"
-    ],
-    "composerIds": [
-      "bach",
-      "mozart",
-      "satie",
-      "tchaikovsky"
-    ],
+    "workIds": ["mozart-9", "satie-6", "tchaikovsky-18"],
+    "composerIds": ["bach", "mozart", "satie", "tchaikovsky"],
     "sourceId": "geigeki",
     "id": "concert-37ea9062",
     "price": null,
@@ -3359,9 +2663,7 @@
     "venue": "横浜みなとみらいホール",
     "venueCode": 10,
     "sourceUrl": "https://sites.google.com/view/saraocher",
-    "program": [
-      "植松伸夫／《ファイナルファンタジーⅦ》シリーズより"
-    ],
+    "program": ["植松伸夫／《ファイナルファンタジーⅦ》シリーズより"],
     "sourceEventId": 4710,
     "area": "神奈川",
     "workIds": [],
@@ -3379,15 +2681,9 @@
     "area": "東京",
     "sourceUrl": "https://www.nhkso.or.jp/concert/20270220_21.html",
     "ticketUrl": "https://nhkso.pia.jp",
-    "program": [
-      "バッハ／マタイ受難曲 BWV 244"
-    ],
-    "workIds": [
-      "bach-4"
-    ],
-    "composerIds": [
-      "bach"
-    ],
+    "program": ["バッハ／マタイ受難曲 BWV 244"],
+    "workIds": ["bach-4"],
+    "composerIds": ["bach"],
     "sourceId": "nhk",
     "id": "concert-4ad5f93c",
     "price": null,
@@ -3407,16 +2703,8 @@
     ],
     "sourceEventId": 4789,
     "area": "神奈川",
-    "workIds": [
-      "beethoven-5",
-      "rachmaninoff-41",
-      "tchaikovsky-2"
-    ],
-    "composerIds": [
-      "beethoven",
-      "rachmaninoff",
-      "tchaikovsky"
-    ],
+    "workIds": ["beethoven-5", "rachmaninoff-41", "tchaikovsky-2"],
+    "composerIds": ["beethoven", "rachmaninoff", "tchaikovsky"],
     "sourceId": "yokohama",
     "id": "concert-4016f04f",
     "price": null,
@@ -3437,9 +2725,7 @@
     "sourceEventId": 4815,
     "area": "神奈川",
     "workIds": [],
-    "composerIds": [
-      "schoenberg"
-    ],
+    "composerIds": ["schoenberg"],
     "sourceId": "yokohama",
     "id": "concert-db774cbd",
     "price": null,
@@ -3453,15 +2739,9 @@
     "area": "東京",
     "sourceUrl": "https://www.nhkso.or.jp/concert/20270220_21.html",
     "ticketUrl": "https://nhkso.pia.jp",
-    "program": [
-      "バッハ／マタイ受難曲 BWV 244"
-    ],
-    "workIds": [
-      "bach-4"
-    ],
-    "composerIds": [
-      "bach"
-    ],
+    "program": ["バッハ／マタイ受難曲 BWV 244"],
+    "workIds": ["bach-4"],
+    "composerIds": ["bach"],
     "sourceId": "nhk",
     "id": "concert-2784a5ec",
     "price": null,
@@ -3481,14 +2761,8 @@
     ],
     "sourceEventId": 4790,
     "area": "神奈川",
-    "workIds": [
-      "brahms-12",
-      "brahms-6"
-    ],
-    "composerIds": [
-      "brahms",
-      "gershwin"
-    ],
+    "workIds": ["brahms-12", "brahms-6"],
+    "composerIds": ["brahms", "gershwin"],
     "sourceId": "yokohama",
     "id": "concert-a90f1017",
     "price": null,
@@ -3522,12 +2796,7 @@
       "ビゼー／「アルルの女」組曲 第2番―「ファランドール」"
     ],
     "workIds": [],
-    "composerIds": [
-      "bizet",
-      "jstrauss",
-      "mussorgsky",
-      "sibelius"
-    ],
+    "composerIds": ["bizet", "jstrauss", "mussorgsky", "sibelius"],
     "sourceId": "nhk",
     "id": "concert-bf00a68",
     "price": null,
@@ -3561,12 +2830,7 @@
       "ビゼー／「アルルの女」組曲 第2番―「ファランドール」"
     ],
     "workIds": [],
-    "composerIds": [
-      "bizet",
-      "jstrauss",
-      "mussorgsky",
-      "sibelius"
-    ],
+    "composerIds": ["bizet", "jstrauss", "mussorgsky", "sibelius"],
     "sourceId": "nhk",
     "id": "concert-54e01007",
     "price": null,
@@ -3586,14 +2850,8 @@
     ],
     "sourceEventId": 4810,
     "area": "神奈川",
-    "workIds": [
-      "mozart-23",
-      "mozart-24"
-    ],
-    "composerIds": [
-      "mozart",
-      "vivaldi"
-    ],
+    "workIds": ["mozart-23", "mozart-24"],
+    "composerIds": ["mozart", "vivaldi"],
     "sourceId": "yokohama",
     "id": "concert-2424e5cf",
     "price": null,
@@ -3613,14 +2871,8 @@
     ],
     "sourceEventId": 4811,
     "area": "神奈川",
-    "workIds": [
-      "mozart-23",
-      "mozart-24"
-    ],
-    "composerIds": [
-      "mozart",
-      "vivaldi"
-    ],
+    "workIds": ["mozart-23", "mozart-24"],
+    "composerIds": ["mozart", "vivaldi"],
     "sourceId": "yokohama",
     "id": "concert-f419076e",
     "price": null,
@@ -3633,15 +2885,11 @@
     "venue": "横浜みなとみらいホール",
     "venueCode": 20,
     "sourceUrl": "http://nature61.wixsite.com/po-nature",
-    "program": [
-      "ヴィヴァルディ／ヴァイオリン協奏曲集Op.8「四季」より"
-    ],
+    "program": ["ヴィヴァルディ／ヴァイオリン協奏曲集Op.8「四季」より"],
     "sourceEventId": 4849,
     "area": "神奈川",
     "workIds": [],
-    "composerIds": [
-      "vivaldi"
-    ],
+    "composerIds": ["vivaldi"],
     "sourceId": "yokohama",
     "id": "concert-c9dc3a87",
     "price": null,
@@ -3661,13 +2909,8 @@
     ],
     "sourceEventId": 4791,
     "area": "神奈川",
-    "workIds": [
-      "beethoven-21"
-    ],
-    "composerIds": [
-      "beethoven",
-      "mozart"
-    ],
+    "workIds": ["beethoven-21"],
+    "composerIds": ["beethoven", "mozart"],
     "sourceId": "yokohama",
     "id": "concert-b1e4e534",
     "price": null,
@@ -3680,9 +2923,7 @@
     "venue": "横浜みなとみらいホール",
     "venueCode": 20,
     "sourceUrl": "https://blueporonia.jimdofree.com/",
-    "program": [
-      "鈴木輝昭／同声(女声)合唱とピアノ(弦楽オーケストラ)のためのじゅうにつき"
-    ],
+    "program": ["鈴木輝昭／同声(女声)合唱とピアノ(弦楽オーケストラ)のためのじゅうにつき"],
     "sourceEventId": 4569,
     "area": "神奈川",
     "workIds": [],
@@ -3705,13 +2946,8 @@
     ],
     "sourceEventId": 4797,
     "area": "神奈川",
-    "workIds": [
-      "beethoven-7"
-    ],
-    "composerIds": [
-      "beethoven",
-      "mozart"
-    ],
+    "workIds": ["beethoven-7"],
+    "composerIds": ["beethoven", "mozart"],
     "sourceId": "yokohama",
     "id": "concert-60ba1c25",
     "price": null,
@@ -3724,20 +2960,11 @@
     "venue": "横浜みなとみらいホール",
     "venueCode": 10,
     "sourceUrl": "https://essenzphil.jp/",
-    "program": [
-      "シベリウス／交響曲第5番",
-      "ブラームス／交響曲第4番"
-    ],
+    "program": ["シベリウス／交響曲第5番", "ブラームス／交響曲第4番"],
     "sourceEventId": 4800,
     "area": "神奈川",
-    "workIds": [
-      "brahms-6",
-      "sibelius-7"
-    ],
-    "composerIds": [
-      "brahms",
-      "sibelius"
-    ],
+    "workIds": ["brahms-6", "sibelius-7"],
+    "composerIds": ["brahms", "sibelius"],
     "sourceId": "yokohama",
     "id": "concert-dcf42f5d",
     "price": null,
@@ -3758,11 +2985,7 @@
     "sourceEventId": 4805,
     "area": "神奈川",
     "workIds": [],
-    "composerIds": [
-      "brahms",
-      "pachelbel",
-      "tchaikovsky"
-    ],
+    "composerIds": ["brahms", "pachelbel", "tchaikovsky"],
     "sourceId": "yokohama",
     "id": "concert-9c8a462b",
     "price": null,
@@ -3796,12 +3019,8 @@
       "Enescu：String Octet in C Major, Op. 7"
     ],
     "area": "東京",
-    "workIds": [
-      "bartok-12"
-    ],
-    "composerIds": [
-      "bartok"
-    ],
+    "workIds": ["bartok-12"],
+    "composerIds": ["bartok"],
     "sourceId": "cityphil",
     "id": "concert-5fdee6a7",
     "price": null,
@@ -3814,17 +3033,11 @@
     "venue": "横浜みなとみらいホール",
     "venueCode": 10,
     "sourceUrl": "https://freudechoryokohama.jimdofree.com/",
-    "program": [
-      "メンデルスゾーン／『エリヤ』"
-    ],
+    "program": ["メンデルスゾーン／『エリヤ』"],
     "sourceEventId": 4748,
     "area": "神奈川",
-    "workIds": [
-      "mendelssohn-13"
-    ],
-    "composerIds": [
-      "mendelssohn"
-    ],
+    "workIds": ["mendelssohn-13"],
+    "composerIds": ["mendelssohn"],
     "sourceId": "yokohama",
     "id": "concert-1f05bbd4",
     "price": null,
@@ -3844,12 +3057,8 @@
     ],
     "sourceEventId": 4744,
     "area": "神奈川",
-    "workIds": [
-      "mussorgsky-1"
-    ],
-    "composerIds": [
-      "mussorgsky"
-    ],
+    "workIds": ["mussorgsky-1"],
+    "composerIds": ["mussorgsky"],
     "sourceId": "yokohama",
     "id": "concert-90e809af",
     "price": null,
@@ -3862,17 +3071,11 @@
     "venue": "横浜みなとみらいホール",
     "venueCode": 10,
     "sourceUrl": "https://www.kanaphil.or.jp/concert/3970/",
-    "program": [
-      "マーラー／交響曲第3番ニ短調"
-    ],
+    "program": ["マーラー／交響曲第3番ニ短調"],
     "sourceEventId": 4814,
     "area": "神奈川",
-    "workIds": [
-      "mahler-7"
-    ],
-    "composerIds": [
-      "mahler"
-    ],
+    "workIds": ["mahler-7"],
+    "composerIds": ["mahler"],
     "sourceId": "yokohama",
     "id": "concert-5bf3aa9b",
     "price": null,
@@ -3890,14 +3093,8 @@
       "ベートーヴェン／ピアノ協奏曲 第5番 変ホ長調 作品73「皇帝」",
       "チャイコフスキー／交響曲 第5番 ホ短調 作品64"
     ],
-    "workIds": [
-      "beethoven-6",
-      "tchaikovsky-1"
-    ],
-    "composerIds": [
-      "beethoven",
-      "tchaikovsky"
-    ],
+    "workIds": ["beethoven-6", "tchaikovsky-1"],
+    "composerIds": ["beethoven", "tchaikovsky"],
     "sourceId": "nhk",
     "id": "concert-c6c694ac",
     "price": null,
@@ -3917,13 +3114,8 @@
     ],
     "sourceEventId": 4746,
     "area": "神奈川",
-    "workIds": [
-      "beethoven-9"
-    ],
-    "composerIds": [
-      "beethoven",
-      "chopin"
-    ],
+    "workIds": ["beethoven-9"],
+    "composerIds": ["beethoven", "chopin"],
     "sourceId": "yokohama",
     "id": "concert-879201a1",
     "price": null,
@@ -3943,15 +3135,8 @@
     ],
     "sourceEventId": 4834,
     "area": "神奈川",
-    "workIds": [
-      "handel-9",
-      "puccini-1",
-      "puccini-3"
-    ],
-    "composerIds": [
-      "handel",
-      "puccini"
-    ],
+    "workIds": ["handel-9", "puccini-1", "puccini-3"],
+    "composerIds": ["handel", "puccini"],
     "sourceId": "yokohama",
     "id": "concert-dee4d64e",
     "price": null,
@@ -3963,17 +3148,10 @@
     "time": "14:00",
     "venue": "東京オペラシティ コンサートホール",
     "sourceUrl": "https://www.cityphil.jp/concert/detail.php?id=754",
-    "program": [
-      "マーラー：交響曲第3番 ニ短調",
-      "G.Mahler : Symphony No.3 in D minor"
-    ],
+    "program": ["マーラー：交響曲第3番 ニ短調", "G.Mahler : Symphony No.3 in D minor"],
     "area": "東京",
-    "workIds": [
-      "mahler-7"
-    ],
-    "composerIds": [
-      "mahler"
-    ],
+    "workIds": ["mahler-7"],
+    "composerIds": ["mahler"],
     "sourceId": "cityphil",
     "id": "concert-1de13dc9",
     "price": null,
@@ -3992,15 +3170,8 @@
       "ブラームス／ヴァイオリン協奏曲 ニ長調 作品77",
       "ベートーヴェン／交響曲 第7番 イ長調 作品92"
     ],
-    "workIds": [
-      "beethoven-7",
-      "brahms-3"
-    ],
-    "composerIds": [
-      "beethoven",
-      "brahms",
-      "schubert"
-    ],
+    "workIds": ["beethoven-7", "brahms-3"],
+    "composerIds": ["beethoven", "brahms", "schubert"],
     "sourceId": "nhk",
     "id": "concert-c286e8a9",
     "price": null,
@@ -4013,10 +3184,7 @@
     "venue": "横浜みなとみらいホール",
     "venueCode": 20,
     "sourceUrl": "https://www.instagram.com/jindai_mandolin/",
-    "program": [
-      "久保田孝／舞踊風組曲第2番",
-      "鈴木静一／タイ舞曲「パゴダの舞姫」"
-    ],
+    "program": ["久保田孝／舞踊風組曲第2番", "鈴木静一／タイ舞曲「パゴダの舞姫」"],
     "sourceEventId": 4768,
     "area": "神奈川",
     "workIds": [],
@@ -4032,17 +3200,10 @@
     "time": "15:00",
     "venue": "すみだトリフォニーホール",
     "sourceUrl": "https://www.triphony.com/concert/detail/2026-04-008870.html",
-    "program": [
-      "ホルスト／日本組曲 作品33",
-      "ホルスト／組曲《惑星》作品32"
-    ],
+    "program": ["ホルスト／日本組曲 作品33", "ホルスト／組曲《惑星》作品32"],
     "area": "東京",
-    "workIds": [
-      "holst-1"
-    ],
-    "composerIds": [
-      "holst"
-    ],
+    "workIds": ["holst-1"],
+    "composerIds": ["holst"],
     "sourceId": "triphony",
     "id": "concert-c75a5fbd",
     "price": null,
@@ -4062,9 +3223,7 @@
     "sourceEventId": 4781,
     "area": "神奈川",
     "workIds": [],
-    "composerIds": [
-      "dvorak"
-    ],
+    "composerIds": ["dvorak"],
     "sourceId": "yokohama",
     "id": "concert-f75f8ff",
     "price": null,
@@ -4085,9 +3244,7 @@
     "sourceEventId": 4798,
     "area": "神奈川",
     "workIds": [],
-    "composerIds": [
-      "mussorgsky"
-    ],
+    "composerIds": ["mussorgsky"],
     "sourceId": "yokohama",
     "id": "concert-fcc993b",
     "price": null,
@@ -4120,15 +3277,9 @@
     "area": "東京",
     "sourceUrl": "https://www.nhkso.or.jp/concert/20270404.html",
     "ticketUrl": "https://nhkso.pia.jp/",
-    "program": [
-      "ワーグナー／歌劇《タンホイザー》（全3幕／ドイツ語上演･日本語字幕付）"
-    ],
-    "workIds": [
-      "wagner-1"
-    ],
-    "composerIds": [
-      "wagner"
-    ],
+    "program": ["ワーグナー／歌劇《タンホイザー》（全3幕／ドイツ語上演･日本語字幕付）"],
+    "workIds": ["wagner-1"],
+    "composerIds": ["wagner"],
     "sourceId": "nhk",
     "id": "concert-998c4ad0",
     "price": null,
@@ -4149,10 +3300,7 @@
     "sourceEventId": 4835,
     "area": "神奈川",
     "workIds": [],
-    "composerIds": [
-      "mendelssohn",
-      "rstrauss"
-    ],
+    "composerIds": ["mendelssohn", "rstrauss"],
     "sourceId": "yokohama",
     "id": "concert-873b7db7",
     "price": null,
@@ -4190,14 +3338,8 @@
       "メンデルスゾーン／ヴァイオリン協奏曲 ホ短調 作品64",
       "R. シュトラウス／アルプス交響曲 作品64"
     ],
-    "workIds": [
-      "mendelssohn-1",
-      "rstrauss-3"
-    ],
-    "composerIds": [
-      "mendelssohn",
-      "rstrauss"
-    ],
+    "workIds": ["mendelssohn-1", "rstrauss-3"],
+    "composerIds": ["mendelssohn", "rstrauss"],
     "sourceId": "nhk",
     "id": "concert-a8fd00be",
     "price": null,
@@ -4215,14 +3357,8 @@
       "メンデルスゾーン／ヴァイオリン協奏曲 ホ短調 作品64",
       "R. シュトラウス／アルプス交響曲 作品64"
     ],
-    "workIds": [
-      "mendelssohn-1",
-      "rstrauss-3"
-    ],
-    "composerIds": [
-      "mendelssohn",
-      "rstrauss"
-    ],
+    "workIds": ["mendelssohn-1", "rstrauss-3"],
+    "composerIds": ["mendelssohn", "rstrauss"],
     "sourceId": "nhk",
     "id": "concert-f52c17a7",
     "price": null,
@@ -4241,12 +3377,8 @@
       "ヒンデミット／バレエ組曲「気高い幻想」",
       "R. シュトラウス／交響詩「ドン・キホーテ」作品35*"
     ],
-    "workIds": [
-      "rstrauss-6"
-    ],
-    "composerIds": [
-      "rstrauss"
-    ],
+    "workIds": ["rstrauss-6"],
+    "composerIds": ["rstrauss"],
     "sourceId": "nhk",
     "id": "concert-f09335fd",
     "price": null,
@@ -4265,12 +3397,8 @@
       "ヒンデミット／バレエ組曲「気高い幻想」",
       "R. シュトラウス／交響詩「ドン・キホーテ」作品35*"
     ],
-    "workIds": [
-      "rstrauss-6"
-    ],
-    "composerIds": [
-      "rstrauss"
-    ],
+    "workIds": ["rstrauss-6"],
+    "composerIds": ["rstrauss"],
     "sourceId": "nhk",
     "id": "concert-8ce85d2",
     "price": null,
@@ -4291,15 +3419,8 @@
       "チン・ウンスク／スビト・コン・フォルツァ",
       "ショスタコーヴィチ／交響曲 第9番 変ホ長調 作品70"
     ],
-    "workIds": [
-      "beethoven-19",
-      "shostakovich-9"
-    ],
-    "composerIds": [
-      "beethoven",
-      "dvorak",
-      "shostakovich"
-    ],
+    "workIds": ["beethoven-19", "shostakovich-9"],
+    "composerIds": ["beethoven", "dvorak", "shostakovich"],
     "sourceId": "nhk",
     "id": "concert-1961379a",
     "price": null,
@@ -4320,15 +3441,8 @@
       "チン・ウンスク／スビト・コン・フォルツァ",
       "ショスタコーヴィチ／交響曲 第9番 変ホ長調 作品70"
     ],
-    "workIds": [
-      "beethoven-19",
-      "shostakovich-9"
-    ],
-    "composerIds": [
-      "beethoven",
-      "dvorak",
-      "shostakovich"
-    ],
+    "workIds": ["beethoven-19", "shostakovich-9"],
+    "composerIds": ["beethoven", "dvorak", "shostakovich"],
     "sourceId": "nhk",
     "id": "concert-7b7d62e0",
     "price": null,
@@ -4348,14 +3462,8 @@
     ],
     "sourceEventId": 4557,
     "area": "神奈川",
-    "workIds": [
-      "tchaikovsky-18",
-      "tchaikovsky-2",
-      "tchaikovsky-3"
-    ],
-    "composerIds": [
-      "tchaikovsky"
-    ],
+    "workIds": ["tchaikovsky-18", "tchaikovsky-2", "tchaikovsky-3"],
+    "composerIds": ["tchaikovsky"],
     "sourceId": "yokohama",
     "id": "concert-2ec4a487",
     "price": null,
@@ -4374,14 +3482,8 @@
       "チャイコフスキー／ピアノ協奏曲 第1番 変ロ短調 作品23",
       "チャイコフスキー／バレエ音楽「白鳥の湖」作品20―「情景」「ワルツ」「小さい白鳥の踊り」「オデットと王子のパ・ダクシオン」「フィナーレの情景」"
     ],
-    "workIds": [
-      "tchaikovsky-18",
-      "tchaikovsky-2",
-      "tchaikovsky-3"
-    ],
-    "composerIds": [
-      "tchaikovsky"
-    ],
+    "workIds": ["tchaikovsky-18", "tchaikovsky-2", "tchaikovsky-3"],
+    "composerIds": ["tchaikovsky"],
     "sourceId": "nhk",
     "id": "concert-2bf04fcf",
     "price": null,
@@ -4401,14 +3503,8 @@
     ],
     "sourceEventId": 4836,
     "area": "神奈川",
-    "workIds": [
-      "chopin-2",
-      "ravel-1"
-    ],
-    "composerIds": [
-      "chopin",
-      "ravel"
-    ],
+    "workIds": ["chopin-2", "ravel-1"],
+    "composerIds": ["chopin", "ravel"],
     "sourceId": "yokohama",
     "id": "concert-d1b52fa8",
     "price": null,
@@ -4426,12 +3522,8 @@
       "グリーグ／ピアノ協奏曲 イ短調 作品16",
       "ステンハンマル／交響曲 第2番ト短調 作品34"
     ],
-    "workIds": [
-      "grieg-1"
-    ],
-    "composerIds": [
-      "grieg"
-    ],
+    "workIds": ["grieg-1"],
+    "composerIds": ["grieg"],
     "sourceId": "nhk",
     "id": "concert-bc9fc188",
     "price": null,
@@ -4449,12 +3541,8 @@
       "グリーグ／ピアノ協奏曲 イ短調 作品16",
       "ステンハンマル／交響曲 第2番ト短調 作品34"
     ],
-    "workIds": [
-      "grieg-1"
-    ],
-    "composerIds": [
-      "grieg"
-    ],
+    "workIds": ["grieg-1"],
+    "composerIds": ["grieg"],
     "sourceId": "nhk",
     "id": "concert-b938ae21",
     "price": null,
@@ -4474,14 +3562,8 @@
       "タイユフェール／小組曲",
       "ラヴェル／バレエ組曲「ダフニスとクロエ」第1番、第2番"
     ],
-    "workIds": [
-      "debussy-2",
-      "ravel-2"
-    ],
-    "composerIds": [
-      "debussy",
-      "ravel"
-    ],
+    "workIds": ["debussy-2", "ravel-2"],
+    "composerIds": ["debussy", "ravel"],
     "sourceId": "nhk",
     "id": "concert-1b43780",
     "price": null,
@@ -4501,14 +3583,8 @@
       "タイユフェール／小組曲",
       "ラヴェル／バレエ組曲「ダフニスとクロエ」第1番、第2番"
     ],
-    "workIds": [
-      "debussy-2",
-      "ravel-2"
-    ],
-    "composerIds": [
-      "debussy",
-      "ravel"
-    ],
+    "workIds": ["debussy-2", "ravel-2"],
+    "composerIds": ["debussy", "ravel"],
     "sourceId": "nhk",
     "id": "concert-2710a913",
     "price": null,
@@ -4528,13 +3604,8 @@
     ],
     "sourceEventId": 4837,
     "area": "神奈川",
-    "workIds": [
-      "ravel-6"
-    ],
-    "composerIds": [
-      "franck",
-      "ravel"
-    ],
+    "workIds": ["ravel-6"],
+    "composerIds": ["franck", "ravel"],
     "sourceId": "yokohama",
     "id": "concert-4a39f1be",
     "price": null,
@@ -4554,13 +3625,8 @@
       "ベートーヴェン／ピアノ協奏曲 第4番ト長調 作品58",
       "R. シュトラウス／組曲「町人貴族」作品60"
     ],
-    "workIds": [
-      "beethoven-20"
-    ],
-    "composerIds": [
-      "beethoven",
-      "rstrauss"
-    ],
+    "workIds": ["beethoven-20"],
+    "composerIds": ["beethoven", "rstrauss"],
     "sourceId": "nhk",
     "id": "concert-d7bb3489",
     "price": null,
@@ -4580,13 +3646,8 @@
       "ベートーヴェン／ピアノ協奏曲 第4番ト長調 作品58",
       "R. シュトラウス／組曲「町人貴族」作品60"
     ],
-    "workIds": [
-      "beethoven-20"
-    ],
-    "composerIds": [
-      "beethoven",
-      "rstrauss"
-    ],
+    "workIds": ["beethoven-20"],
+    "composerIds": ["beethoven", "rstrauss"],
     "sourceId": "nhk",
     "id": "concert-176f8b97",
     "price": null,
@@ -4604,13 +3665,8 @@
       "モーツァルト／交響曲 第35番 ニ長調 K. 385「ハフナー」",
       "ブルックナー／交響曲 第3番 ニ短調「ワーグナー」（第3稿／1889）"
     ],
-    "workIds": [
-      "bruckner-5"
-    ],
-    "composerIds": [
-      "bruckner",
-      "mozart"
-    ],
+    "workIds": ["bruckner-5"],
+    "composerIds": ["bruckner", "mozart"],
     "sourceId": "nhk",
     "id": "concert-9ab99b12",
     "price": null,
@@ -4628,13 +3684,8 @@
       "モーツァルト／交響曲 第35番 ニ長調 K. 385「ハフナー」",
       "ブルックナー／交響曲 第3番 ニ短調「ワーグナー」（第3稿／1889）"
     ],
-    "workIds": [
-      "bruckner-5"
-    ],
-    "composerIds": [
-      "bruckner",
-      "mozart"
-    ],
+    "workIds": ["bruckner-5"],
+    "composerIds": ["bruckner", "mozart"],
     "sourceId": "nhk",
     "id": "concert-30499e79",
     "price": null,
@@ -4653,15 +3704,8 @@
       "モーツァルト／4つの管楽器と管弦楽のための協奏交響曲 変ホ長調 K. 297b",
       "ストラヴィンスキー／バレエ音楽「春の祭典」"
     ],
-    "workIds": [
-      "prokofiev-2",
-      "stravinsky-1"
-    ],
-    "composerIds": [
-      "mozart",
-      "prokofiev",
-      "stravinsky"
-    ],
+    "workIds": ["prokofiev-2", "stravinsky-1"],
+    "composerIds": ["mozart", "prokofiev", "stravinsky"],
     "sourceId": "nhk",
     "id": "concert-95217a52",
     "price": null,
@@ -4680,15 +3724,8 @@
       "モーツァルト／4つの管楽器と管弦楽のための協奏交響曲 変ホ長調 K. 297b",
       "ストラヴィンスキー／バレエ音楽「春の祭典」"
     ],
-    "workIds": [
-      "prokofiev-2",
-      "stravinsky-1"
-    ],
-    "composerIds": [
-      "mozart",
-      "prokofiev",
-      "stravinsky"
-    ],
+    "workIds": ["prokofiev-2", "stravinsky-1"],
+    "composerIds": ["mozart", "prokofiev", "stravinsky"],
     "sourceId": "nhk",
     "id": "concert-91afc6b3",
     "price": null,
@@ -4707,14 +3744,8 @@
       "ベートーヴェン／ピアノ協奏曲 第5番 変ホ長調 作品73「皇帝」",
       "R. シュトラウス／交響詩「英雄の生涯」作品40"
     ],
-    "workIds": [
-      "beethoven-6",
-      "rstrauss-7"
-    ],
-    "composerIds": [
-      "beethoven",
-      "rstrauss"
-    ],
+    "workIds": ["beethoven-6", "rstrauss-7"],
+    "composerIds": ["beethoven", "rstrauss"],
     "sourceId": "nhk",
     "id": "concert-2edc87a2",
     "price": null,
@@ -4733,14 +3764,8 @@
       "ベートーヴェン／ピアノ協奏曲 第5番 変ホ長調 作品73「皇帝」",
       "R. シュトラウス／交響詩「英雄の生涯」作品40"
     ],
-    "workIds": [
-      "beethoven-6",
-      "rstrauss-7"
-    ],
-    "composerIds": [
-      "beethoven",
-      "rstrauss"
-    ],
+    "workIds": ["beethoven-6", "rstrauss-7"],
+    "composerIds": ["beethoven", "rstrauss"],
     "sourceId": "nhk",
     "id": "concert-4618fbee",
     "price": null,
@@ -4760,12 +3785,8 @@
     ],
     "sourceEventId": 4838,
     "area": "神奈川",
-    "workIds": [
-      "chopin-18"
-    ],
-    "composerIds": [
-      "chopin"
-    ],
+    "workIds": ["chopin-18"],
+    "composerIds": ["chopin"],
     "sourceId": "yokohama",
     "id": "concert-4073176b",
     "price": null,
@@ -4784,14 +3805,8 @@
     ],
     "sourceEventId": 4558,
     "area": "神奈川",
-    "workIds": [
-      "prokofiev-3",
-      "tchaikovsky-7"
-    ],
-    "composerIds": [
-      "prokofiev",
-      "tchaikovsky"
-    ],
+    "workIds": ["prokofiev-3", "tchaikovsky-7"],
+    "composerIds": ["prokofiev", "tchaikovsky"],
     "sourceId": "yokohama",
     "id": "concert-9cb99c89",
     "price": null,
@@ -4809,13 +3824,8 @@
       "プロコフィエフ／ピアノ協奏曲 第3番 ハ長調 作品26",
       "チャイコフスキー／バレエ音楽「眠りの森の美女」作品66（抜粋）"
     ],
-    "workIds": [
-      "prokofiev-3"
-    ],
-    "composerIds": [
-      "prokofiev",
-      "tchaikovsky"
-    ],
+    "workIds": ["prokofiev-3"],
+    "composerIds": ["prokofiev", "tchaikovsky"],
     "sourceId": "nhk",
     "id": "concert-7d552991",
     "price": null,
@@ -4835,13 +3845,8 @@
     ],
     "sourceEventId": 4839,
     "area": "神奈川",
-    "workIds": [
-      "ravel-14"
-    ],
-    "composerIds": [
-      "debussy",
-      "ravel"
-    ],
+    "workIds": ["ravel-14"],
+    "composerIds": ["debussy", "ravel"],
     "sourceId": "yokohama",
     "id": "concert-e0d68abe",
     "price": null,

@@ -6,9 +6,7 @@
     "venue": "サントリーホール",
     "area": "東京",
     "price": 3500,
-    "workIds": [
-      "tchaikovsky-1"
-    ],
+    "workIds": ["tchaikovsky-1"],
     "mood": "壮大"
   },
   {
@@ -18,9 +16,7 @@
     "venue": "東京オペラシティ",
     "area": "東京",
     "price": 3000,
-    "workIds": [
-      "mozart-1"
-    ],
+    "workIds": ["mozart-1"],
     "mood": "癒し"
   },
   {
@@ -30,9 +26,7 @@
     "venue": "横浜みなとみらいホール",
     "area": "神奈川",
     "price": 4500,
-    "workIds": [
-      "beethoven-1"
-    ],
+    "workIds": ["beethoven-1"],
     "mood": "壮大"
   }
 ]

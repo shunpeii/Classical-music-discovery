@@ -1,5 +1,51 @@
 [
   {
+    "id": "medieval",
+    "name": "中世",
+    "years": "約500–1400",
+    "description": "祈りの歌から、幾つもの旋律が重なる音楽へ。",
+    "headline": "声が織りなす音楽のはじまり",
+    "story": "教会や修道院では、単旋律の聖歌が礼拝を支えた。一方、宮廷では詩人音楽家が愛や物語を歌った。\n\n聖歌に別の旋律を重ねるオルガヌムから、多声の音楽が発展。14世紀のマショーは、宗教音楽と世俗の歌の両方に足跡を残した。",
+    "sound": "伴奏のない一筋の旋律と、異なる旋律が同時に進む多声音楽。声の重なりやリズムの違いに耳を向けてみよう。",
+    "timeline": [
+      "9世紀頃｜聖歌の記譜が広がる",
+      "12世紀後半｜パリでレオナンらのオルガヌムが発展",
+      "14世紀｜マショーが多声のモテットや世俗歌曲を作曲"
+    ],
+    "listen": "一つの声を追いかけると、ほかの声との関係が聞こえてくる。",
+    "sources": [
+      {
+        "title": "Columbia University · Western Classical Music History",
+        "url": "https://www.columbia.edu/itc/music/ito/history/"
+      }
+    ]
+  },
+  {
+    "id": "renaissance",
+    "name": "ルネサンス",
+    "years": "約1400–1600",
+    "description": "声の調和と、言葉の表情が豊かに広がる。",
+    "headline": "歌が教会から宮廷、家庭へ広がる",
+    "story": "教会のミサ曲やモテットに加え、宮廷や都市でも歌が育まれた。音楽家たちの移動は、地域を越えた様式の交流を促した。\n\n楽譜印刷の普及によって音楽を手に取る人が増え、リュートやヴィオールなどの器楽も親しまれた。",
+    "sound": "複数の声が旋律を受け渡すポリフォニーが発展。宗教曲だけでなく、詩の感情を描くマドリガーレにも多彩な表現がある。",
+    "timeline": [
+      "1436｜デュファイの「花の中の花」がフィレンツェ大聖堂の献堂を祝う",
+      "1501｜ペトルッチが多声楽曲集を出版",
+      "16世紀｜マドリガーレや独立した器楽曲が発展"
+    ],
+    "listen": "同じ旋律が別の声へ移る瞬間や、言葉に合わせた響きの変化を探そう。",
+    "sources": [
+      {
+        "title": "The Met · Music in the Renaissance",
+        "url": "https://www.metmuseum.org/essays/music-in-the-renaissance"
+      },
+      {
+        "title": "Columbia University · Western Classical Music History",
+        "url": "https://www.columbia.edu/itc/music/ito/history/"
+      }
+    ]
+  },
+  {
     "id": "baroque",
     "name": "バロック",
     "years": "1600–1750",
