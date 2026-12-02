@@ -5,7 +5,7 @@ React / TypeScript / Vite を使用しています。
 
 ## ローカルで画面を確認する
 
-Node.js 22以上とnpmを用意し、リポジトリのルートで実行します。
+Node.js 22.6以上とnpmを用意し、リポジトリのルートで実行します。
 
 ```sh
 npm install
@@ -45,11 +45,25 @@ npm run preview -- --host 127.0.0.1 --base /Classical-music-discovery/
 ```sh
 npm run format
 npm run format:check
+npm test
 npm run check
 ```
 
 PrettierでTypeScript・TSX・CSS・HTML・JSON・Markdown・YAMLを整形します。
 設定は `.prettierrc.json`、対象外の生成物や画像は `.prettierignore` に定義しています。
 `npm run check` はESLint・型チェック・本番ビルドを実行します。
+`npm test` はNode.jsのテストランナーで検索の互換性・お気に入り・集計処理を検証します。
+
+## フロントエンドの構成
+
+- `App.tsx` / `AppRoutes.tsx`：読み込み状態と既存のハッシュURLによるページ選択。
+- `hooks/`：カタログ取得（キャンセル・再試行）、画面遷移とスクロール復元、検索条件。
+- `components/`：共通レイアウト、公演・楽曲一覧、時代選択、記事表示など。
+- `FavoritesProvider`：お気に入りの共有とlocalStorageへの保存。保存キーは既存の `opus-saved` を維持。
+- `search.ts` / `catalog.ts`：UIから独立した検索・集計・表示用の純粋関数。
+- `assets.ts`：データ・肖像画・背景画像のベースURL解決。
+
+開発時はReactのStrictModeを有効にしています。通信やイベント購読はEffectのクリーンアップで解除します。
 
 開発方針は [AGENTS.md](AGENTS.md)、今後の計画は [ROADMAP.md](ROADMAP.md) を参照してください。
+公演データ・肖像画の保守スクリプトは [scripts/README.md](scripts/README.md) に構成と実行手順をまとめています。

@@ -4,12 +4,11 @@ import json
 import re
 import unicodedata
 from datetime import datetime
-from pathlib import Path
 from zoneinfo import ZoneInfo
 
-ROOT = Path(__file__).resolve().parents[1]
+from ..paths import ROOT, DIAGNOSTICS
 PUBLIC = ROOT / "public/data/concerts"
-DIAG = ROOT / "scripts/diagnostics"
+DIAG = DIAGNOSTICS
 
 
 def read(path):

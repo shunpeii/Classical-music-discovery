@@ -3,10 +3,10 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - scripts/probe_sources.py
-      - scripts/validate_nhk.py
-      - scripts/validate_sites.py
-      - scripts/candidates.json
+      - scripts/concerts/**
+      - scripts/paths.py
+      - scripts/__init__.py
+      - scripts/config/candidates.json
       - .github/workflows/probe.yml
 concurrency:
   group: probe-concert-sources-main
@@ -25,12 +25,12 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r scripts/requirements.txt ruff
-      - run: ruff check scripts/probe_sources.py
-      - run: python scripts/probe_sources.py
-      - run: ruff check scripts/validate_nhk.py
-      - run: python scripts/validate_nhk.py
-      - run: ruff check scripts/validate_sites.py
-      - run: python scripts/validate_sites.py
+      - run: ruff check scripts/concerts/probe_sources.py
+      - run: python -m scripts.concerts.probe_sources
+      - run: ruff check scripts/concerts/validate_nhk.py
+      - run: python -m scripts.concerts.validate_nhk
+      - run: ruff check scripts/concerts/validate_sites.py
+      - run: python -m scripts.concerts.validate_sites
       - name: Commit diagnostics
         run: |
           git config user.name 'github-actions[bot]'

@@ -3,13 +3,14 @@ import io
 import json
 import re
 from contextlib import redirect_stdout
-from pathlib import Path
 from urllib.parse import urljoin, urlparse
 from urllib.robotparser import RobotFileParser
 
 import requests
 from bs4 import BeautifulSoup
-from extractors import jsonld
+
+from ..paths import CONFIG, DIAGNOSTICS
+from .extractors import jsonld
 
 AGENT = "OpusConcertDiscovery/0.1"
 
@@ -100,7 +101,7 @@ def probe(source):
 
 
 def main():
-    sources = json.loads(Path(__file__).with_name("candidates.json").read_text())
+    sources = json.loads((CONFIG / "candidates.json").read_text())
     results = []
     for source in sources:
         buffer = io.StringIO()
@@ -112,7 +113,7 @@ def main():
         output = buffer.getvalue()
         print(source["id"], output)
         results.append({"id": source["id"], "url": source["url"], "diagnostics": output})
-    destination = Path(__file__).with_name("diagnostics") / "latest.json"
+    destination = DIAGNOSTICS / "latest.json"
     destination.parent.mkdir(exist_ok=True)
     destination.write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8")
 

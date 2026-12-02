@@ -1,6 +1,16 @@
+import { EraSelector } from '../components/EraSelector';
 import { editorialStyle } from '../editorial';
 import { Portrait } from '../components/Portrait';
 import type { Era, Composer, Work } from '../types';
+const picks: Record<string, string[]> = {
+  medieval: ['machaut-1'],
+  renaissance: ['dufay-1'],
+  baroque: ['bach-1', 'vivaldi-1'],
+  classical: ['mozart-1', 'beethoven-2'],
+  romantic: ['chopin-1', 'berlioz-1'],
+  modern: ['stravinsky-1', 'holst-1'],
+};
+
 type Props = {
   eras: Era[];
   era: string;
@@ -11,14 +21,6 @@ type Props = {
   go: (r: string) => void;
 };
 export function HistoryPage({ eras, era, setEra, selected, composers, works = [], go }: Props) {
-  const picks: Record<string, string[]> = {
-    medieval: ['machaut-1'],
-    renaissance: ['dufay-1'],
-    baroque: ['bach-1', 'vivaldi-1'],
-    classical: ['mozart-1', 'beethoven-2'],
-    romantic: ['chopin-1', 'berlioz-1'],
-    modern: ['stravinsky-1', 'holst-1'],
-  };
   const examples = (picks[selected.id] || []).flatMap((id) => works.filter((w) => w.id === id));
   return (
     <>
@@ -26,14 +28,7 @@ export function HistoryPage({ eras, era, setEra, selected, composers, works = []
         <small>EXPLORE THE WORLD OF MUSIC</small>
         <h1>音楽の歴史を、旅する。</h1>
       </div>
-      <div className="eras">
-        {eras.map((e) => (
-          <button className={era === e.id ? 'active' : ''} key={e.id} onClick={() => setEra(e.id)}>
-            {e.name}
-            <small>{e.years}</small>
-          </button>
-        ))}
-      </div>
+      <EraSelector eras={eras} value={era} onChange={setEra} />
       <section className="eraHero editorial-hero" style={editorialStyle(selected.id)}>
         <small>{selected.years}</small>
         <h2>{selected.name}</h2>
@@ -51,10 +46,10 @@ export function HistoryPage({ eras, era, setEra, selected, composers, works = []
         <h2>音楽の特徴</h2>
         <p>{selected.sound}</p>
         <aside className="listen-note">{selected.listen}</aside>
-        {selected.sources?.length && (
+        {Boolean(selected.sources?.length) && (
           <p className="history-sources">
             参考資料：
-            {selected.sources.map((s) => (
+            {selected.sources?.map((s) => (
               <a key={s.url} href={s.url} target="_blank" rel="noreferrer">
                 {s.title}
               </a>

@@ -9,9 +9,9 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse
 from urllib.robotparser import RobotFileParser
 import requests
-from extractors import jsonld, css, api_json, rss, price
+from .extractors import jsonld, css, api_json, rss, price
 
-ROOT = Path(__file__).resolve().parents[1]
+from ..paths import ROOT, CONFIG
 OUT = ROOT / "public/data/concerts"
 AGENT = "OpusConcertDiscovery/0.1"
 
@@ -83,7 +83,7 @@ def scrape(source):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--config", type=Path, default=ROOT/"scripts/sources.json")
+    parser.add_argument("--config", type=Path, default=CONFIG/"sources.json")
     args = parser.parse_args()
     sources = [s for s in read(args.config) if s.get('approved')]
     if not sources:

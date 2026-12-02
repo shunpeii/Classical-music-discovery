@@ -1,4 +1,8 @@
-import { editorialImage, editorialStyle } from '../editorial';
+import { useMemo } from 'react';
+import { composerConcertCounts, sortConcerts } from '../catalog';
+import { EditorialImage } from '../components/EditorialImage';
+import { EraSelector } from '../components/EraSelector';
+import { editorialStyle } from '../editorial';
 import type { Era, Composer, Concert, Work } from '../types';
 import { Portrait } from '../components/Portrait';
 type Props = {
@@ -23,15 +27,7 @@ export function HomePage({
   query,
   setQuery,
 }: Props) {
-  const counts = new Map<string, number>();
-  const owners = new Map(works.map((w) => [w.id, w.composerId]));
-  for (const concert of concerts) {
-    const ids = new Set([
-      ...(concert.composerIds || []),
-      ...concert.workIds.map((id) => owners.get(id)),
-    ]);
-    for (const id of ids) if (id) counts.set(id, (counts.get(id) || 0) + 1);
-  }
+  const counts = useMemo(() => composerConcertCounts(concerts, works), [concerts, works]);
   return (
     <>
       <section className="welcome editorial-hero" style={editorialStyle('home')}>
@@ -83,16 +79,7 @@ export function HomePage({
                 go('history');
               }}
             >
-              <img
-                loading="lazy"
-                src={editorialImage(e.id).src}
-                style={{ objectPosition: editorialImage(e.id).position }}
-                decoding="async"
-                onError={(event) => {
-                  event.currentTarget.style.visibility = 'hidden';
-                }}
-                alt=""
-              />
+              <EditorialImage id={e.id} />
               <strong>{e.name}</strong>
               <small>{e.years}</small>
             </button>
@@ -101,18 +88,7 @@ export function HomePage({
       </section>
       <section className="browse">
         <h2>時代から探す</h2>
-        <div className="eras">
-          {eras.map((e) => (
-            <button
-              className={era === e.id ? 'active' : ''}
-              key={e.id}
-              onClick={() => setEra(e.id)}
-            >
-              {e.name}
-              <small>{e.years}</small>
-            </button>
-          ))}
-        </div>
+        <EraSelector eras={eras} value={era} onChange={setEra} />
         <h2>この時代の有名な作曲家</h2>
         <div className="composer-grid">
           {composers
@@ -136,8 +112,7 @@ export function HomePage({
             すべて見る ›
           </button>
         </div>
-        {[...concerts]
-          .sort((a, b) => a.date.localeCompare(b.date))
+        {sortConcerts(concerts)
           .slice(0, 4)
           .map((c) => (
             <button className="upcoming-row" key={c.id} onClick={() => go('concert/' + c.id)}>

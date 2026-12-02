@@ -4,8 +4,10 @@ on:
   push:
     branches: [main]
     paths:
-      - scripts/fetch_portraits.py
-      - scripts/portrait_sources.json
+      - scripts/portraits/**
+      - scripts/paths.py
+      - scripts/__init__.py
+      - scripts/config/portrait_sources.json
       - .github/workflows/portraits.yml
 permissions:
   contents: write
@@ -21,7 +23,7 @@ jobs:
       - name: Fetch portraits
         id: fetch
         continue-on-error: true
-        run: python scripts/fetch_portraits.py
+        run: python -m scripts.portraits.fetch_portraits
       - name: Commit downloaded images
         run: |
           git config user.name "github-actions[bot]"

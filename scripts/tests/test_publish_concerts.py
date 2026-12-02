@@ -1,6 +1,6 @@
 import unittest
 
-from publish_concerts import identity, merge
+from scripts.concerts.publish_concerts import identity, merge
 
 
 class PublishTests(unittest.TestCase):

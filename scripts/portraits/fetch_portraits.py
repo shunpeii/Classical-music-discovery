@@ -1,10 +1,10 @@
-import json, pathlib, urllib.request, urllib.parse, time, re, html
+import json, urllib.request, urllib.parse, time, re, html
 from PIL import Image, ImageOps
 from io import BytesIO
-ROOT=pathlib.Path(__file__).resolve().parents[1]
+from ..paths import ROOT, CONFIG
 OUT=ROOT/'public/images/composers'
 OUT.mkdir(parents=True,exist_ok=True)
-sources=json.loads((ROOT/'scripts/portrait_sources.json').read_text())
+sources=json.loads((CONFIG/'portrait_sources.json').read_text())
 master=ROOT/'public/data/master/composers.json'
 composers=json.loads(master.read_text())
 credits=OUT/'credits.json'

@@ -1,35 +1,26 @@
-import { genre, profiles, relationships } from '../discovery';
+import { ComposerBiography } from '../components/ComposerBiography';
+import { WorkList } from '../components/WorkList';
+import { ConcertList } from '../components/ConcertList';
+import { genre } from '../discovery';
 import { useState } from 'react';
 import { Portrait } from '../components/Portrait';
-import type { ReactNode } from 'react';
 import type { Composer, Work, Concert } from '../types';
 type Props = {
   composer: Composer;
   composers: Composer[];
   setEra: (s: string) => void;
   go: (r: string) => void;
-  workRows: (items: Work[]) => ReactNode;
   works: Work[];
-  id: string;
-  cards: (items: Concert[]) => ReactNode;
   concerts: Concert[];
 };
-export function ComposerPage({
-  composer,
-  composers,
-  setEra,
-  go,
-  workRows,
-  works,
-  id,
-  cards,
-  concerts,
-}: Props) {
-  const [tab, setTab] = useState('works');
+export function ComposerPage({ composer, composers, setEra, go, works, concerts }: Props) {
+  const id = composer.id;
+  const [tab, setTab] = useState<'about' | 'works' | 'timeline' | 'concerts'>('works');
   const [category, setCategory] = useState('');
   const own = works.filter((w) => w.composerId === id);
+  const ownIds = new Set(own.map((work) => work.id));
   const upcoming = concerts.filter(
-    (c) => c.composerIds?.includes(id) || c.workIds.some((w) => own.some((x) => x.id === w)),
+    (c) => c.composerIds?.includes(id) || c.workIds.some((workId) => ownIds.has(workId)),
   );
   const chronological = [...own].sort(
     (a, b) => (a.compositionYear ?? Infinity) - (b.compositionYear ?? Infinity),
@@ -74,60 +65,11 @@ export function ComposerPage({
           </button>
         </div>
         {tab === 'about' ? (
-          <section>
-            <h2>作曲家について</h2>
-            <p>{profiles[id] || '人物紹介は準備中です。'}</p>
-            <h2>生涯と作品の年表</h2>
-            <div className="timeline">
-              <p>
-                <strong>
-                  {composer.birth}年{composer.birthApproximate ? '頃' : ''}
-                </strong>{' '}
-                誕生
-              </p>
-              {chronological
-                .filter(
-                  (w) =>
-                    w.compositionYear &&
-                    w.compositionYear >= composer.birth &&
-                    w.compositionYear <= composer.death &&
-                    w.featured !== false,
-                )
-                .map((w) => (
-                  <div key={w.id}>
-                    <small>
-                      {w.compositionYear}年 · 約{w.compositionYear! - composer.birth}歳
-                    </small>
-                    {workRows([w])}
-                  </div>
-                ))}
-              <p>
-                <strong>{composer.death}年</strong> 死去
-              </p>
-            </div>
-            <small>登録済みの代表作と生没年に基づく年表です。</small>
-            <h2>関連作曲家</h2>
-            {(relationships[id] || []).map((rel) => {
-              const person = composers.find((c) => c.id === rel.id);
-              return person ? (
-                <button className="work-row" key={rel.id} onClick={() => go('composer/' + rel.id)}>
-                  <strong>{person.name}</strong>
-                  <small>{rel.label}</small>
-                  <span>›</span>
-                </button>
-              ) : null;
-            })}
-            <h2>同じ時代の作曲家</h2>
-            {composers
-              .filter((c) => c.eraId === composer.eraId && c.id !== id)
-              .slice(0, 6)
-              .map((c) => (
-                <button className="work-row" key={c.id} onClick={() => go('composer/' + c.id)}>
-                  <strong>{c.name}</strong>
-                  <span>›</span>
-                </button>
-              ))}
-          </section>
+          <ComposerBiography
+            composer={composer}
+            composers={composers}
+            chronological={chronological}
+          />
         ) : tab === 'works' ? (
           <>
             <div className="filters">
@@ -142,9 +84,11 @@ export function ComposerPage({
                 ))}
               </select>
             </div>
-            {workRows(
-              own.filter((w) => (category ? genre(w.title) === category : w.featured !== false)),
-            )}
+            <WorkList
+              items={own.filter((w) =>
+                category ? genre(w.title) === category : w.featured !== false,
+              )}
+            />
           </>
         ) : tab === 'timeline' ? (
           <div className="work-timeline">
@@ -158,12 +102,12 @@ export function ComposerPage({
                   </strong>
                   {w.compositionYear && <small>約{w.compositionYear - composer.birth}歳</small>}
                 </div>
-                {workRows([w])}
+                <WorkList items={[w]} />
               </div>
             ))}
           </div>
         ) : (
-          cards(upcoming)
+          <ConcertList items={upcoming} />
         )}
       </div>
     </>

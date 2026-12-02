@@ -1,3 +1,4 @@
+import { assetUrl } from './assets';
 import type { CSSProperties } from 'react';
 
 const positions: Record<string, string> = {
@@ -16,10 +17,7 @@ const positions: Record<string, string> = {
 export function editorialImage(id: string) {
   const key = Object.hasOwn(positions, id) ? id : 'history';
   return {
-    src: new URL(
-      `images/editorial/${key}.webp`,
-      new URL(import.meta.env.BASE_URL, document.baseURI),
-    ).href,
+    src: assetUrl(`images/editorial/${key}.webp`),
     position: positions[key],
   };
 }

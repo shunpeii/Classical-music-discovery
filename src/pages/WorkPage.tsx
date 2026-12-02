@@ -1,17 +1,17 @@
+import { WorkArticle } from '../components/WorkArticle';
+import { spotifyUrl } from '../catalog';
+import { ConcertList } from '../components/ConcertList';
 import { editorialStyle } from '../editorial';
 import { genre } from '../discovery';
-import type { ReactNode } from 'react';
 import type { Work, Concert, Composer } from '../types';
 type Props = {
   work: Work;
   composer?: Composer;
   go: (r: string) => void;
-  spotify: (w: Work) => string;
-  cards: (items: Concert[]) => ReactNode;
   concerts: Concert[];
-  id: string;
 };
-export function WorkPage({ work, composer, go, spotify, cards, concerts, id }: Props) {
+export function WorkPage({ work, composer, go, concerts }: Props) {
+  const relatedConcerts = concerts.filter((concert) => concert.workIds.includes(work.id));
   return (
     <>
       <section className="work-hero editorial-hero" style={editorialStyle('work')}>
@@ -33,54 +33,7 @@ export function WorkPage({ work, composer, go, spotify, cards, concerts, id }: P
           <p>作曲時の年齢：約{work.compositionYear - composer.birth}歳</p>
         )}
         {work.article ? (
-          <article className="work-article">
-            <h2>作品を知る</h2>
-            <h3>作曲背景</h3>
-            <p>{work.article.background}</p>
-            {work.article.titleOrigin && (
-              <>
-                <h3>曲名の由来</h3>
-                <p>{work.article.titleOrigin}</p>
-              </>
-            )}
-            {work.article.movements?.length ? (
-              <>
-                <h3>楽章・構成</h3>
-                <ol>
-                  {work.article.movements.map((m) => (
-                    <li key={m.title}>
-                      <strong>{m.title}</strong>
-                      <p>{m.description}</p>
-                    </li>
-                  ))}
-                </ol>
-              </>
-            ) : null}
-            <h3>聴きどころ</h3>
-            <p>{work.article.listening}</p>
-            {work.article.episode && (
-              <>
-                <h3>エピソード</h3>
-                <p>{work.article.episode}</p>
-              </>
-            )}
-            {work.article.sources?.length ? (
-              <>
-                <h3>参考資料</h3>
-                <ul>
-                  {work.article.sources.map((s) => (
-                    <li key={s.url}>
-                      <a href={s.url} target="_blank" rel="noreferrer">
-                        {s.title} ↗
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </>
-            ) : (
-              <small>出典確認・参考資料の追加は準備中です。</small>
-            )}
-          </article>
+          <WorkArticle article={work.article} />
         ) : (
           <>
             <h2>聴きどころ</h2>
@@ -88,12 +41,17 @@ export function WorkPage({ work, composer, go, spotify, cards, concerts, id }: P
             <small>詳細解説は準備中です。</small>
           </>
         )}
-        <a className="listen-button" href={spotify(work)} target="_blank" rel="noreferrer">
+        <a
+          className="listen-button"
+          href={spotifyUrl(work, composer)}
+          target="_blank"
+          rel="noreferrer"
+        >
           ▶ Spotifyでこの曲を聴く
         </a>
         <h2>この曲が聴けるコンサート</h2>
-        <p>{concerts.filter((c) => c.workIds.includes(id)).length}件の公演</p>
-        {cards(concerts.filter((c) => c.workIds.includes(id)))}
+        <p>{relatedConcerts.length}件の公演</p>
+        <ConcertList items={relatedConcerts} />
       </div>
     </>
   );

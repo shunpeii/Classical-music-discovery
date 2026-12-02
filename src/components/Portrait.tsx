@@ -1,3 +1,4 @@
+import { assetUrl } from '../assets';
 import { useState } from 'react';
 import type { Composer } from '../types';
 export function Portrait({
@@ -9,12 +10,7 @@ export function Portrait({
   detail?: boolean;
   priority?: boolean;
 }) {
-  const src = composer.portrait
-    ? new URL(
-        composer.portrait.replace(/^\/+/, ''),
-        new URL(import.meta.env.BASE_URL, document.baseURI),
-      ).href
-    : undefined;
+  const src = composer.portrait ? assetUrl(composer.portrait) : undefined;
   const [failedSrc, setFailedSrc] = useState<string>();
   return (
     <div className="composer-photo">

@@ -3,7 +3,6 @@ import datetime as dt
 import json
 import re
 import unicodedata
-from pathlib import Path
 from urllib.parse import urljoin
 from urllib.robotparser import RobotFileParser
 from zoneinfo import ZoneInfo
@@ -11,7 +10,8 @@ from zoneinfo import ZoneInfo
 import requests
 from bs4 import BeautifulSoup
 
-ROOT = Path(__file__).resolve().parents[1]
+from ..paths import DIAGNOSTICS, ROOT
+
 BASE = "https://www.nhkso.or.jp/"
 AGENT = "OpusConcertDiscovery/0.1"
 AREAS = {"NHKホール": "東京", "サントリーホール": "東京", "東京芸術劇場": "東京",
@@ -214,7 +214,7 @@ def main():
               "matchedConcertCount": sum(bool(r["workIds"]) for r in rows),
               "composerMatchedConcertCount": sum(bool(r["composerIds"]) for r in rows),
               "unknownOrOutsideAreaVenues": unknown, "unmatchedSongs": unmatched, "rows": rows}
-    destination = ROOT / "scripts/diagnostics/nhk-validation.json"
+    destination = DIAGNOSTICS / "nhk-validation.json"
     destination.parent.mkdir(exist_ok=True)
     destination.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     print("Normalized:", len(rows), "Matched:", report["matchedConcertCount"])

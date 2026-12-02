@@ -1,6 +1,6 @@
 import unittest
-from extractors import jsonld, css, api_json, rss, price
-from scrape import normalize
+from scripts.concerts.extractors import jsonld, css, api_json, rss, price
+from scripts.concerts.scrape import normalize
 
 
 class ExtractorTests(unittest.TestCase):

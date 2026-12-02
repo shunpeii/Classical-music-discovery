@@ -1,12 +1,12 @@
-import type { ReactNode } from 'react';
+import { useFavorites } from '../components/FavoritesProvider';
+import { ConcertList } from '../components/ConcertList';
 import type { Concert } from '../types';
 type Props = {
   go: (r: string) => void;
-  cards: (items: Concert[]) => ReactNode;
   concerts: Concert[];
-  saved: string[];
 };
-export function SavedPage({ go, cards, concerts, saved }: Props) {
+export function SavedPage({ go, concerts }: Props) {
+  const { saved } = useFavorites();
   const items = concerts.filter((c) => saved.includes(c.id));
   return (
     <>
@@ -15,7 +15,7 @@ export function SavedPage({ go, cards, concerts, saved }: Props) {
         <h1>お気に入り ({items.length})</h1>
       </div>
       {items.length ? (
-        cards(items)
+        <ConcertList items={items} />
       ) : (
         <div className="empty-state">
           <h2>気になる公演を保存しよう</h2>

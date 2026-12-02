@@ -8,7 +8,9 @@ from zoneinfo import ZoneInfo
 
 import requests
 from bs4 import BeautifulSoup
-from validate_nhk import AGENT, AREAS, ROOT, composer_ids, expand_program, match
+
+from ..paths import DIAGNOSTICS, ROOT
+from .validate_nhk import AGENT, AREAS, composer_ids, expand_program, match
 
 
 def fetch(url):
@@ -248,7 +250,7 @@ def main():
                                "rows": list(rows.values())}
         except (requests.RequestException, ValueError, KeyError, TypeError) as exc:
             reports[source] = {"error": str(exc), "normalizedCount": 0}
-    path = ROOT / "scripts/diagnostics/sites-validation.json"
+    path = DIAGNOSTICS / "sites-validation.json"
     path.parent.mkdir(exist_ok=True)
     path.write_text(json.dumps(reports, ensure_ascii=False, indent=2), encoding="utf-8")
     print({source: report["normalizedCount"] for source, report in reports.items()})
