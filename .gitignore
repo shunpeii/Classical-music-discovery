@@ -6,3 +6,7 @@ dist/
 __pycache__/
 .venv/
 .DS_Store
+
+# Generated from content/; do not edit directly.
+public/data/master/
+public/data/.master-stage-*/

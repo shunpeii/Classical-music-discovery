@@ -1,0 +1,10 @@
+{
+  "id": "chopin",
+  "name": "ショパン",
+  "eraId": "romantic",
+  "birth": 1810,
+  "death": 1849,
+  "portrait": "images/composers/chopin.jpg",
+  "order": 8,
+  "profile": "ピアノを中心に創作し、ポーランドの舞曲や繊細な旋律を独自の音楽へと発展させた。"
+}

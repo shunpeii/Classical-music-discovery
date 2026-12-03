@@ -1,0 +1,38 @@
+{
+  "id": "debussy-1",
+  "composerId": "debussy",
+  "title": "月の光",
+  "guide": "柔らかな和音と揺れるようなリズム。",
+  "compositionYear": 1905,
+  "compositionPeriod": "1890年頃–1905年改訂",
+  "featured": true,
+  "article": {
+    "background": "『月の光』はピアノ曲集『ベルガマスク組曲』の第3曲。組曲は1890年頃に着手され、改訂を経て1905年に出版された。古い舞曲を思わせる他の曲に囲まれながら、この曲は柔らかな和声と余韻を中心に独自の世界を作る。題名はヴェルレーヌの詩を連想させる。 当初の題名は「感傷的な散歩」であった。組曲全体にはメヌエットやパスピエといった古い舞曲の形式が取り入れられており、フランスの鍵盤音楽の伝統と新しい響きへの探究が共存している。",
+    "movements": [
+      {
+        "title": "冒頭",
+        "description": "弱音の和音と間合いが静かな空間を作る。 変ニ長調の穏やかな響きの中で、拍の流れを柔軟に扱う旋律が浮かぶ。"
+      },
+      {
+        "title": "中間部",
+        "description": "分散和音が流れ始め、旋律が大きく広がる。 左手の細かな音の連なりに対して、右手の旋律が長い弧を描く。"
+      },
+      {
+        "title": "終結",
+        "description": "冒頭の静けさが戻り、音が余韻の中へ消えていく。"
+      }
+    ],
+    "listening": "旋律だけでなく、和音が変わる瞬間や音が消えるまでの時間にも耳を傾けたい。ペダルによる響きの重なりが、輪郭のはっきりした旋律とは別の美しさを生む。 中間部で音量が増しても、伴奏の一音一音を強調するのではなく、旋律との距離感を意識して聴くとよい。冒頭と最後の響きを比較すると、同じ静けさでも途中の高揚を経た後では印象が異なることに気づくだろう。",
+    "sources": [
+      {
+        "title": "Palazzetto Bru Zane 作品解説",
+        "url": "https://www.bruzanemediabase.com/it/esplorazione/opere/suite-bergamasque-claude-debussy"
+      },
+      {
+        "title": "Newburyport Chamber Music Festival プログラム解説",
+        "url": "https://www.newburyportchambermusic.org/program-notes/debussys-suite-bergamasque-for-solo-piano"
+      }
+    ]
+  },
+  "order": 11
+}

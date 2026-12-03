@@ -1,0 +1,16 @@
+{
+  "id": "cpebach",
+  "name": "C.P.E. バッハ",
+  "eraId": "classical",
+  "birth": 1714,
+  "death": 1788,
+  "portrait": "images/composers/cpebach.jpg",
+  "order": 31,
+  "profile": "J.S.バッハの息子。感情の急激な変化を生かした鍵盤音楽で古典派への橋渡しを担った。",
+  "relationships": [
+    {
+      "id": "bach",
+      "label": "父"
+    }
+  ]
+}

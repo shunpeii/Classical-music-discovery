@@ -1,0 +1,10 @@
+{
+  "id": "handel",
+  "name": "ヘンデル",
+  "eraId": "baroque",
+  "birth": 1685,
+  "death": 1759,
+  "portrait": "images/composers/handel.jpg",
+  "order": 4,
+  "profile": "ドイツに生まれ、イタリアを経て英国で活躍。オペラとオラトリオに劇的な声楽表現を残した。"
+}

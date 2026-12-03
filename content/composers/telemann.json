@@ -1,0 +1,10 @@
+{
+  "id": "telemann",
+  "name": "テレマン",
+  "eraId": "baroque",
+  "birth": 1681,
+  "death": 1767,
+  "portrait": "images/composers/telemann.jpg",
+  "order": 26,
+  "profile": "多作なドイツの作曲家で、フランスやイタリアなど各地の様式を取り入れた。"
+}

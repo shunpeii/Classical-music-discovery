@@ -1,0 +1,10 @@
+{
+  "id": "berlioz",
+  "name": "ベルリオーズ",
+  "eraId": "romantic",
+  "birth": 1803,
+  "death": 1869,
+  "portrait": "images/composers/berlioz.jpg",
+  "order": 36,
+  "profile": "文学に着想を得た作品と大胆な管弦楽法でフランスのロマン派を代表する。"
+}

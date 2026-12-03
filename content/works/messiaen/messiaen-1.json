@@ -1,0 +1,30 @@
+{
+  "id": "messiaen-1",
+  "composerId": "messiaen",
+  "title": "世の終わりのための四重奏曲",
+  "guide": "時間感覚を変えるリズム",
+  "compositionYear": 1941,
+  "featured": true,
+  "article": {
+    "background": "第二次世界大戦中、フランス軍にいたメシアンは捕虜となり、収容所で出会った演奏家たちと演奏できるように、クラリネット、ヴァイオリン、チェロ、ピアノのための作品を書いた。1941年1月15日に収容所で初演された。キリスト教の信仰を深く持つ作曲家にとって、時間を超えた永遠という主題は作品の中心にある。",
+    "titleOrigin": "新約聖書のヨハネの黙示録に登場する天使と、時間の終わりを告げる言葉に由来する。",
+    "movements": [
+      {
+        "title": "第1〜4楽章",
+        "description": "鳥の声を思わせる旋律、天使を描く音楽、クラリネット独奏、軽快な間奏曲が並ぶ。冒頭では異なる周期の音型が同時に進む。"
+      },
+      {
+        "title": "第5〜8楽章",
+        "description": "チェロによる緩やかな賛歌、全員のユニゾンによる激しい舞曲、色彩的な音楽を経て、最後はヴァイオリンの長い旋律で閉じる。"
+      }
+    ],
+    "listening": "第1楽章では拍の規則性を追うよりも、複数の音型が独立して巡る感覚を味わいたい。第5楽章と第8楽章では極端に遅い速度が時間の感覚を変える。第6楽章の鋭いリズムとの落差も大きく、四つの楽器だけで静寂と強烈な響きが生まれることに驚かされる。",
+    "sources": [
+      {
+        "title": "Chamber Music Society of Lincoln Center 作品解説",
+        "url": "https://www.chambermusicsociety.org/about-the-music/compositions/messiaen-quartet-for-the-end-of-time"
+      }
+    ]
+  },
+  "order": 215
+}

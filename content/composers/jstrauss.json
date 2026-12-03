@@ -1,0 +1,10 @@
+{
+  "id": "jstrauss",
+  "name": "ヨハン・シュトラウス2世",
+  "eraId": "romantic",
+  "birth": 1825,
+  "death": 1899,
+  "portrait": "images/composers/jstrauss.jpg",
+  "order": 49,
+  "profile": "ウィーンの舞踏音楽を代表し、ワルツやポルカ、オペレッタを多数残した。"
+}

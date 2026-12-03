@@ -1,0 +1,10 @@
+{
+  "id": "mahler",
+  "name": "マーラー",
+  "eraId": "romantic",
+  "birth": 1860,
+  "death": 1911,
+  "portrait": "images/composers/mahler.jpg",
+  "order": 17,
+  "profile": "指揮者としても活躍し、歌曲と大規模な交響曲に人生や自然への思索を込めた。"
+}

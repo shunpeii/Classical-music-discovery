@@ -1,0 +1,10 @@
+{
+  "id": "copland",
+  "name": "コープランド",
+  "eraId": "modern",
+  "birth": 1900,
+  "death": 1990,
+  "portrait": "images/composers/copland.jpg",
+  "order": 59,
+  "profile": "米国の民謡や舞曲を取り入れた作品から現代的な作品まで幅広く手がけた。"
+}

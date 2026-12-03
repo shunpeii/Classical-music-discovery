@@ -1,0 +1,10 @@
+{
+  "id": "smetana",
+  "name": "スメタナ",
+  "eraId": "romantic",
+  "birth": 1824,
+  "death": 1884,
+  "portrait": "images/composers/smetana.jpg",
+  "order": 42,
+  "profile": "チェコの歴史や風景を題材に、オペラや交響詩で民族的な表現を追求した。"
+}

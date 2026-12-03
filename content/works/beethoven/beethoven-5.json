@@ -1,0 +1,45 @@
+{
+  "id": "beethoven-5",
+  "composerId": "beethoven",
+  "title": "交響曲第6番「田園」",
+  "compositionYear": 1808,
+  "featured": true,
+  "guide": "小川や鳥の声、嵐、嵐の後の感謝を描く音楽。楽器による自然描写を聴いてみよう。",
+  "article": {
+    "background": "ヘ長調の交響曲第6番は、1808年に第5番と同じ演奏会で初演された。自然の中で過ごす時間を好んだベートーヴェンが、田園での体験を五つの楽章にまとめた作品である。風景を描写するだけでなく、自然に触れた人間の感情の変化を音楽として表現している。",
+    "movements": [
+      {
+        "title": "第1楽章",
+        "description": "田舎に到着した喜び。短い旋律が繰り返され、少しずつ楽器や和声が変化していく。"
+      },
+      {
+        "title": "第2楽章",
+        "description": "小川のほとり。弦の穏やかな動きに木管が重なり、終盤ではフルート、オーボエ、クラリネットが鳥の声を模す。"
+      },
+      {
+        "title": "第3楽章",
+        "description": "村人たちの踊り。素朴なリズムと楽器の掛け合いが楽しい。"
+      },
+      {
+        "title": "第4楽章",
+        "description": "嵐。低弦の不穏な響きから雷鳴を思わせる強奏へと発展する。"
+      },
+      {
+        "title": "第5楽章",
+        "description": "嵐の後の感謝。牧歌的な旋律が広がり、穏やかに閉じる。"
+      }
+    ],
+    "listening": "後半三楽章は休みなく続く。踊りの途中で天候が変わり、嵐が去った後に安堵が訪れる流れを一つの物語として聴いてみたい。第1楽章では同じ動機が何度も現れるため、旋律そのものより背景の響きの変化に注意すると、静かな音楽の中にも豊かな動きがあることがわかる。",
+    "sources": [
+      {
+        "title": "ベルリン・フィル 作品解説",
+        "url": "https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-symphony-no-6-in-f-major-op-68-pastoral-excerpts/"
+      },
+      {
+        "title": "ニュージャージー交響楽団 作品解説",
+        "url": "https://www.njsymphony.org/program_notes/detail/program-notes---discover-beethovens-pastoral-symphony"
+      }
+    ]
+  },
+  "order": 26
+}

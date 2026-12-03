@@ -1,0 +1,16 @@
+{
+  "id": "beethoven",
+  "name": "ベートーヴェン",
+  "eraId": "classical",
+  "birth": 1770,
+  "death": 1827,
+  "portrait": "images/composers/beethoven.jpg",
+  "order": 6,
+  "profile": "古典派の形式を発展させ、交響曲やソナタに強い個性と劇的な展開を持ち込んだ。",
+  "relationships": [
+    {
+      "id": "haydn",
+      "label": "師"
+    }
+  ]
+}

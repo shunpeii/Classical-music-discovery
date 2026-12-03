@@ -29,9 +29,7 @@
     "title": "響きの森クラシック・シリーズ Vol.90",
     "venue": "文京シビックホール",
     "price": null,
-    "workIds": [
-      "dvorak-1"
-    ],
+    "workIds": ["dvorak-1"],
     "sourceUrl": "https://www.tpo.or.jp/concert/",
     "sourceId": "tpo",
     "area": "東京",
@@ -43,9 +41,7 @@
     "title": "第1040回サントリー定期シリーズ",
     "venue": "サントリーホール",
     "price": 5500,
-    "workIds": [
-      "brahms-1"
-    ],
+    "workIds": ["brahms-1"],
     "sourceUrl": "https://www.tpo.or.jp/concert/20270121-01.php",
     "sourceId": "tpo",
     "area": "東京",

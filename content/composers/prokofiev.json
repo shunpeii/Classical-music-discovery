@@ -1,0 +1,10 @@
+{
+  "id": "prokofiev",
+  "name": "プロコフィエフ",
+  "eraId": "modern",
+  "birth": 1891,
+  "death": 1953,
+  "portrait": "images/composers/prokofiev.jpg",
+  "order": 21,
+  "profile": "鋭いリズムと親しみやすい旋律を併せ持ち、バレエや映画音楽にも取り組んだ。"
+}

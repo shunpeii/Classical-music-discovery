@@ -1,0 +1,10 @@
+{
+  "id": "shostakovich",
+  "name": "ショスタコーヴィチ",
+  "eraId": "modern",
+  "birth": 1906,
+  "death": 1975,
+  "portrait": "images/composers/shostakovich.jpg",
+  "order": 20,
+  "profile": "ソ連時代を生き、交響曲と弦楽四重奏に皮肉、緊張、悲劇的な表現を刻んだ。"
+}

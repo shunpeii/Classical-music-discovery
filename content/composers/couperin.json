@@ -1,0 +1,10 @@
+{
+  "id": "couperin",
+  "name": "クープラン",
+  "eraId": "baroque",
+  "birth": 1668,
+  "death": 1733,
+  "portrait": "images/composers/couperin.jpg",
+  "order": 29,
+  "profile": "フランス宮廷で活躍し、クラヴサン曲に繊細な装飾と人物描写を盛り込んだ。"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "brahms",
+  "name": "ブラームス",
+  "eraId": "romantic",
+  "birth": 1833,
+  "death": 1897,
+  "portrait": "images/composers/brahms.jpg",
+  "order": 10,
+  "profile": "古典的な形式を重視しながら、ロマン派の豊かな和声と緻密な構成を追求した。",
+  "relationships": [
+    {
+      "id": "schumann",
+      "label": "才能を紹介した作曲家"
+    }
+  ]
+}

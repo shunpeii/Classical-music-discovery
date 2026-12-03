@@ -1,0 +1,10 @@
+{
+  "id": "britten",
+  "name": "ブリテン",
+  "eraId": "modern",
+  "birth": 1913,
+  "death": 1976,
+  "portrait": "images/composers/britten.jpg",
+  "order": 60,
+  "profile": "英国のオペラや声楽作品を中心に、言葉と音楽の関係を深く探求した。"
+}

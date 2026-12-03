@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vite/
+.venv/
+__pycache__/
+public/images/
+scripts/diagnostics/
+
+public/data/master/
+
+# Third-party skills installed by the UI/UX Pro Max CLI
+.agents/skills/

@@ -2,11 +2,12 @@ name: Probe concert sources
 on:
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
-      - scripts/probe_sources.py
-      - scripts/validate_nhk.py
-      - scripts/validate_sites.py
-      - scripts/candidates.json
+      - scripts/concerts/**
+      - scripts/paths.py
+      - scripts/__init__.py
+      - scripts/config/candidates.json
       - .github/workflows/probe.yml
 concurrency:
   group: probe-concert-sources-main
@@ -15,6 +16,9 @@ permissions:
   contents: write
 jobs:
   probe:
+    # This job checks out and writes diagnostics back to main. Never run a
+    # feature branch's workflow against main's potentially older scripts.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -24,13 +28,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/content/build.mjs
       - run: pip install -r scripts/requirements.txt ruff
-      - run: ruff check scripts/probe_sources.py
-      - run: python scripts/probe_sources.py
-      - run: ruff check scripts/validate_nhk.py
-      - run: python scripts/validate_nhk.py
-      - run: ruff check scripts/validate_sites.py
-      - run: python scripts/validate_sites.py
+      - run: ruff check scripts/concerts/probe_sources.py
+      - run: python -m scripts.concerts.probe_sources
+      - run: ruff check scripts/concerts/validate_nhk.py
+      - run: python -m scripts.concerts.validate_nhk
+      - run: ruff check scripts/concerts/validate_sites.py
+      - run: python -m scripts.concerts.validate_sites
       - name: Commit diagnostics
         run: |
           git config user.name 'github-actions[bot]'

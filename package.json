@@ -5,11 +5,19 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "lint": "eslint src",
     "typecheck": "tsc --noEmit",
-    "check": "npm run lint && npm run typecheck && npm run build"
+    "check": "npm run lint && npm run typecheck && npm test && npm run build",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "content:check": "node scripts/content/validate.mjs",
+    "content:build": "node scripts/content/build.mjs",
+    "predev": "npm run content:build",
+    "prebuild": "npm run content:build",
+    "pretest": "npm run content:build"
   },
   "dependencies": {
     "react": "^19.0.0",
@@ -18,10 +26,11 @@
   "devDependencies": {
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "typescript": "^5.7.0",
-    "vite": "^6.0.0",
     "eslint": "^9.0.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "prettier": "3.10.1",
+    "typescript": "^5.7.0",
     "typescript-eslint": "^8.0.0",
-    "eslint-plugin-react-hooks": "^5.2.0"
+    "vite": "^6.0.0"
   }
 }

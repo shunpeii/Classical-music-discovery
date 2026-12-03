@@ -1,0 +1,10 @@
+{
+  "id": "mozart",
+  "name": "モーツァルト",
+  "eraId": "classical",
+  "birth": 1756,
+  "death": 1791,
+  "portrait": "images/composers/mozart.jpg",
+  "order": 5,
+  "profile": "オペラ、協奏曲、室内楽などで活躍。旋律の自然な流れと劇的な表現が魅力。"
+}

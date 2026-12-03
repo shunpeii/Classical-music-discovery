@@ -1,0 +1,10 @@
+{
+  "id": "franck",
+  "name": "フランク",
+  "eraId": "romantic",
+  "birth": 1822,
+  "death": 1890,
+  "portrait": "images/composers/franck.jpg",
+  "order": 47,
+  "profile": "ベルギー生まれでフランスに活動の場を置き、循環形式やオルガン作品で知られる。"
+}

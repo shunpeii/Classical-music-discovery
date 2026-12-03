@@ -1,0 +1,10 @@
+{
+  "id": "satie",
+  "name": "サティ",
+  "eraId": "modern",
+  "birth": 1866,
+  "death": 1925,
+  "portrait": "images/composers/satie.jpg",
+  "order": 53,
+  "profile": "簡潔なピアノ曲や風変わりな題名で知られ、フランスの新しい音楽の動きに影響した。"
+}

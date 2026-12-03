@@ -1,0 +1,10 @@
+{
+  "id": "mussorgsky",
+  "name": "ムソルグスキー",
+  "eraId": "romantic",
+  "birth": 1839,
+  "death": 1881,
+  "portrait": "images/composers/mussorgsky.jpg",
+  "order": 43,
+  "profile": "ロシア語の抑揚や民衆の生活を重視し、オペラや歌曲、鍵盤作品に独自の表現を残した。"
+}

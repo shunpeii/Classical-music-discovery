@@ -1,0 +1,10 @@
+{
+  "id": "rachmaninoff",
+  "name": "ラフマニノフ",
+  "eraId": "modern",
+  "birth": 1873,
+  "death": 1943,
+  "portrait": "images/composers/rachmaninoff.jpg",
+  "order": 50,
+  "profile": "ロシア出身の作曲家・ピアニスト。豊かな旋律、重厚な和声、技巧的なピアノ書法が特徴。"
+}

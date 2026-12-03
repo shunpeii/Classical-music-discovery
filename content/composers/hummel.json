@@ -1,0 +1,10 @@
+{
+  "id": "hummel",
+  "name": "フンメル",
+  "eraId": "classical",
+  "birth": 1778,
+  "death": 1837,
+  "portrait": "images/composers/hummel.jpg",
+  "order": 34,
+  "profile": "モーツァルトに学んだピアニスト・作曲家。古典派からロマン派への過渡期を代表する。"
+}

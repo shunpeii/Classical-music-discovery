@@ -1,0 +1,10 @@
+{
+  "id": "elgar",
+  "name": "エルガー",
+  "eraId": "modern",
+  "birth": 1857,
+  "death": 1934,
+  "portrait": "images/composers/elgar.jpg",
+  "order": 55,
+  "profile": "英国の作曲家。豊かな管弦楽の響きと抒情的な旋律を交響曲や協奏曲に生かした。"
+}
