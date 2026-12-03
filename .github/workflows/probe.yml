@@ -2,6 +2,7 @@ name: Probe concert sources
 on:
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - scripts/concerts/**
       - scripts/paths.py
@@ -15,6 +16,9 @@ permissions:
   contents: write
 jobs:
   probe:
+    # This job checks out and writes diagnostics back to main. Never run a
+    # feature branch's workflow against main's potentially older scripts.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
