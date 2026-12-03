@@ -1,8 +1,8 @@
 {
   "rawCount": 78,
-  "normalizedCount": 50,
-  "matchedConcertCount": 48,
-  "composerMatchedConcertCount": 50,
+  "normalizedCount": 48,
+  "matchedConcertCount": 46,
+  "composerMatchedConcertCount": 48,
   "unknownOrOutsideAreaVenues": [
     "iichiko総合文化センター iichikoグランシアタ",
     "ザ・シンフォニーホール",
@@ -18,7 +18,6 @@
     "J. シュトラウス II世／ポルカ・フランセーズ「ネヴァ川」作品288",
     "J. シュトラウス I世／ワルツ「ローレライ・ラインの調べ」作品154",
     "R. シュトラウス／組曲「町人貴族」作品60",
-    "― N響100年特別企画 ―",
     "― N響100年特別企画 ベートーヴェン交響曲全曲演奏4 ―",
     "― N響100年特別企画 ベートーヴェン交響曲全曲演奏5 ―",
     "― ベートーヴェン没後200年 ピアノ協奏曲全曲演奏1 ―",
@@ -46,7 +45,6 @@
     "パヌフニク／交響曲 第2番「悲歌」",
     "ヒンデミット／バレエ組曲「気高い幻想」",
     "ビゼー／「アルルの女」組曲 第2番―「ファランドール」",
-    "ファリャ／バレエ組曲「三角帽子」第2番",
     "フランツ・シュミット／歌劇「ノートルダム」─「間奏曲と謝肉祭の音楽」",
     "ムソルグスキー（ショスタコーヴィチ編）／ 歌劇「ホヴァンシチナ」―前奏曲「モスクワ川の夜明け」",
     "モーツァルト／4つの管楽器と管弦楽のための協奏交響曲 変ホ長調 K. 297b",
@@ -1138,52 +1136,6 @@
       "composerIds": [
         "mendelssohn",
         "mozart"
-      ]
-    },
-    {
-      "title": "第2077回 定期公演 Aプログラム",
-      "date": "2026-11-28",
-      "time": "6:00pm",
-      "venue": "NHKホール",
-      "area": "東京",
-      "sourceUrl": "https://www.nhkso.or.jp/concert/202612A.html",
-      "ticketUrl": "https://nhkso.pia.jp/",
-      "program": [
-        "― N響100年特別企画 ―",
-        "ファリャ／バレエ組曲「三角帽子」第2番",
-        "ラヴェル／ピアノ協奏曲 ト長調",
-        "ベルリオーズ／幻想交響曲 作品14"
-      ],
-      "workIds": [
-        "berlioz-1",
-        "ravel-5"
-      ],
-      "composerIds": [
-        "berlioz",
-        "ravel"
-      ]
-    },
-    {
-      "title": "第2077回 定期公演 Aプログラム",
-      "date": "2026-11-29",
-      "time": "2:00pm",
-      "venue": "NHKホール",
-      "area": "東京",
-      "sourceUrl": "https://www.nhkso.or.jp/concert/202612A.html",
-      "ticketUrl": "https://nhkso.pia.jp/",
-      "program": [
-        "― N響100年特別企画 ―",
-        "ファリャ／バレエ組曲「三角帽子」第2番",
-        "ラヴェル／ピアノ協奏曲 ト長調",
-        "ベルリオーズ／幻想交響曲 作品14"
-      ],
-      "workIds": [
-        "berlioz-1",
-        "ravel-5"
-      ],
-      "composerIds": [
-        "berlioz",
-        "ravel"
       ]
     }
   ]
