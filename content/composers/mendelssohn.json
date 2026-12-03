@@ -1,0 +1,10 @@
+{
+  "id": "mendelssohn",
+  "name": "メンデルスゾーン",
+  "eraId": "romantic",
+  "birth": 1809,
+  "death": 1847,
+  "portrait": "images/composers/mendelssohn.jpg",
+  "order": 19,
+  "profile": "古典的な明晰さとロマン派の抒情性を併せ持ち、バッハ作品の復興にも貢献した。"
+}

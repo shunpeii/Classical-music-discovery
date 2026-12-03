@@ -1,0 +1,42 @@
+{
+  "id": "sibelius-1",
+  "composerId": "sibelius",
+  "title": "フィンランディア",
+  "guide": "金管と賛歌風の旋律",
+  "compositionYear": 1899,
+  "featured": true,
+  "article": {
+    "background": "1899年、フィンランドがロシア帝国の支配下にあった時期に、報道関係者を支援する祝祭のための劇音楽として原型が書かれた。政治的な圧力が強まるなか、フィンランドの歴史や文化への意識と結びついた作品であり、後に独立した交響詩として改訂された。 1900年に改訂され、同年7月2日にロベルト・カヤヌスの指揮で演奏された。単一楽章の交響詩で、演奏時間はおよそ8〜10分。",
+    "titleOrigin": "フィンランドを意味する題名。中盤以降の賛歌風の旋律は後に歌詞を伴う歌曲としても広く歌われるようになった。",
+    "movements": [
+      {
+        "title": "冒頭",
+        "description": "低い金管の重い和音が緊張を作る。 木管の応答が金管とは異なる柔らかな色彩を添える。"
+      },
+      {
+        "title": "中盤",
+        "description": "速いリズムと力強い金管の響きが音楽を推進する。 弦の刻みと打楽器のアクセントが重なり、行進曲風の力強い音楽へ発展する。"
+      },
+      {
+        "title": "賛歌と終結",
+        "description": "穏やかな旋律が現れ、やがて堂々とした響きへ広がる。 木管から弦へ受け渡される賛歌は民謡のようにも聞こえるが、作曲家自身の旋律である。"
+      }
+    ],
+    "listening": "重苦しい冒頭と賛歌の静けさの対比を味わいたい。賛歌が最初から壮大に鳴るのではなく、穏やかに現れてから広がることが、作品の感情的な力を支えている。 賛歌の前後で打楽器がどのように使われるかにも注目したい。旋律の美しさだけでなく、楽器の組み合わせが変わることで緊張と解放が生まれる仕組みを感じ取れる。",
+    "sources": [
+      {
+        "title": "Boston Symphony Orchestra 作品解説",
+        "url": "https://www.bso.org/works/sibelius-finlandia"
+      },
+      {
+        "title": "Cleveland Orchestra 作品解説",
+        "url": "https://www.clevelandorchestra.com/works/sibelius-finlandia"
+      },
+      {
+        "title": "Los Angeles Philharmonic 作品解説",
+        "url": "https://www.laphil.com/works/finlandia"
+      }
+    ]
+  },
+  "order": 193
+}

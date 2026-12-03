@@ -1,0 +1,10 @@
+{
+  "id": "bruckner",
+  "name": "ブルックナー",
+  "eraId": "romantic",
+  "birth": 1824,
+  "death": 1896,
+  "portrait": "images/composers/bruckner.jpg",
+  "order": 46,
+  "profile": "オルガン奏者としても活躍し、壮大な構成と宗教的な響きを持つ交響曲を残した。"
+}

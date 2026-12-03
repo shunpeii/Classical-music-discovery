@@ -28,6 +28,10 @@ PowerShellで `npm.ps1` の実行が制限されている場合は、`npm` を `
 
 画像は `public/images/editorial/` に置き、URLと表示位置は `src/editorial.ts` で管理しています。
 
+コンテンツの編集元は `content/` です。`public/data/master/` は自動生成されるため、直接編集しません。
+`npm run dev` は起動時に生成し、編集元の追加・変更・削除も監視します。
+編集手順は [content/README.md](content/README.md) を参照してください。
+
 ### ビルド後の画面・サブディレクトリ配信を確認する
 
 ```sh
@@ -51,8 +55,8 @@ npm run check
 
 PrettierでTypeScript・TSX・CSS・HTML・JSON・Markdown・YAMLを整形します。
 設定は `.prettierrc.json`、対象外の生成物や画像は `.prettierignore` に定義しています。
-`npm run check` はESLint・型チェック・本番ビルドを実行します。
-`npm test` はNode.jsのテストランナーで検索の互換性・お気に入り・集計処理を検証します。
+`npm run check` はESLint・型チェック・コンテンツ検証／生成・ユニットテスト・本番ビルドを実行します。
+`npm test` はコンテンツを生成後、Node.jsのテストランナーでコンテンツ検証・検索の互換性・お気に入り・集計処理を検証します。
 
 ## フロントエンドの構成
 

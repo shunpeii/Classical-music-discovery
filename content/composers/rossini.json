@@ -1,0 +1,10 @@
+{
+  "id": "rossini",
+  "name": "ロッシーニ",
+  "eraId": "romantic",
+  "birth": 1792,
+  "death": 1868,
+  "portrait": "images/composers/rossini.jpg",
+  "order": 35,
+  "profile": "イタリアのオペラ作曲家。軽快なリズムと巧みな盛り上げ方で知られる。"
+}

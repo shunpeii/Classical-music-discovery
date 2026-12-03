@@ -1,0 +1,16 @@
+{
+  "id": "rimsky",
+  "name": "リムスキー＝コルサコフ",
+  "eraId": "romantic",
+  "birth": 1844,
+  "death": 1908,
+  "portrait": "images/composers/rimsky.jpg",
+  "order": 44,
+  "profile": "ロシアの作曲家・教育者。色彩豊かな管弦楽法で知られ、後進にも影響を与えた。",
+  "relationships": [
+    {
+      "id": "stravinsky",
+      "label": "弟子"
+    }
+  ]
+}

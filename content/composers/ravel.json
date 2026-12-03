@@ -1,0 +1,16 @@
+{
+  "id": "ravel",
+  "name": "ラヴェル",
+  "eraId": "modern",
+  "birth": 1875,
+  "death": 1937,
+  "portrait": "images/composers/ravel.jpg",
+  "order": 12,
+  "profile": "精緻な管弦楽法と明晰な構成が特徴。舞曲やジャズにも関心を寄せた。",
+  "relationships": [
+    {
+      "id": "faure",
+      "label": "師"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "rameau",
+  "name": "ラモー",
+  "eraId": "baroque",
+  "birth": 1683,
+  "death": 1764,
+  "portrait": "images/composers/rameau.jpg",
+  "order": 27,
+  "profile": "フランスのオペラと鍵盤音楽で活躍し、和声理論にも重要な著作を残した。"
+}

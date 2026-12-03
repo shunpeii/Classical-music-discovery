@@ -1,0 +1,10 @@
+{
+  "id": "dvorak",
+  "name": "ドヴォルザーク",
+  "eraId": "romantic",
+  "birth": 1841,
+  "death": 1904,
+  "portrait": "images/composers/dvorak.jpg",
+  "order": 18,
+  "profile": "ボヘミアの舞曲や旋律を取り入れ、米国滞在中にも重要な作品を残した。"
+}

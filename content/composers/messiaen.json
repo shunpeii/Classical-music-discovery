@@ -1,0 +1,10 @@
+{
+  "id": "messiaen",
+  "name": "メシアン",
+  "eraId": "modern",
+  "birth": 1908,
+  "death": 1992,
+  "portrait": "images/composers/messiaen.jpg",
+  "order": 61,
+  "profile": "鳥の歌、信仰、独自の旋法やリズムを音楽に取り入れたフランスの作曲家。"
+}

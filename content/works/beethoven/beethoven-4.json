@@ -1,0 +1,42 @@
+{
+  "id": "beethoven-4",
+  "composerId": "beethoven",
+  "title": "交響曲第3番「英雄」",
+  "compositionYear": 1804,
+  "compositionPeriod": "1803–1804",
+  "featured": true,
+  "guide": "第1楽章の大胆な展開と、第2楽章の葬送行進曲が大きな物語を形作る。",
+  "article": {
+    "background": "変ホ長調の交響曲第3番は1804年までに完成し、1805年4月にウィーンで公開初演された。従来の交響曲に比べて大きな規模を持ち、短い動機を展開して長い音楽を組み立てる手法が際立つ。ナポレオンへの献辞を撤回したという逸話が知られるが、その細部には不確かな点もある。最終的に作品はロプコヴィッツ侯爵に献呈された。",
+    "movements": [
+      {
+        "title": "第1楽章",
+        "description": "二つの強い和音の直後にチェロが主題を示す。長い展開部では動機が衝突し、新しい旋律も登場する。終結部も独立した展開のように充実している。"
+      },
+      {
+        "title": "第2楽章",
+        "description": "ハ短調の葬送行進曲。オーボエの歌や対位法的な盛り上がりが、悲しみを多面的に描く。"
+      },
+      {
+        "title": "第3楽章",
+        "description": "軽快なスケルツォ。中間部では三本のホルンが狩りの角笛を思わせる響きを作る。"
+      },
+      {
+        "title": "第4楽章",
+        "description": "バレエ『プロメテウスの創造物』にも用いた素材から、変奏やフーガを繰り広げる。"
+      }
+    ],
+    "listening": "第1楽章の拍のずれや不協和音に注目したい。安定した響きが崩れ、再びまとまる過程そのものがドラマになる。終楽章では低音の素材と旋律の関係を追うと、同じ材料から多様な表情が生まれる面白さを味わえる。",
+    "sources": [
+      {
+        "title": "ベルリン・フィル 作品解説",
+        "url": "https://www.berliner-philharmoniker.de/en/programme-notes/ludwig-van-beethoven-symphony-no-3-in-e-flat-major-op-55-eroica/"
+      },
+      {
+        "title": "ニュージャージー交響楽団 作品解説",
+        "url": "https://www.njsymphony.org/program_notes/detail/program-notes-discover-beethovens-eroica"
+      }
+    ]
+  },
+  "order": 25
+}

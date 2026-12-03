@@ -1,0 +1,16 @@
+{
+  "id": "stravinsky",
+  "name": "ストラヴィンスキー",
+  "eraId": "modern",
+  "birth": 1882,
+  "death": 1971,
+  "portrait": "images/composers/stravinsky.jpg",
+  "order": 13,
+  "profile": "ロシアのバレエ音楽から新古典主義、十二音技法まで多彩な様式を探求した。",
+  "relationships": [
+    {
+      "id": "rimsky",
+      "label": "師"
+    }
+  ]
+}

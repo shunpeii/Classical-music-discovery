@@ -4,11 +4,12 @@ from io import BytesIO
 from ..paths import ROOT, CONFIG
 OUT=ROOT/'public/images/composers'
 OUT.mkdir(parents=True,exist_ok=True)
-sources=json.loads((CONFIG/'portrait_sources.json').read_text())
-master=ROOT/'public/data/master/composers.json'
-composers=json.loads(master.read_text())
+sources=json.loads((CONFIG/'portrait_sources.json').read_text(encoding='utf-8'))
+master=ROOT/'content/composers'
+composer_files={p.stem: p for p in master.glob('*.json')}
+composers=sorted((json.loads(p.read_text(encoding='utf-8')) for p in composer_files.values()), key=lambda c: c['order'])
 credits=OUT/'credits.json'
-old=json.loads(credits.read_text()) if credits.exists() else {}
+old=json.loads(credits.read_text(encoding='utf-8')) if credits.exists() else {}
 def get(url,params=None):
     if params: url+='?'+urllib.parse.urlencode(params)
     for attempt in range(3):
@@ -66,13 +67,14 @@ for c in composers:
         failed.append(key)
         print(key,str(e),flush=True)
     time.sleep(1)
-master.write_text(json.dumps(composers,ensure_ascii=False,indent=2)+'\n')
-credits.write_text(json.dumps(old,ensure_ascii=False,indent=2)+'\n')
+for composer in composers:
+    composer_files[composer['id']].write_text(json.dumps(composer,ensure_ascii=False,indent=2)+'\n', encoding='utf-8')
+credits.write_text(json.dumps(old,ensure_ascii=False,indent=2)+'\n', encoding='utf-8')
 from html import escape
 items=[]
 for key,credit in old.items():
     name=next((c['name'] for c in composers if c['id']==key),key)
     items.append('<li id="'+escape(key)+'"><strong>'+escape(name)+'</strong> — '+escape(credit['artist'])+' — <a href="'+escape(credit['source'],quote=True)+'">Original</a> — <a href="'+escape(credit['licenseUrl'] or credit['source'],quote=True)+'">'+escape(credit['license'])+'</a> (resized for display)</li>')
-(OUT/'credits.html').write_text('<!doctype html><html lang="ja"><meta charset="utf-8"><title>肖像画の出典</title><h1>肖像画の出典・ライセンス</h1><ul>'+''.join(items)+'</ul></html>')
+(OUT/'credits.html').write_text('<!doctype html><html lang="ja"><meta charset="utf-8"><title>肖像画の出典</title><h1>肖像画の出典・ライセンス</h1><ul>'+''.join(items)+'</ul></html>', encoding='utf-8')
 print('Missing:',failed)
 if failed: raise SystemExit(1)

@@ -1,0 +1,10 @@
+{
+  "id": "bizet",
+  "name": "ビゼー",
+  "eraId": "romantic",
+  "birth": 1838,
+  "death": 1875,
+  "portrait": "images/composers/bizet.jpg",
+  "order": 39,
+  "profile": "フランスの作曲家。オペラや劇音楽に鮮やかな旋律と舞曲のリズムを残した。"
+}

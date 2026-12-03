@@ -1,0 +1,10 @@
+{
+  "id": "holst",
+  "name": "ホルスト",
+  "eraId": "modern",
+  "birth": 1874,
+  "death": 1934,
+  "portrait": "images/composers/holst.jpg",
+  "order": 54,
+  "profile": "英国の作曲家・教育者。民謡や神話などに関心を持ち、組曲『惑星』で知られる。"
+}

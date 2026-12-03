@@ -1,0 +1,10 @@
+{
+  "id": "bartok",
+  "name": "バルトーク",
+  "eraId": "modern",
+  "birth": 1881,
+  "death": 1945,
+  "portrait": "images/composers/bartok.jpg",
+  "order": 56,
+  "profile": "民俗音楽を採集・研究し、その旋法やリズムを現代的な作曲技法と結びつけた。"
+}

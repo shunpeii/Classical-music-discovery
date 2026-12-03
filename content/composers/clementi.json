@@ -1,0 +1,10 @@
+{
+  "id": "clementi",
+  "name": "クレメンティ",
+  "eraId": "classical",
+  "birth": 1752,
+  "death": 1832,
+  "portrait": "images/composers/clementi.jpg",
+  "order": 33,
+  "profile": "ピアノ演奏、教育、楽器製造にも関わり、鍵盤ソナタの発展に寄与した。"
+}

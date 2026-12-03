@@ -1,0 +1,10 @@
+{
+  "id": "purcell",
+  "name": "パーセル",
+  "eraId": "baroque",
+  "birth": 1659,
+  "death": 1695,
+  "portrait": "images/composers/purcell.jpg",
+  "order": 24,
+  "profile": "英国のバロック音楽を代表し、劇音楽や宗教音楽に英語の抑揚を生かした。"
+}

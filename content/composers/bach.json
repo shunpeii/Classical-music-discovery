@@ -1,0 +1,16 @@
+{
+  "id": "bach",
+  "name": "バッハ",
+  "eraId": "baroque",
+  "birth": 1685,
+  "death": 1750,
+  "portrait": "images/composers/bach.png",
+  "order": 2,
+  "profile": "対位法を駆使し、教会音楽から鍵盤作品まで幅広い音楽を残したバロック時代の作曲家。",
+  "relationships": [
+    {
+      "id": "cpebach",
+      "label": "息子"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "verdi",
+  "name": "ヴェルディ",
+  "eraId": "romantic",
+  "birth": 1813,
+  "death": 1901,
+  "portrait": "images/composers/verdi.jpg",
+  "order": 38,
+  "profile": "イタリアのオペラを代表し、人物の葛藤や劇的な場面を力強い歌で描いた。"
+}

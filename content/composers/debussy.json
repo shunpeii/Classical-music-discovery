@@ -1,0 +1,10 @@
+{
+  "id": "debussy",
+  "name": "ドビュッシー",
+  "eraId": "modern",
+  "birth": 1862,
+  "death": 1918,
+  "portrait": "images/composers/debussy.jpg",
+  "order": 11,
+  "profile": "音色や和声の響きを重視し、従来の調性や形式にとらわれない表現を探求した。"
+}

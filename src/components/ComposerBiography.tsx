@@ -1,4 +1,3 @@
-import { profiles, relationships } from '../discovery';
 import type { Composer, Work } from '../types';
 import { WorkList } from './WorkList';
 import { navigate as go } from '../hooks/useHashRoute';
@@ -15,7 +14,7 @@ export function ComposerBiography({
   return (
     <section>
       <h2>作曲家について</h2>
-      <p>{profiles[id] || '人物紹介は準備中です。'}</p>
+      <p>{composer.profile || '人物紹介は準備中です。'}</p>
       <h2>生涯と作品の年表</h2>
       <div className="timeline">
         <p>
@@ -46,7 +45,7 @@ export function ComposerBiography({
       </div>
       <small>登録済みの代表作と生没年に基づく年表です。</small>
       <h2>関連作曲家</h2>
-      {(relationships[id] || []).map((rel) => {
+      {(composer.relationships || []).map((rel) => {
         const person = composers.find((c) => c.id === rel.id);
         return person ? (
           <button className="work-row" key={rel.id} onClick={() => go('composer/' + rel.id)}>

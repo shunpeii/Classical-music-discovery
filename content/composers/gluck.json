@@ -1,0 +1,10 @@
+{
+  "id": "gluck",
+  "name": "グルック",
+  "eraId": "classical",
+  "birth": 1714,
+  "death": 1787,
+  "portrait": "images/composers/gluck.jpg",
+  "order": 30,
+  "profile": "オペラ改革を進め、歌唱の技巧よりも劇の流れと感情表現を重視した。"
+}

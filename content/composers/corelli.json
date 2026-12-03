@@ -1,0 +1,10 @@
+{
+  "id": "corelli",
+  "name": "コレッリ",
+  "eraId": "baroque",
+  "birth": 1653,
+  "death": 1713,
+  "portrait": "images/composers/corelli.jpg",
+  "order": 23,
+  "profile": "ローマで活躍したヴァイオリン奏者。合奏協奏曲やトリオ・ソナタの発展に寄与した。"
+}

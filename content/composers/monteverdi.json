@@ -1,0 +1,10 @@
+{
+  "id": "monteverdi",
+  "name": "モンテヴェルディ",
+  "eraId": "baroque",
+  "birth": 1567,
+  "death": 1643,
+  "portrait": "images/composers/monteverdi.jpg",
+  "order": 22,
+  "profile": "ルネサンスからバロックへの転換期に活躍し、初期オペラとマドリガーレを発展させた。"
+}

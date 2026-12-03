@@ -1,0 +1,10 @@
+{
+  "id": "vivaldi",
+  "name": "ヴィヴァルディ",
+  "eraId": "baroque",
+  "birth": 1678,
+  "death": 1741,
+  "portrait": "images/composers/vivaldi.jpg",
+  "order": 3,
+  "profile": "ヴェネツィアで活動したヴァイオリン奏者・作曲家。独奏と合奏の対比を生かした協奏曲で知られる。"
+}

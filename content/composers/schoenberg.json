@@ -1,0 +1,10 @@
+{
+  "id": "schoenberg",
+  "name": "シェーンベルク",
+  "eraId": "modern",
+  "birth": 1874,
+  "death": 1951,
+  "portrait": "images/composers/schoenberg.jpg",
+  "order": 57,
+  "profile": "調性の枠組みを拡張し、十二音技法を体系化した作曲家・教育者。"
+}

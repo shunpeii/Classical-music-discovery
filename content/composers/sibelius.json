@@ -1,0 +1,10 @@
+{
+  "id": "sibelius",
+  "name": "シベリウス",
+  "eraId": "modern",
+  "birth": 1865,
+  "death": 1957,
+  "portrait": "images/composers/sibelius.jpg",
+  "order": 51,
+  "profile": "フィンランドの自然や民族叙事詩に着想を得ながら、独自の交響曲の構成を探求した。"
+}

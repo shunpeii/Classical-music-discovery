@@ -1,0 +1,34 @@
+{
+  "id": "copland-1",
+  "composerId": "copland",
+  "title": "アパラチアの春",
+  "guide": "透明な響きと民謡の変奏",
+  "compositionYear": 1944,
+  "featured": true,
+  "article": {
+    "background": "1943年から翌年にかけて、アメリカの舞踊家マーサ・グレアムのために書かれたバレエ音楽。1944年10月30日にワシントンの議会図書館で初演された。開拓時代のペンシルヴェニアを舞台に、新婚の二人と周囲の人々の生活を描く。初演時は13人の奏者による編成で、翌年には大編成の演奏会用組曲が作られた。",
+    "titleOrigin": "当初の仮題は「マーサのためのバレエ」。現在の題名はグレアムがハート・クレインの詩から選んだもので、山の風景を直接描写するために作曲されたわけではない。",
+    "movements": [
+      {
+        "title": "冒頭から舞踊へ",
+        "description": "静かな和音が空間を開き、活発なリズムへ移る。穏やかな部分と躍動する部分の対比が舞台の人物像を形作る。"
+      },
+      {
+        "title": "変奏と終結",
+        "description": "シェーカー教徒の歌「シンプル・ギフツ」を素材とする変奏が現れ、最後は静けさへ戻る。"
+      }
+    ],
+    "listening": "冒頭では音と音の間隔の広さ、変奏では同じ旋律が楽器や伴奏によって別の表情を持つことに注目したい。室内編成と管弦楽版を聴き比べると、透明さと厚みの違いも楽しめる。版によって曲の長さや変奏の順序が異なる点にも注意。",
+    "sources": [
+      {
+        "title": "Aaron Copland 公式作品解説",
+        "url": "https://www.aaroncopland.com/works/appalachian-spring/"
+      },
+      {
+        "title": "Apple Music Classical 作品解説",
+        "url": "https://classical.music.apple.com/us/work/aaron-copland-1900-pp7"
+      }
+    ]
+  },
+  "order": 211
+}

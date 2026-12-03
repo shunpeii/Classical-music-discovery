@@ -4,6 +4,7 @@
 
 ```text
 scripts/
+├── content/        # 編集用データの検証・配信用JSON生成
 ├── concerts/       # 公演の取得・抽出・検証・公開データ作成
 ├── portraits/      # 作曲家の肖像画取得
 ├── config/         # 取得元や候補URLのJSON設定
@@ -15,22 +16,24 @@ scripts/
 
 ## 実行方法
 
-Python 3.12を使用し、すべてリポジトリのルートで実行します。
+Node.js 22.6以上とPython 3.12を使用し、すべてリポジトリのルートで実行します。
+公演検証は生成済みマスターを読むため、実行前に `npm run content:build` を実行してください。
 ファイルを直接実行する代わりに `python -m scripts.…` を使用してください。
 
 ```sh
+npm run content:build
 python -m pip install -r scripts/requirements.txt
 python -m unittest discover -s scripts/tests -t . -p "test_*.py"
 ```
 
-| 用途                               | コマンド                                      | 主な出力・更新先                            |
-| ---------------------------------- | --------------------------------------------- | ------------------------------------------- |
-| 承認済み設定から公演取得           | `python -m scripts.concerts.scrape`           | `public/data/concerts/`                     |
-| 候補サイトの調査                   | `python -m scripts.concerts.probe_sources`    | `scripts/diagnostics/latest.json`           |
-| NHK交響楽団の検証                  | `python -m scripts.concerts.validate_nhk`     | `scripts/diagnostics/nhk-validation.json`   |
-| その他サイトの検証                 | `python -m scripts.concerts.validate_sites`   | `scripts/diagnostics/sites-validation.json` |
-| 検証結果から公演データ作成         | `python -m scripts.concerts.publish_concerts` | `public/data/concerts/`                     |
-| ライセンス条件を満たす肖像画の取得 | `python -m scripts.portraits.fetch_portraits` | `public/images/composers/`、作曲家マスター  |
+| 用途                               | コマンド                                      | 主な出力・更新先                                         |
+| ---------------------------------- | --------------------------------------------- | -------------------------------------------------------- |
+| 承認済み設定から公演取得           | `python -m scripts.concerts.scrape`           | `public/data/concerts/`                                  |
+| 候補サイトの調査                   | `python -m scripts.concerts.probe_sources`    | `scripts/diagnostics/latest.json`                        |
+| NHK交響楽団の検証                  | `python -m scripts.concerts.validate_nhk`     | `scripts/diagnostics/nhk-validation.json`                |
+| その他サイトの検証                 | `python -m scripts.concerts.validate_sites`   | `scripts/diagnostics/sites-validation.json`              |
+| 検証結果から公演データ作成         | `python -m scripts.concerts.publish_concerts` | `public/data/concerts/`                                  |
+| ライセンス条件を満たす肖像画の取得 | `python -m scripts.portraits.fetch_portraits` | `public/images/composers/`、`content/composers/`の編集元 |
 
 肖像画の取得には別途 `python -m pip install Pillow` が必要です。
 Windowsで `Asia/Tokyo` のタイムゾーンデータが見つからない場合は `python -m pip install tzdata` を実行してください。

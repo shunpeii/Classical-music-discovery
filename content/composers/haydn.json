@@ -1,0 +1,16 @@
+{
+  "id": "haydn",
+  "name": "ハイドン",
+  "eraId": "classical",
+  "birth": 1732,
+  "death": 1809,
+  "portrait": "images/composers/haydn.jpg",
+  "order": 7,
+  "profile": "エステルハージ家に長く仕え、交響曲と弦楽四重奏の形式を発展させた。",
+  "relationships": [
+    {
+      "id": "beethoven",
+      "label": "弟子"
+    }
+  ]
+}

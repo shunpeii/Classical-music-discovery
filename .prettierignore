@@ -5,3 +5,5 @@ dist/
 __pycache__/
 public/images/
 scripts/diagnostics/
+
+public/data/master/

@@ -1,0 +1,10 @@
+{
+  "id": "puccini",
+  "name": "プッチーニ",
+  "eraId": "romantic",
+  "birth": 1858,
+  "death": 1924,
+  "portrait": "images/composers/puccini.jpg",
+  "order": 48,
+  "profile": "イタリアのオペラ作曲家。登場人物の感情を豊かな旋律と管弦楽で描いた。"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "wagner",
+  "name": "ワーグナー",
+  "eraId": "romantic",
+  "birth": 1813,
+  "death": 1883,
+  "portrait": "images/composers/wagner.jpg",
+  "order": 37,
+  "profile": "楽劇において音楽と舞台を一体化し、動機の反復や変容を劇の構成に活用した。"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "saintsaens",
+  "name": "サン＝サーンス",
+  "eraId": "romantic",
+  "birth": 1835,
+  "death": 1921,
+  "portrait": "images/composers/saintsaens.jpg",
+  "order": 40,
+  "profile": "ピアノやオルガンの演奏にも秀で、協奏曲や交響曲に明快な構成を示した。"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "britten-1",
+  "composerId": "britten",
+  "title": "青少年のための管弦楽入門",
+  "guide": "各楽器の音色とフーガ",
+  "compositionYear": 1946,
+  "featured": true,
+  "article": {
+    "background": "1946年、イギリスの教育映画で管弦楽の楽器を紹介するために作曲された作品。ブリテンは単なる楽器の見本市ではなく、ひとつの主題から多彩な音楽を生み出す演奏会作品に仕立てた。同年10月15日にリヴァプールでマルコム・サージェントの指揮による演奏会初演が行われた。語り付きでも、音楽だけでも演奏できる。",
+    "titleOrigin": "副題はヘンリー・パーセルの主題による変奏曲とフーガ。英国の先輩作曲家の音楽を素材に、近代のオーケストラの可能性を示す。",
+    "movements": [
+      {
+        "title": "主題",
+        "description": "堂々とした旋律を全合奏と各楽器群で示し、音色の違いを聴かせる。"
+      },
+      {
+        "title": "変奏",
+        "description": "木管、弦、金管、打楽器などが順に登場し、それぞれの音域や奏法を生かした個性的な音楽を展開する。"
+      },
+      {
+        "title": "フーガ",
+        "description": "各楽器が順次加わる対位法的な音楽の上に、冒頭の主題が再び姿を現す。"
+      }
+    ],
+    "listening": "同じ主題でも、楽器の組み合わせによって重さや明るさが変わることを確かめよう。終盤では細かな旋律が次々と重なる中から、最初に聴いた堂々とした旋律を探してみたい。初めてのオーケストラ鑑賞にも適した一曲である。",
+    "sources": [
+      {
+        "title": "IRCAM 作品情報",
+        "url": "https://brahms.ircam.fr/en/work/the-young-person%27s-guide-to-the-orchestra"
+      },
+      {
+        "title": "Britten Pears Arts",
+        "url": "https://www.brittenpearsarts.org/events/welcome-to-the-orchestra"
+      }
+    ]
+  },
+  "order": 213
+}

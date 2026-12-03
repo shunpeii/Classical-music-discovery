@@ -1,0 +1,10 @@
+{
+  "id": "tchaikovsky",
+  "name": "チャイコフスキー",
+  "eraId": "romantic",
+  "birth": 1840,
+  "death": 1893,
+  "portrait": "images/composers/tchaikovsky.jpg",
+  "order": 9,
+  "profile": "豊かな旋律と劇的な感情表現で知られ、交響曲、協奏曲、バレエ音楽を残した。"
+}

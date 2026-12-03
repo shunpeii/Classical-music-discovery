@@ -1,4 +1,5 @@
 export type Era = {
+  representativeWorkIds: string[];
   id: string;
   name: string;
   years: string;
@@ -20,6 +21,8 @@ export type Composer = {
   birthApproximate?: boolean;
   death: number;
   portrait?: string;
+  profile?: string;
+  relationships?: { id: string; label: string }[];
 };
 export type WorkArticle = {
   background: string;

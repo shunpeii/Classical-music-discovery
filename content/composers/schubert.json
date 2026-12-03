@@ -1,0 +1,10 @@
+{
+  "id": "schubert",
+  "name": "シューベルト",
+  "eraId": "romantic",
+  "birth": 1797,
+  "death": 1828,
+  "portrait": "images/composers/schubert.png",
+  "order": 14,
+  "profile": "歌曲と室内楽に豊かな旋律を残し、短い生涯で交響曲やピアノ作品も多数書いた。"
+}

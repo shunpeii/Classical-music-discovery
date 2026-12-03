@@ -2,14 +2,6 @@ import { EraSelector } from '../components/EraSelector';
 import { editorialStyle } from '../editorial';
 import { Portrait } from '../components/Portrait';
 import type { Era, Composer, Work } from '../types';
-const picks: Record<string, string[]> = {
-  medieval: ['machaut-1'],
-  renaissance: ['dufay-1'],
-  baroque: ['bach-1', 'vivaldi-1'],
-  classical: ['mozart-1', 'beethoven-2'],
-  romantic: ['chopin-1', 'berlioz-1'],
-  modern: ['stravinsky-1', 'holst-1'],
-};
 
 type Props = {
   eras: Era[];
@@ -21,7 +13,7 @@ type Props = {
   go: (r: string) => void;
 };
 export function HistoryPage({ eras, era, setEra, selected, composers, works = [], go }: Props) {
-  const examples = (picks[selected.id] || []).flatMap((id) => works.filter((w) => w.id === id));
+  const examples = selected.representativeWorkIds.flatMap((id) => works.filter((w) => w.id === id));
   return (
     <>
       <div className="page-intro editorial-hero" style={editorialStyle('history')}>

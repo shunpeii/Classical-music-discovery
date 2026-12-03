@@ -1,0 +1,16 @@
+{
+  "id": "schumann",
+  "name": "シューマン",
+  "eraId": "romantic",
+  "birth": 1810,
+  "death": 1856,
+  "portrait": "images/composers/schumann.jpg",
+  "order": 15,
+  "profile": "文学への関心が強く、ピアノ曲や歌曲に内面的な物語性を表現した。",
+  "relationships": [
+    {
+      "id": "brahms",
+      "label": "若いブラームスを支持"
+    }
+  ]
+}

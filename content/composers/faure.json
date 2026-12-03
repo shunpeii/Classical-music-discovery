@@ -1,0 +1,16 @@
+{
+  "id": "faure",
+  "name": "フォーレ",
+  "eraId": "romantic",
+  "birth": 1845,
+  "death": 1924,
+  "portrait": "images/composers/faure.jpg",
+  "order": 45,
+  "profile": "フランスの歌曲や室内楽に繊細な和声を用い、パリ音楽院の教育にも携わった。",
+  "relationships": [
+    {
+      "id": "ravel",
+      "label": "弟子"
+    }
+  ]
+}

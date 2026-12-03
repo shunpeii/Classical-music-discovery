@@ -1,0 +1,10 @@
+{
+  "id": "gershwin",
+  "name": "ガーシュウィン",
+  "eraId": "modern",
+  "birth": 1898,
+  "death": 1937,
+  "portrait": "images/composers/gershwin.jpg",
+  "order": 58,
+  "profile": "アメリカの劇場音楽とクラシックの両方で活躍。ジャズの語法を協奏的作品にも取り入れた。"
+}

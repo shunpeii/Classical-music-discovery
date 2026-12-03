@@ -1,0 +1,10 @@
+{
+  "id": "boccherini",
+  "name": "ボッケリーニ",
+  "eraId": "classical",
+  "birth": 1743,
+  "death": 1805,
+  "portrait": "images/composers/boccherini.jpg",
+  "order": 32,
+  "profile": "チェロ奏者として活躍し、弦楽五重奏など優雅な室内楽を多数残した。"
+}

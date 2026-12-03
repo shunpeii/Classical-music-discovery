@@ -1,0 +1,10 @@
+{
+  "id": "liszt",
+  "name": "リスト",
+  "eraId": "romantic",
+  "birth": 1811,
+  "death": 1886,
+  "portrait": "images/composers/liszt.jpg",
+  "order": 16,
+  "profile": "卓越したピアニストとして欧州を巡り、交響詩や技巧的な鍵盤作品を発展させた。"
+}

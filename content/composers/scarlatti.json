@@ -1,0 +1,10 @@
+{
+  "id": "scarlatti",
+  "name": "D. スカルラッティ",
+  "eraId": "baroque",
+  "birth": 1685,
+  "death": 1757,
+  "portrait": "images/composers/scarlatti.jpg",
+  "order": 28,
+  "profile": "イベリア半島の宮廷で活動し、鍵盤ソナタに独特のリズムと技巧を取り入れた。"
+}
