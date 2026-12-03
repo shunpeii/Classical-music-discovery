@@ -7,3 +7,6 @@ public/images/
 scripts/diagnostics/
 
 public/data/master/
+
+# Third-party skills installed by the UI/UX Pro Max CLI
+.agents/skills/
