@@ -1,3 +1,4 @@
+import { Icon } from '../components/Icon';
 import { EraSelector } from '../components/EraSelector';
 import { editorialStyle } from '../editorial';
 import { Portrait } from '../components/Portrait';
@@ -55,7 +56,9 @@ export function HistoryPage({ eras, era, setEra, selected, composers, works = []
           <p>代表作品の解説から、音楽の特徴を体験しよう。</p>
           {examples.map((w) => (
             <button className="work-row" key={w.id} onClick={() => go('work/' + w.id)}>
-              <span className="work-thumb">♫</span>
+              <span className="work-thumb">
+                <Icon name="music" />
+              </span>
               <strong>
                 {composers.find((c) => c.id === w.composerId)?.name} · {w.title}
               </strong>

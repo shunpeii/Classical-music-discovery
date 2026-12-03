@@ -47,12 +47,19 @@ export function HomePage({
             go('concerts');
           }}
         >
-          <input
-            aria-label="公演検索"
-            placeholder="⌕ 作曲家・曲・会場で探す"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-          />
+          <label className="search-label" htmlFor="home-search">
+            公演検索
+          </label>
+          <div className="search-control">
+            <input
+              id="home-search"
+              aria-label="公演検索"
+              placeholder="作曲家・曲・会場で探す"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+            />
+            <button type="submit">検索</button>
+          </div>
         </form>
       </section>
       <div className="home-shortcuts">

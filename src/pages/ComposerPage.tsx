@@ -1,3 +1,5 @@
+import { Field } from '../components/Field';
+import { Icon } from '../components/Icon';
 import { ComposerBiography } from '../components/ComposerBiography';
 import { WorkList } from '../components/WorkList';
 import { ConcertList } from '../components/ConcertList';
@@ -30,12 +32,13 @@ export function ComposerPage({ composer, composers, setEra, go, works, concerts 
       <section className="composer-hero">
         <button
           className="back"
+          aria-label="ホームに戻る"
           onClick={() => {
             setEra(composer.eraId);
             go('home');
           }}
         >
-          ←
+          <Icon name="back" />
         </button>
         <Portrait key={composer.id} composer={composer} detail />
         <div>
@@ -51,16 +54,32 @@ export function ComposerPage({ composer, composers, setEra, go, works, concerts 
       </section>
       <div className="detail-body">
         <div className="tabs">
-          <button className={tab === 'about' ? 'active' : ''} onClick={() => setTab('about')}>
+          <button
+            aria-pressed={tab === 'about'}
+            className={tab === 'about' ? 'active' : ''}
+            onClick={() => setTab('about')}
+          >
             人物像
           </button>
-          <button className={tab === 'works' ? 'active' : ''} onClick={() => setTab('works')}>
+          <button
+            aria-pressed={tab === 'works'}
+            className={tab === 'works' ? 'active' : ''}
+            onClick={() => setTab('works')}
+          >
             代表的な曲
           </button>
-          <button className={tab === 'timeline' ? 'active' : ''} onClick={() => setTab('timeline')}>
+          <button
+            aria-pressed={tab === 'timeline'}
+            className={tab === 'timeline' ? 'active' : ''}
+            onClick={() => setTab('timeline')}
+          >
             作曲年順
           </button>
-          <button className={tab === 'concerts' ? 'active' : ''} onClick={() => setTab('concerts')}>
+          <button
+            aria-pressed={tab === 'concerts'}
+            className={tab === 'concerts' ? 'active' : ''}
+            onClick={() => setTab('concerts')}
+          >
             公演 ({upcoming.length})
           </button>
         </div>
@@ -73,16 +92,18 @@ export function ComposerPage({ composer, composers, setEra, go, works, concerts 
         ) : tab === 'works' ? (
           <>
             <div className="filters">
-              <select
-                aria-label="楽曲ジャンル"
-                value={category}
-                onChange={(e) => setCategory(e.target.value)}
-              >
-                <option value="">すべてのジャンル</option>
-                {[...new Set(own.map((w) => genre(w.title)))].map((g) => (
-                  <option key={g}>{g}</option>
-                ))}
-              </select>
+              <Field label="楽曲ジャンル">
+                <select
+                  aria-label="楽曲ジャンル"
+                  value={category}
+                  onChange={(e) => setCategory(e.target.value)}
+                >
+                  <option value="">すべてのジャンル</option>
+                  {[...new Set(own.map((w) => genre(w.title)))].map((g) => (
+                    <option key={g}>{g}</option>
+                  ))}
+                </select>
+              </Field>
             </div>
             <WorkList
               items={own.filter((w) =>

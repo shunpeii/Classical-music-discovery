@@ -1,4 +1,5 @@
 import { useFavorites } from './FavoritesProvider';
+import { Icon } from './Icon';
 export function FavoriteButton({ id, className = 'favorite' }: { id: string; className?: string }) {
   const { saved, toggle } = useFavorites();
   const active = saved.includes(id);
@@ -10,7 +11,7 @@ export function FavoriteButton({ id, className = 'favorite' }: { id: string; cla
       aria-pressed={active}
       onClick={() => toggle(id)}
     >
-      {active ? '♥' : '♡'}
+      <Icon name="heart" filled={active} />
     </button>
   );
 }

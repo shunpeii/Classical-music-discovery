@@ -1,3 +1,4 @@
+import { Icon } from '../components/Icon';
 import { WorkArticle } from '../components/WorkArticle';
 import { spotifyUrl } from '../catalog';
 import { ConcertList } from '../components/ConcertList';
@@ -15,10 +16,16 @@ export function WorkPage({ work, composer, go, concerts }: Props) {
   return (
     <>
       <section className="work-hero editorial-hero" style={editorialStyle('work')}>
-        <button className="back" onClick={() => go('composer/' + work.composerId)}>
-          ←
+        <button
+          className="back"
+          aria-label="作曲家に戻る"
+          onClick={() => go('composer/' + work.composerId)}
+        >
+          <Icon name="back" />
         </button>
-        <span className="music-mark">♫</span>
+        <span className="music-mark">
+          <Icon name="music" />
+        </span>
         <h1>{work.title}</h1>
         <button className="hero-action" onClick={() => go('composer/' + work.composerId)}>
           {composer?.name || '作曲家'} ›

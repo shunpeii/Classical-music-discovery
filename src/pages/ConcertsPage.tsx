@@ -1,3 +1,4 @@
+import { Field } from '../components/Field';
 import { useMemo } from 'react';
 import { buildConcertSearchIndex, filterConcerts, normalizeSearch } from '../search';
 import type { SearchFilters } from '../search';
@@ -41,38 +42,46 @@ export function ConcertsPage({
         <p className="image-caption">共通イメージ画像（実際の公演写真ではありません）</p>
       </section>
       <div className="filters">
-        <input
-          aria-label="キーワード"
-          placeholder="公演・作曲家・楽曲"
-          value={query}
-          onChange={(e) => updateFilter('query', e.target.value)}
-        />
-        <select
-          aria-label="エリア"
-          value={area}
-          onChange={(e) => updateFilter('area', e.target.value)}
-        >
-          <option value="">全エリア</option>
-          {[...new Set(concerts.map((c) => c.area))].map((a) => (
-            <option key={a}>{a}</option>
-          ))}
-        </select>
-        <select
-          aria-label="気分"
-          value={mood}
-          onChange={(e) => updateFilter('mood', e.target.value)}
-        >
-          <option value="">すべての気分</option>
-          {[...new Set(concerts.map((c) => c.mood).filter(Boolean))].map((m) => (
-            <option key={m}>{m}</option>
-          ))}
-        </select>
-        <input
-          aria-label="開催日以降"
-          type="date"
-          value={date}
-          onChange={(e) => updateFilter('date', e.target.value)}
-        />
+        <Field label="キーワード">
+          <input
+            aria-label="キーワード"
+            placeholder="公演・作曲家・楽曲"
+            value={query}
+            onChange={(e) => updateFilter('query', e.target.value)}
+          />
+        </Field>
+        <Field label="エリア">
+          <select
+            aria-label="エリア"
+            value={area}
+            onChange={(e) => updateFilter('area', e.target.value)}
+          >
+            <option value="">全エリア</option>
+            {[...new Set(concerts.map((c) => c.area))].map((a) => (
+              <option key={a}>{a}</option>
+            ))}
+          </select>
+        </Field>
+        <Field label="気分">
+          <select
+            aria-label="気分"
+            value={mood}
+            onChange={(e) => updateFilter('mood', e.target.value)}
+          >
+            <option value="">すべての気分</option>
+            {[...new Set(concerts.map((c) => c.mood).filter(Boolean))].map((m) => (
+              <option key={m}>{m}</option>
+            ))}
+          </select>
+        </Field>
+        <Field label="開催日以降">
+          <input
+            aria-label="開催日以降"
+            type="date"
+            value={date}
+            onChange={(e) => updateFilter('date', e.target.value)}
+          />
+        </Field>
         <button onClick={clearFilters}>クリア</button>
       </div>
       {q && (
