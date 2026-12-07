@@ -1,4 +1,4 @@
-import { Icon } from '../components/Icon';
+import { BackButton } from '../components/BackButton';
 import { spotifyUrl, concertPrice } from '../catalog';
 import { FavoriteButton } from '../components/FavoriteButton';
 import { WorkList } from '../components/WorkList';
@@ -15,9 +15,7 @@ export function ConcertPage({ concert, composers, go, works }: Props) {
   return (
     <>
       <section className="concert-hero editorial-hero" style={editorialStyle('concert')}>
-        <button className="back" aria-label="公演検索に戻る" onClick={() => go('concerts')}>
-          <Icon name="back" />
-        </button>
+        <BackButton fallback="concerts" />
         <FavoriteButton id={concert.id} className="save-top" />
         <span>LIVE CLASSICAL</span>
         <h1>{concert.title}</h1>

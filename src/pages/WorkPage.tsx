@@ -1,3 +1,4 @@
+import { BackButton } from '../components/BackButton';
 import { Icon } from '../components/Icon';
 import { WorkArticle } from '../components/WorkArticle';
 import { spotifyUrl } from '../catalog';
@@ -16,13 +17,7 @@ export function WorkPage({ work, composer, go, concerts }: Props) {
   return (
     <>
       <section className="work-hero editorial-hero" style={editorialStyle('work')}>
-        <button
-          className="back"
-          aria-label="作曲家に戻る"
-          onClick={() => go('composer/' + work.composerId)}
-        >
-          <Icon name="back" />
-        </button>
+        <BackButton fallback={'composer/' + work.composerId} />
         <span className="music-mark">
           <Icon name="music" />
         </span>

@@ -2,7 +2,14 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { buildConcertSearchIndex, filterConcerts, EMPTY_FILTERS } from '../src/search.ts';
-import { composerConcertCounts, sortConcerts, spotifyUrl, concertPrice } from '../src/catalog.ts';
+import {
+  composerConcertCounts,
+  sortConcerts,
+  spotifyUrl,
+  concertPrice,
+  japanDate,
+  upcomingConcerts,
+} from '../src/catalog.ts';
 import { parseFavorites, toggleFavorite } from '../src/favorites.ts';
 const read = (path) =>
   JSON.parse(readFileSync(new URL('../public/data/' + path, import.meta.url), 'utf8'));
@@ -108,7 +115,7 @@ test('sorting preserves input and presentation helpers retain existing behavior'
     ['early', 'late'],
   );
   assert.equal(input[0].id, 'late');
-  assert.equal(concertPrice({ price: null }), '料金未定');
+  assert.equal(concertPrice({ price: null }), '料金は公式サイトで確認');
   assert.equal(concertPrice({ price: 0 }), '¥0〜');
   const work = { title: 'A / B', composerId: 'composer' };
   assert.equal(
@@ -144,4 +151,20 @@ test('search preserves master order and ignores duplicate or unknown references'
     filterConcerts(items, lookup, { ...EMPTY_FILTERS, query: 'Alpha Beta First' }).length,
     1,
   );
+});
+
+test('upcoming concerts use the Japanese calendar day including today', () => {
+  assert.equal(japanDate(new Date('2026-12-06T14:59:59Z')), '2026-12-06');
+  assert.equal(japanDate(new Date('2026-12-06T15:00:00Z')), '2026-12-07');
+  assert.equal(japanDate(new Date('2026-12-31T15:00:00Z')), '2027-01-01');
+  const items = Object.freeze([
+    { id: 'past', date: '2026-12-06' },
+    { id: 'today', date: '2026-12-07' },
+    { id: 'future', date: '2026-12-08' },
+  ]);
+  assert.deepEqual(
+    upcomingConcerts(items, '2026-12-07').map((c) => c.id),
+    ['today', 'future'],
+  );
+  assert.equal(items.length, 3);
 });

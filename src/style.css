@@ -1010,3 +1010,12 @@ nav .active {
     outline-offset: -2px;
   }
 }
+
+.past-concerts {
+  margin-top: var(--space-8);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+.past-concerts > p {
+  font-size: var(--text-small);
+}

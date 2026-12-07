@@ -119,6 +119,7 @@ export function HomePage({
             すべて見る ›
           </button>
         </div>
+        {!concerts.length && <p>現在、今日以降の公演情報はありません。</p>}
         {sortConcerts(concerts)
           .slice(0, 4)
           .map((c) => (

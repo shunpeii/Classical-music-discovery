@@ -6,7 +6,20 @@ export function spotifyUrl(work: Work, composer?: Composer) {
   );
 }
 export function concertPrice(concert: Concert) {
-  return concert.price === null ? '料金未定' : '¥' + concert.price.toLocaleString() + '〜';
+  return concert.price === null
+    ? '料金は公式サイトで確認'
+    : '¥' + concert.price.toLocaleString() + '〜';
+}
+export function japanDate(now = new Date()) {
+  return new Intl.DateTimeFormat('sv-SE', {
+    timeZone: 'Asia/Tokyo',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(now);
+}
+export function upcomingConcerts(concerts: Concert[], today = japanDate()) {
+  return concerts.filter((concert) => concert.date >= today);
 }
 export function sortConcerts(concerts: Concert[]) {
   return [...concerts].sort((a, b) => a.date.localeCompare(b.date));

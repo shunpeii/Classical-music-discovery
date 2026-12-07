@@ -1,24 +1,26 @@
 import { Field } from '../components/Field';
-import { Icon } from '../components/Icon';
+import { BackButton } from '../components/BackButton';
+import type { ComposerView } from '../hooks/useAppState';
 import { ComposerBiography } from '../components/ComposerBiography';
 import { WorkList } from '../components/WorkList';
 import { ConcertList } from '../components/ConcertList';
 import { genre } from '../discovery';
-import { useState } from 'react';
 import { Portrait } from '../components/Portrait';
 import type { Composer, Work, Concert } from '../types';
 type Props = {
   composer: Composer;
   composers: Composer[];
-  setEra: (s: string) => void;
+  view: ComposerView;
+  onViewChange: (view: ComposerView) => void;
   go: (r: string) => void;
   works: Work[];
   concerts: Concert[];
 };
-export function ComposerPage({ composer, composers, setEra, go, works, concerts }: Props) {
+export function ComposerPage({ composer, composers, view, onViewChange, works, concerts }: Props) {
   const id = composer.id;
-  const [tab, setTab] = useState<'about' | 'works' | 'timeline' | 'concerts'>('works');
-  const [category, setCategory] = useState('');
+  const { tab, category } = view;
+  const setTab = (tab: ComposerView['tab']) => onViewChange({ ...view, tab });
+  const setCategory = (category: string) => onViewChange({ ...view, category });
   const own = works.filter((w) => w.composerId === id);
   const ownIds = new Set(own.map((work) => work.id));
   const upcoming = concerts.filter(
@@ -30,16 +32,7 @@ export function ComposerPage({ composer, composers, setEra, go, works, concerts 
   return (
     <>
       <section className="composer-hero">
-        <button
-          className="back"
-          aria-label="ホームに戻る"
-          onClick={() => {
-            setEra(composer.eraId);
-            go('home');
-          }}
-        >
-          <Icon name="back" />
-        </button>
+        <BackButton fallback="home" />
         <Portrait key={composer.id} composer={composer} detail />
         <div>
           <h1>{composer.name}</h1>

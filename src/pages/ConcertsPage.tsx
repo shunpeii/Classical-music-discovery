@@ -2,10 +2,11 @@ import { Field } from '../components/Field';
 import { useMemo, useRef } from 'react';
 import { buildConcertSearchIndex, filterConcerts, normalizeSearch } from '../search';
 import type { SearchFilters } from '../search';
-import { ConcertList } from '../components/ConcertList';
+import { DatedConcertList } from '../components/DatedConcertList';
 import { editorialStyle } from '../editorial';
 import type { Composer, Work, Concert } from '../types';
 type Props = {
+  today: string;
   go: (r: string) => void;
   filters: SearchFilters;
   updateFilter: (field: keyof SearchFilters, value: string) => void;
@@ -15,6 +16,7 @@ type Props = {
   composers: Composer[];
 };
 export function ConcertsPage({
+  today,
   go,
   filters,
   updateFilter,
@@ -137,7 +139,7 @@ export function ConcertsPage({
           </p>
         </div>
         {filtered.length ? (
-          <ConcertList items={filtered} />
+          <DatedConcertList items={filtered} today={today} />
         ) : (
           <div className="empty-state">
             <h3>

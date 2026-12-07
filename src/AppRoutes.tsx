@@ -1,3 +1,4 @@
+import { upcomingConcerts } from './catalog';
 import type { Data } from './types';
 import type { useAppState } from './hooks/useAppState';
 import { HomePage } from './pages/HomePage';
@@ -12,6 +13,7 @@ export function AppRoutes({ data, app }: Props) {
   const { eras, composers, works, concerts } = data;
   const { route, era, setEra, go, filters, updateFilter, clearFilters } = app;
   const [page, id] = route.split('/');
+  const upcoming = upcomingConcerts(concerts, app.today);
   switch (page) {
     case 'home':
       return (
@@ -19,7 +21,7 @@ export function AppRoutes({ data, app }: Props) {
           eras={eras}
           composers={composers}
           works={works}
-          concerts={concerts}
+          concerts={upcoming}
           era={era}
           setEra={setEra}
           go={go}
@@ -47,10 +49,11 @@ export function AppRoutes({ data, app }: Props) {
             key={composer.id}
             composer={composer}
             composers={composers}
-            setEra={setEra}
+            view={app.composerViews[composer.id] ?? { tab: 'works', category: '' }}
+            onViewChange={(view) => app.setComposerView(composer.id, view)}
             go={go}
             works={works}
-            concerts={concerts}
+            concerts={upcoming}
           />
         );
       break;
@@ -63,7 +66,7 @@ export function AppRoutes({ data, app }: Props) {
             work={work}
             composer={composers.find((item) => item.id === work.composerId)}
             go={go}
-            concerts={concerts}
+            concerts={upcoming}
           />
         );
       break;
@@ -75,10 +78,11 @@ export function AppRoutes({ data, app }: Props) {
       break;
     }
     case 'saved':
-      return <SavedPage go={go} concerts={concerts} />;
+      return <SavedPage go={go} concerts={concerts} today={app.today} />;
     case 'concerts':
       return (
         <ConcertsPage
+          today={app.today}
           go={go}
           filters={filters}
           updateFilter={updateFilter}

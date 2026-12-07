@@ -1,8 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 
-export function navigate(route: string) {
-  window.location.hash = route;
-}
+export { navigate } from '../navigation';
 const readRoute = () => window.location.hash.slice(1) || 'home';
 export function useHashRoute(ready: boolean) {
   const [route, setRoute] = useState(readRoute);
